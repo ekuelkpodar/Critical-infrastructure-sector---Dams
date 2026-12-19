@@ -1,0 +1,78 @@
+table: simulation_models
+items:
+  - slug: reservoir-flood-operations
+    name: Reservoir flood operations (Monte Carlo)
+    category: Monte Carlo simulation
+    summary: A fictional multipurpose reservoir receives one random storm per run. Compare how the size of the flood-control pool, outlet capacity, forecasting and pre-releases change how often releases stay within what the downstream channel can safely carry.
+    details:
+      method: "Monte Carlo simulation over a daily water balance (storage = previous storage + inflow - outflow). Each run draws the storm's start day, duration and runoff volume (lognormal) and routes it through a simple operating rule: hold water in the conservation pool, release up to channel capacity while in the flood pool, and use full outlet capacity only when the flood pool is nearly full."
+      assumptions:
+        - Abstract units. Total storage is 100; the downstream channel safely carries 1 unit per day; base inflow is 0.5 units per day.
+        - One storm per run with a triangular runoff hydrograph of 3 to 8 days.
+        - Forecast pre-releases are limited to channel capacity and start only within the forecast lead time.
+        - Water above the top of the flood pool leaves through an auxiliary spillway; the dam itself is assumed to perform as designed.
+        - No real dam, river, forecast system or operating manual is represented.
+      outputs: [Share of runs in which releases stayed within channel capacity, Probability the flood pool filled, "Storage, inflow and outflow with 5th-95th percentile bands", Peak-flow attenuation]
+      limitations: "Illustrative only. Real reservoirs follow approved water control manuals, coordinate with forecasters and downstream partners, and face multiple storms, snowmelt and competing purposes that are not modelled."
+      learning_points:
+        - Flood storage converts a sharp inflow peak into a long, low release - this attenuation is the main flood-risk-reduction service of a dam.
+        - Starting a storm with a full conservation pool leaves less room; seasonal rule curves exist for this reason.
+        - Forecast-informed releases help only as far as the downstream channel allows.
+    sources: [applied-insight-synthetic]
+    related: ["concept:flood-control-pool", "concept:reservoir-routing", "concept:rule-curve", "concept:hydrograph", "segment:flood-risk-reduction", "technology:hydrologic-forecasting"]
+    last_verified: 2026-12-19
+  - slug: sediment-and-maintenance
+    name: Sedimentation and maintenance (system dynamics)
+    category: System dynamics
+    summary: A stock-and-flow model of a fictional reservoir project tracks two slow processes - usable storage lost to sediment and a condition score that declines with age - and shows how sediment management, watershed conservation, routine maintenance and rehabilitation change them over decades.
+    details:
+      method: "System dynamics: two stocks integrated with a quarter-year time step. Usable storage declines by the trapped share of incoming sediment; the condition score declines with deterioration (faster when condition is already poor) and rises with routine maintenance and with rehabilitation, which starts when the score falls below a threshold."
+      assumptions:
+        - Deterministic and fictional; sediment inflow is a constant share of original storage per year.
+        - Condition is an abstract 0-100 score, not an engineering rating or a hazard classification.
+        - Rehabilitation, once triggered, continues until condition recovers well above the threshold.
+      outputs: [Usable storage over time, Condition score over time, Maintenance and rehabilitation effort, Years spent below the rehabilitation threshold]
+      limitations: "A teaching model of slow-moving stocks. Real sediment yield varies with floods and land use, and real condition assessment uses inspections, instrumentation and engineering analysis."
+      learning_points:
+        - Storage lost to sediment is cumulative and costly to recover; managing it early is cheaper.
+        - Steady routine maintenance keeps a project out of the expensive rehabilitation zone.
+        - Deterioration that accelerates as condition falls makes deferred maintenance compound.
+    sources: [applied-insight-synthetic]
+    related: ["concept:reservoir-sedimentation", "concept:dead-storage", "safety:operations-and-maintenance", "guidance:aging-infrastructure", "guidance:asset-management", "material:sediment"]
+    last_verified: 2026-12-19
+  - slug: basin-service-network
+    name: Basin service network redundancy (network science)
+    category: Network science
+    summary: A randomly generated fictional river basin links reservoirs to powerhouses and water intakes, then to substations and treatment plants, then to communities. See how added interconnections change the share of communities that stay served when random links are interrupted.
+    details:
+      method: "Graph analysis with random link failures (percolation). For each share of interrupted links, many random trials evaluate whether each community still has a path to at least one reservoir."
+      assumptions:
+        - The network is generated from the random seed; it resembles no real basin, grid or water system.
+        - Failures are random and independent. The model does not rank, search for or optimise which links to remove.
+        - A community is served if any path to any reservoir remains; capacities are ignored.
+      outputs: [Share of communities served versus share of links interrupted, Comparison of baseline and added-redundancy networks, Network diagram]
+      limitations: "Connectivity only. Real systems have capacities, operating constraints, storage and manual workarounds."
+      learning_points:
+        - Single paths make a service fragile; a few interconnections raise resilience sharply.
+        - The same idea underlies cross-sector dependency analysis between dams, power and water systems.
+    sources: [applied-insight-synthetic]
+    related: ["sector:energy", "sector:water-and-wastewater", "guidance:cross-sector-coordination", "segment:water-supply-and-irrigation", "segment:hydropower"]
+    last_verified: 2026-12-19
+  - slug: post-flood-inspections
+    name: Post-flood inspection backlog (discrete-event simulation)
+    category: Discrete-event simulation
+    summary: After a regional flood, a fictional state dam safety programme receives a surge of inspection requests while field work is briefly suspended. Explore how inspection teams, staff availability and mutual-aid teams change how quickly the backlog clears.
+    details:
+      method: "Discrete-event simulation (SimPy): requests arrive at random, wait for a limited number of inspection teams and are processed first-in, first-out. Field work stops during the event; afterwards requests arrive at a higher rate for a while."
+      assumptions:
+        - Exponential inter-arrival and inspection times.
+        - Staff availability scales the number of teams after the event; mutual-aid teams add capacity.
+        - All requests are treated alike; real programmes triage by consequence and observed conditions.
+      outputs: [Backlog over time, Average and 95th percentile waiting time, Days until the backlog returns to normal]
+      limitations: "A queueing illustration; it does not represent any real agency's workload or procedures."
+      learning_points:
+        - Surge demand after an event can exceed normal capacity many times over.
+        - Pre-arranged mutual aid shortens recovery far more than heroic effort by a small team.
+    sources: [applied-insight-synthetic]
+    related: ["guidance:post-event-inspection", "guidance:mutual-aid-and-resources", "safety:routine-and-periodic-inspections", "org:state-dam-safety-programs"]
+    last_verified: 2026-12-19

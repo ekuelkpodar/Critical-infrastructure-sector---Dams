@@ -1,0 +1,152 @@
+# Source registry, dataset registry and metric definitions for Sector 05, Dams.
+# Every statistical observation and every content record must reference a slug defined here
+# (content files may define additional sources in their own top-level `sources:` list).
+# URLs are checked by `uv run python scripts/check_sources.py`; see DATA_SOURCES.md for the last result.
+sources:
+  # --- statistical sources (ingested) ---
+  - {slug: usace-nid, name: National Inventory of Dams (NID), publisher: U.S. Army Corps of Engineers, url: "https://nid.sec.usace.army.mil/", license: U.S. Government work (public domain), access_method: api, notes: "Keyless public API. Only the context-summary endpoint (nation and states) is used; single-dam records are never requested. Hazard potential, emergency action plan, incident and percentage fields of the summaries are never read."}
+  - {slug: eia-electricity-state, name: State Electricity Data (historical state tables and EIA-860 capacity), publisher: U.S. Energy Information Administration, url: "https://www.eia.gov/electricity/data/state/", license: U.S. Government work (public domain), access_method: bulk_download, notes: "Keyless XLS/XLSX files. The EIA Open Data API needs a free key and is not required."}
+  - {slug: bls-qcew, name: Quarterly Census of Employment and Wages (QCEW), publisher: U.S. Bureau of Labor Statistics, url: "https://www.bls.gov/cew/", license: U.S. Government work (public domain), access_method: bulk_download, notes: "Keyless open-data CSV slices from data.bls.gov/cew/data/api/. Undisclosed cells are kept as suppressed."}
+  - {slug: census-cbp, name: County Business Patterns, publisher: U.S. Census Bureau, url: "https://www.census.gov/programs-surveys/cbp.html", license: U.S. Government work (public domain), access_method: bulk_download, notes: "State and U.S. complete files downloaded from www2.census.gov/programs-surveys/cbp/datasets/ (the Census Data API needs a key)."}
+  - {slug: census-naics, name: North American Industry Classification System (2022), publisher: U.S. Census Bureau, url: "https://www.census.gov/naics/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: openalex, name: OpenAlex, publisher: OurResearch, url: "https://openalex.org/", license: CC0, access_method: api, notes: "Keyless requests share a small daily budget per IP address; set ATLAS_OPENALEX_API_KEY for reliable use."}
+  - {slug: us-atlas, name: "us-atlas (U.S. Census Bureau cartographic boundary files, pre-built TopoJSON)", publisher: Mike Bostock / U.S. Census Bureau, url: "https://github.com/topojson/us-atlas", license: ISC (data public domain), access_method: bulk_download}
+  - {slug: eia-api, name: EIA Open Data API, publisher: U.S. Energy Information Administration, url: "https://www.eia.gov/opendata/", license: U.S. Government work (public domain), access_method: api_key_required, notes: "Not used: needs a free key. The keyless state files carry the same annual state aggregates."}
+  - {slug: usace-nld, name: National Levee Database, publisher: U.S. Army Corps of Engineers, url: "https://levees.sec.usace.army.mil/", license: U.S. Government work (public domain), access_method: manual, notes: "Not ingested. Referenced in educational content only."}
+  # --- sector, programme and agency sources ---
+  - {slug: cisa-sectors, name: Critical Infrastructure Sectors, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-dams-sector, name: Dams Sector, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/dams-sector", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-dams-ssp, name: Dams Sector-Specific Plan (2015), publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/resources-tools/resources/dams-sector-specific-plan-2015", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-cpg, name: Cross-Sector Cybersecurity Performance Goals, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-ics, name: Industrial Control Systems resources, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/topics/industrial-control-systems", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-stopransomware, name: StopRansomware Guide, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/stopransomware", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-kev, name: Known Exploited Vulnerabilities Catalog, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-shields-up, name: "Shields Up guidance", publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/shields-up", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fema-dam-safety, name: National Dam Safety Program, publisher: Federal Emergency Management Agency, url: "https://www.fema.gov/emergency-managers/risk-management/dam-safety", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fema-dam-safety-publications, name: "Dam safety publications (Federal Guidelines for Dam Safety series, FEMA P-93, P-64 and others)", publisher: Federal Emergency Management Agency, url: "https://www.fema.gov/emergency-managers/risk-management/dam-safety/publications", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fema-hhpd, name: Rehabilitation of High Hazard Potential Dams grant program, publisher: Federal Emergency Management Agency, url: "https://www.fema.gov/emergency-managers/risk-management/dam-safety/rehabilitation-high-hazard-potential-dams", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fema-preparedness, name: National Preparedness, publisher: Federal Emergency Management Agency, url: "https://www.fema.gov/emergency-managers/national-preparedness", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fema-nims, name: National Incident Management System, publisher: Federal Emergency Management Agency, url: "https://www.fema.gov/emergency-managers/nims", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ferc-dam-safety, name: Dam Safety and Inspections, publisher: Federal Energy Regulatory Commission, url: "https://www.ferc.gov/dam-safety-and-inspections", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ferc-engineering-guidelines, name: Engineering Guidelines for the Evaluation of Hydropower Projects, publisher: Federal Energy Regulatory Commission, url: "https://www.ferc.gov/industries-data/hydropower/dam-safety-and-inspections/eng-guidelines", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ferc-hydropower, name: Hydropower, publisher: Federal Energy Regulatory Commission, url: "https://www.ferc.gov/industries-data/hydropower", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ecfr-18-12, name: "18 CFR Part 12 - Safety of Water Power Projects and Project Works", publisher: Office of the Federal Register (eCFR), url: "https://www.ecfr.gov/current/title-18/chapter-I/subchapter-B/part-12", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: uscode-fpa, name: "Federal Power Act (16 U.S.C. chapter 12)", publisher: Office of the Law Revision Counsel, url: "https://uscode.house.gov/view.xhtml?path=/prelim@title16/chapter12&edition=prelim", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: uscode-ndspa, name: "National Dam Safety Program Act (33 U.S.C. 467 et seq.)", publisher: Office of the Law Revision Counsel, url: "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title33-section467&num=0&edition=prelim", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usace-dam-safety, name: Dam Safety Program, publisher: U.S. Army Corps of Engineers, url: "https://www.usace.army.mil/Missions/Civil-Works/Dam-Safety-Program/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usace-levee-safety, name: Levee Safety Program, publisher: U.S. Army Corps of Engineers, url: "https://www.usace.army.mil/Missions/Civil-Works/Levee-Safety-Program/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usace-publications, name: USACE Engineering Regulations and Manuals, publisher: U.S. Army Corps of Engineers, url: "https://www.publications.usace.army.mil/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usace-navigation, name: Navigation (Civil Works), publisher: U.S. Army Corps of Engineers, url: "https://www.usace.army.mil/Missions/Civil-Works/Navigation/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usace-hydropower, name: Hydropower (Civil Works), publisher: U.S. Army Corps of Engineers, url: "https://www.usace.army.mil/Missions/Civil-Works/Hydropower/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usbr-dam-safety, name: Dam Safety Program, publisher: Bureau of Reclamation, url: "https://www.usbr.gov/ssle/damsafety/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usbr-risk, name: Best Practices in Dam and Levee Safety Risk Analysis, publisher: Bureau of Reclamation and U.S. Army Corps of Engineers, url: "https://www.usbr.gov/damsafety/risk/methodology.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usbr-power, name: Hydropower Program, publisher: Bureau of Reclamation, url: "https://www.usbr.gov/power/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usbr-design-standards, name: Design Standards and Technical Publications, publisher: Bureau of Reclamation, url: "https://www.usbr.gov/tsc/techreferences/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: tva, name: Tennessee Valley Authority, publisher: Tennessee Valley Authority, url: "https://www.tva.com/", license: Public website, access_method: manual}
+  - {slug: doe-wpto, name: Water Power Technologies Office, publisher: U.S. Department of Energy, url: "https://www.energy.gov/eere/water/water-power-technologies-office", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: doe-hydropower-vision, name: "Hydropower Vision: A New Chapter for America's 1st Renewable Electricity Source (2016)", publisher: U.S. Department of Energy, url: "https://www.energy.gov/eere/water/hydropower-vision", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: doe-pmas, name: Power Marketing Administrations, publisher: U.S. Department of Energy, url: "https://www.energy.gov/power-marketing-administrations", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ornl-hydrosource, name: HydroSource, publisher: Oak Ridge National Laboratory, url: "https://hydrosource.ornl.gov/", license: Public research data portal (terms per dataset), access_method: manual}
+  - {slug: eia-hydropower-explained, name: "Hydropower explained", publisher: U.S. Energy Information Administration, url: "https://www.eia.gov/energyexplained/hydropower/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usgs-water, name: Water Resources Mission Area, publisher: U.S. Geological Survey, url: "https://www.usgs.gov/mission-areas/water-resources", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usgs-dam-removal, name: Dam Removal Information Portal and dam removal science, publisher: U.S. Geological Survey, url: "https://www.usgs.gov/centers/werc/science/dam-removal-information-portal-drip", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: noaa-nws, name: National Weather Service, publisher: National Oceanic and Atmospheric Administration, url: "https://www.weather.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: noaa-fisheries, name: NOAA Fisheries, publisher: National Oceanic and Atmospheric Administration, url: "https://www.fisheries.noaa.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usfws-fish-passage, name: National Fish Passage Program, publisher: U.S. Fish and Wildlife Service, url: "https://www.fws.gov/program/national-fish-passage", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-cwa, name: Summary of the Clean Water Act, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/laws-regulations/summary-clean-water-act", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-cwa-401, name: Clean Water Act Section 401 Water Quality Certification, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/cwa-401", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-esa, name: Summary of the Endangered Species Act, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/laws-regulations/summary-endangered-species-act", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-nepa, name: Summary of the National Environmental Policy Act, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/laws-regulations/summary-national-environmental-policy-act", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-ccr, name: Coal Combustion Residuals (CCR) disposal, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/coalash", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: msha, name: Mine Safety and Health Administration (impoundments and refuse piles), publisher: U.S. Department of Labor, url: "https://www.msha.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: doj-2016-iran-indictment, name: "Seven Iranians Working for Islamic Revolutionary Guard Corps-Affiliated Entities Charged for Conducting Coordinated Campaign of Cyber Attacks Against U.S. Financial Sector (press release, 24 March 2016)", publisher: U.S. Department of Justice, url: "https://www.justice.gov/opa/pr/seven-iranians-working-islamic-revolutionary-guard-corps-affiliated-entities-charged", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-csf-2, name: Cybersecurity Framework 2.0, publisher: National Institute of Standards and Technology, url: "https://www.nist.gov/cyberframework", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-sp-800-82r3, name: "SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/82/r3/final", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-sp-800-61, name: "SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/61/r3/final", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: mitre-attack-ics, name: ATT&CK for ICS (defensive knowledge base), publisher: The MITRE Corporation, url: "https://attack.mitre.org/matrices/ics/", license: MITRE ATT&CK terms of use, access_method: manual}
+  - {slug: nerc-cip, name: Critical Infrastructure Protection (CIP) Reliability Standards, publisher: North American Electric Reliability Corporation, url: "https://www.nerc.com/pa/Stand/Pages/ReliabilityStandards.aspx", license: Copyrighted standards (summarised only), access_method: manual}
+  - {slug: isa-62443, name: ISA/IEC 62443 series, publisher: International Society of Automation / IEC, url: "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards", license: Copyrighted standard (summarised only), access_method: manual}
+  - {slug: iso-22301, name: ISO 22301, publisher: ISO, url: "https://www.iso.org/standard/75106.html", license: Copyrighted standard (summarised only), access_method: manual}
+  - {slug: iso-27001, name: ISO/IEC 27001, publisher: ISO/IEC, url: "https://www.iso.org/standard/27001", license: Copyrighted standard (summarised only), access_method: manual}
+  # --- professional and research bodies ---
+  - {slug: asdso, name: Association of State Dam Safety Officials, publisher: ASDSO, url: "https://damsafety.org/", license: Public website, access_method: manual}
+  - {slug: asdso-lessons, name: "Lessons Learned from Dam Incidents and Failures (case studies)", publisher: Association of State Dam Safety Officials, url: "https://damfailures.org/", license: Public website (case studies summarised only), access_method: manual}
+  - {slug: ussd, name: United States Society on Dams, publisher: USSD, url: "https://www.ussdams.org/", license: Public website, access_method: manual}
+  - {slug: icold, name: International Commission on Large Dams, publisher: ICOLD, url: "https://www.icold-cigb.org/", license: Public website, access_method: manual}
+  - {slug: nha, name: National Hydropower Association, publisher: NHA, url: "https://www.hydro.org/", license: Public website, access_method: manual}
+  - {slug: iha, name: International Hydropower Association, publisher: IHA, url: "https://www.hydropower.org/", license: Public website, access_method: manual}
+  - {slug: npdp, name: National Performance of Dams Program, publisher: Stanford University, url: "https://npdp.stanford.edu/", license: Public research website, access_method: manual}
+  - {slug: asce-infrastructure, name: Report Card for America's Infrastructure, publisher: American Society of Civil Engineers, url: "https://infrastructurereportcard.org/", license: Public website (summarised only), access_method: manual}
+  - {slug: applied-insight-editorial, name: Applied Insight editorial content, publisher: Applied Insight, url: "", license: Educational content written for this platform, access_method: manual, notes: "Explanatory text written for the Atlas. Not a statistical source."}
+  - {slug: applied-insight-synthetic, name: Applied Insight synthetic data, publisher: Applied Insight, url: "", license: Fictional data, access_method: generated, notes: "Fictional river basins, dams and parameters used only by the Simulation Laboratory."}
+
+datasets:
+  - slug: usace-nid-summaries
+    source: usace-nid
+    name: National Inventory of Dams - summary counts by state
+    description: Number of dam systems in the National Inventory of Dams for the nation and each state, by primary purpose, owner category, dam type, height class, period completed, federal ownership and structure role, plus the average age.
+    methodology: "Retrieved from the NID context-summary API (one request per state and one for the nation). Only named count breakdowns are read; duplicate keys the source repeats under a second name are dropped. Hazard potential, emergency action plan, incident and percentage fields are never read."
+    limitations: "A count says how many dam systems the inventory lists; it says nothing about the safety or condition of any dam. The NID is updated continuously, so each version is an as-of snapshot. The inventory covers dams meeting its own size and hazard criteria (not every small structure). Categories are the source's own labels. Territories are not stored."
+    coverage: "United States and 50 states plus DC; as of the retrieval date"
+    update_frequency: Continuous (biennial major updates); re-ingested on demand
+  - slug: eia-hydro-generation
+    source: eia-electricity-state
+    name: EIA hydroelectric generation and capacity by state
+    description: Annual net generation (MWh) and existing nameplate and net summer capacity (MW) with the number of plants, for conventional hydroelectric, pumped storage and all energy sources, for the United States and each state.
+    methodology: "Read from EIA's State Historical Tables (net generation, EIA-906/920/923) and the EIA-860 existing-capacity file. Total Electric Power Industry rows only; values stored unmodified."
+    limitations: "Net generation of pumped storage is usually negative because pumping consumes more electricity than generation returns. Hydro output varies strongly with precipitation and snowpack, so a single year is not a trend. The latest capacity year may be preliminary. Plant counts are counts of facilities with that energy source, not dams."
+    coverage: "United States and states (Puerto Rico not stored); generation 1990-2024, capacity 1990-2025"
+    update_frequency: Annual
+  - slug: bls-qcew-hydro
+    source: bls-qcew
+    name: QCEW - hydroelectric power generation by ownership and state
+    description: Annual average establishments, employment, total wages and average annual pay for NAICS 221111, separately for federal, state and local government and private ownership, for the nation and each state.
+    methodology: "QCEW open-data annual CSV slices; national (aggregation level 18) and state (58) rows; one entity per ownership. Values stored unmodified."
+    limitations: "Establishments are worksites classified to hydroelectric generation, not dams. Many hydropower workers of utilities and agencies are classified to other industries. Cells not disclosed by BLS are stored as suppressed. Ownership series are never summed into a total here."
+    coverage: "United States and states; 2019-2024 annual averages"
+    update_frequency: Annual (quarterly in the source)
+  - slug: census-cbp-dams
+    source: census-cbp
+    name: County Business Patterns - dam-related industries by state
+    description: Establishments, mid-March employment and annual payroll for electric power generation (22111), hydroelectric power generation (221111), water supply and irrigation systems (221310), other heavy and civil engineering construction (237990) and engineering services (541330).
+    methodology: "Extracted from the CBP state and U.S. complete files (all legal forms of organization). Payroll converted from thousands of dollars to dollars."
+    limitations: "CBP covers private establishments with paid employees only: federal, state and municipal hydropower is excluded. 237990 and 541330 are much broader than dams and are context only. Cells with fewer than three establishments are withheld by Census and stored as suppressed; noise flags are preserved."
+    coverage: "United States and states; reference years 2022 and 2023"
+    update_frequency: Annual
+  - slug: openalex-dams-works
+    source: openalex
+    name: OpenAlex research metadata snapshot - dams and hydropower
+    description: Bibliographic metadata for highly cited works matching fixed dam safety, hydropower, environmental and resilience queries.
+    methodology: "Retrieved from the OpenAlex works API with fixed search queries; stored with query text and retrieval date."
+    limitations: "Search relevance is automated; inclusion does not imply endorsement or quality review. Citation counts change over time."
+    coverage: Global scholarly literature
+    update_frequency: On demand
+  - slug: us-states-geometry
+    source: us-atlas
+    name: U.S. state boundaries (generalised 1:10m)
+    description: State polygons used for choropleth maps.
+    methodology: "Converted from us-atlas TopoJSON to GeoJSON at build time."
+    limitations: "Generalised boundaries for thematic mapping only."
+    coverage: 50 states and District of Columbia
+    update_frequency: Static
+  - slug: usace-nld-summaries
+    source: usace-nld
+    name: National Levee Database - summary statistics
+    description: Planned. National and state summary counts of levee systems and miles.
+    methodology: "Not yet implemented; would use summary statistics only, never levee alignments or protected-area maps."
+    limitations: "No version has been ingested. Levee alignments and leveed-area maps would not be stored."
+    coverage: "Not yet ingested"
+    update_frequency: Continuous
+
+metrics:
+  - {slug: dam-count, name: Dams in the National Inventory of Dams, unit: dams, domain: infrastructure, definition: "Number of dam systems listed in the National Inventory of Dams, in total or in one category of a breakdown (primary purpose, owner category, dam type, height class, period completed, ownership or structure role).", methodology: "NID context summaries, as of the retrieval date.", limitations: "Inventory listing count; says nothing about safety or condition. Inventory criteria limit which small dams are listed."}
+  - {slug: dam-average-age, name: Average age of dams, unit: years, domain: infrastructure, definition: "Average age in years of the dam systems in the inventory for the area, as computed by the NID summary.", methodology: "NID context summaries.", limitations: "Dams without a completion year are excluded by the source; age alone does not indicate condition (many old dams are well maintained and many have been modified)."}
+  - {slug: net-generation, name: Net electricity generation, unit: MWh, domain: production, definition: "Gross generation minus the electricity used at the plant, in megawatthours, for one energy source.", methodology: "EIA State Historical Tables, Total Electric Power Industry.", limitations: "Pumped storage is usually negative (net consumer). Hydro output depends on water availability in that year."}
+  - {slug: nameplate-capacity, name: Nameplate generating capacity, unit: MW, domain: production, definition: "Maximum rated output of generators under specific conditions designated by the manufacturer, in megawatts.", methodology: "EIA-860 existing capacity by state.", limitations: "Capacity is not output; hydro units rarely run at nameplate all year."}
+  - {slug: summer-capacity, name: Net summer capacity, unit: MW, domain: production, definition: "Maximum output generating equipment can supply to the grid at the summer peak, in megawatts.", methodology: "EIA-860 existing capacity by state.", limitations: "Depends on water conditions assumed by the reporting plant."}
+  - {slug: generating-plants, name: Plants with this energy source, unit: plants, domain: production, definition: "Number of power plants (facilities) reporting generators with the energy source, as counted by EIA.", methodology: "EIA-860 existing capacity by state, Facilities column.", limitations: "A plant is not a dam: many dams have no power plant and some plants use several dams."}
+  - {slug: establishments, name: Establishments, unit: establishments, domain: economic, definition: "Number of single physical locations where business is conducted or services or industrial operations are performed.", methodology: "Counted by the source program for the stated reference year.", limitations: "QCEW and County Business Patterns counts differ in scope (CBP excludes government); never mix them in one trend."}
+  - {slug: employment, name: Employment, unit: employees, domain: economic, definition: "Paid employees. In CBP this is employment during the pay period including March 12; in QCEW it is the annual average of monthly employment.", methodology: "As published by the source.", limitations: "CBP values may include noise infusion (see flag)."}
+  - {slug: annual-payroll, name: Annual payroll, unit: USD, domain: economic, definition: "Total annual wages, salaries, bonuses and other compensation paid to employees (CBP).", methodology: "CBP publishes thousands of dollars; stored in dollars.", limitations: "Nominal dollars of the reference year. May include noise infusion."}
+  - {slug: annual-wages, name: Total annual wages, unit: USD, domain: economic, definition: "Total wages paid during the year to employees covered by unemployment insurance (QCEW).", methodology: "QCEW annual totals.", limitations: "Nominal dollars."}
+  - {slug: average-annual-pay, name: Average annual pay, unit: USD, domain: economic, definition: "Total annual wages divided by annual average employment (QCEW).", methodology: "As computed by BLS.", limitations: "Nominal dollars; affected by part-year and seasonal work."}

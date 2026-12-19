@@ -1,0 +1,273 @@
+table: materials
+items:
+  - slug: conventional-concrete
+    name: Conventional mass concrete
+    category: Construction materials
+    summary: Concrete placed in large blocks or lifts to build gravity, arch and buttress dams, spillways, intakes and powerhouses.
+    details:
+      what_it_is: A mixture of cement (often with supplementary materials such as fly ash or slag), water, sand and coarse aggregate, placed with a relatively low cement content and controlled temperature because of the large volumes involved.
+      role_at_dams: Forms the body of concrete dams and the hydraulic structures of most dams - spillway chutes, stilling basins, outlet works, gate piers, intakes and powerhouse substructures.
+      typical_sources:
+        - Local aggregate quarries and gravel deposits near the dam site
+        - Cement plants and supplementary cementitious material suppliers
+        - On-site batch plants for large projects
+      used_in:
+        - Concrete gravity, arch and buttress dams
+        - Spillways, stilling basins and outlet structures
+        - Powerhouses and intake towers
+        - Rehabilitation overlays and spillway replacement
+      durability_and_resilience: Heat of hydration in mass pours is managed with low-heat mixes, cooling and placement in blocks to limit cracking. Long-term durability concerns include alkali-aggregate reaction, freeze-thaw damage, abrasion and cavitation erosion in high-velocity flow, and leaching. Aggregate testing and mix design for new work, and monitoring of existing structures, address these.
+    sources: [usbr-design-standards, usace-publications, icold]
+    related: ["facility:concrete-gravity-dam", "facility:arch-dam", "concept:alkali-aggregate-reaction", "concept:spillway", "topic:concrete-dam-engineering"]
+    last_verified: 2026-12-19
+  - slug: roller-compacted-concrete-material
+    name: Roller-compacted concrete (RCC)
+    category: Construction materials
+    summary: A stiff, no-slump concrete spread with earthmoving equipment and compacted with vibratory rollers, allowing concrete dams to be built quickly and economically.
+    details:
+      what_it_is: Concrete with a low water content and consistency similar to damp gravel, placed in thin horizontal lifts and compacted like soil, then cured as concrete.
+      role_at_dams: Used to build roller-compacted concrete gravity dams, to armour embankment dams against overtopping, to build spillways and buttresses, and for stepped spillway overlays during rehabilitation.
+      typical_sources:
+        - Local aggregates processed on site
+        - Cement and fly ash or other pozzolans
+        - Continuous mixing plants feeding conveyors and trucks
+      used_in:
+        - Roller-compacted concrete gravity dams
+        - Overtopping protection on embankment dams
+        - Stepped spillways and spillway replacements
+        - Buttresses for seismic or stability upgrades
+      durability_and_resilience: Lift joints between layers are potential seepage and weakness planes and are treated with bedding mortar and careful timing. Upstream facing of conventional concrete or membranes provides watertightness. Well-built RCC has proven durable in many applications.
+    sources: [usbr-design-standards, usace-publications, ussd]
+    related: ["facility:roller-compacted-concrete-dam", "safety:overtopping-protection", "concept:overtopping", "material:conventional-concrete"]
+    last_verified: 2026-12-19
+  - slug: earthfill
+    name: Earthfill
+    category: Construction materials
+    summary: Natural soils excavated, placed and compacted in layers to build embankment dams and levees.
+    details:
+      what_it_is: Soil ranging from clays to sands and gravels, obtained from borrow areas, moisture-conditioned and compacted to engineering specifications.
+      role_at_dams: Forms the bulk of earthfill embankment dams, levees, cofferdams and dikes; fine-grained soils form impervious zones while coarser soils form shells.
+      typical_sources:
+        - Borrow areas within or near the future reservoir
+        - Required excavation for spillways and foundations
+      used_in:
+        - Homogeneous and zoned earthfill dams
+        - Levees and dikes
+        - Cofferdams and farm ponds
+      durability_and_resilience: Performance depends on compaction, moisture content and gradation. Earthfill is vulnerable to erosion by overtopping and to internal erosion if unfiltered seepage exits; animal burrows, tree roots and desiccation cracking are long-term maintenance issues.
+    sources: [usbr-design-standards, fema-dam-safety-publications, usace-publications]
+    related: ["facility:earthfill-embankment-dam", "facility:levee-system", "concept:internal-erosion", "material:clay-core-material", "topic:embankment-engineering"]
+    last_verified: 2026-12-19
+  - slug: rockfill-material
+    name: Rockfill
+    category: Construction materials
+    summary: Quarried or excavated rock placed and compacted in thick layers to form the shells of rockfill dams.
+    details:
+      what_it_is: Broken rock of varying size from quarries or required excavations, placed in lifts and compacted with heavy vibratory rollers, often with water added to improve compaction.
+      role_at_dams: Provides the mass and shear strength of rockfill dams, supporting an impervious core or an upstream concrete or asphalt face.
+      typical_sources:
+        - Quarries developed near the dam site
+        - Spillway and tunnel excavations
+      used_in:
+        - Central-core and sloping-core rockfill dams
+        - Concrete-face rockfill dams
+        - Toe buttresses and stability berms
+      durability_and_resilience: Rock quality (strength, durability against weathering and wetting) affects long-term settlement. Rockfill is free-draining and relatively resistant to seepage forces, but overtopping can still erode it.
+    sources: [usbr-design-standards, icold, ussd]
+    related: ["facility:rockfill-dam", "concept:impervious-core", "material:riprap-stone", "topic:embankment-engineering"]
+    last_verified: 2026-12-19
+  - slug: filter-sand-and-gravel
+    name: Filter sand and gravel
+    category: Construction materials
+    summary: Clean, carefully graded granular materials used for filters and drains - the primary defence against internal erosion in embankment dams.
+    details:
+      what_it_is: Processed sand and gravel meeting strict gradation, cleanliness (low fines) and durability specifications so it retains base soil particles while passing water freely.
+      role_at_dams: Forms chimney filters, blanket drains, filter diaphragms around conduits, toe drains and bedding for riprap.
+      typical_sources:
+        - Commercial sand and gravel plants
+        - On-site processing (washing and screening) of natural deposits
+      used_in:
+        - New embankment dams and levees
+        - Filter berm and drain retrofits
+        - Conduit replacement projects
+      durability_and_resilience: Segregation during placement, contamination with fines and cementation can impair performance. Quality control during production and placement is critical; filters should be non-plastic so they do not hold open cracks.
+    sources: [usbr-design-standards, fema-dam-safety-publications, usace-publications]
+    related: ["concept:filters-and-drains", "concept:internal-erosion", "concept:toe-drain", "safety:internal-erosion-and-seepage"]
+    last_verified: 2026-12-19
+  - slug: clay-core-material
+    name: Clay core material
+    category: Construction materials
+    summary: Fine-grained, low-permeability soil compacted to form the watertight core of zoned embankment dams.
+    details:
+      what_it_is: Clayey or silty soils with enough fines and plasticity to achieve low permeability when compacted at controlled moisture content.
+      role_at_dams: Creates the impervious barrier in zoned earthfill and rockfill dams and in cutoff trenches beneath them.
+      typical_sources:
+        - Borrow areas with suitable clay deposits
+        - Blended soils where natural deposits are insufficient
+      used_in:
+        - Central and inclined cores
+        - Cutoff trenches and upstream blankets
+      durability_and_resilience: Cores can crack from differential settlement, hydraulic fracturing or desiccation; dispersive clays are especially prone to erosion and need special treatment. Filters downstream of the core are essential.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["concept:impervious-core", "concept:filters-and-drains", "material:earthfill", "incident:teton-dam-1976"]
+    last_verified: 2026-12-19
+  - slug: riprap-stone
+    name: Riprap stone
+    category: Construction materials
+    summary: Large, durable rock used to protect slopes and channels from waves and flowing water.
+    details:
+      what_it_is: Hard, dense, angular quarried rock in a specified gradation of sizes, tested for durability.
+      role_at_dams: Armours upstream embankment slopes against wave erosion and protects spillway and outlet channels, levee slopes and riverbanks.
+      typical_sources:
+        - Commercial quarries
+        - Selected rock from dam site excavations
+      used_in:
+        - Upstream slope protection
+        - Channel and stilling basin exit protection
+        - Levees and coastal barriers
+      durability_and_resilience: Some rock types break down by weathering or freeze-thaw. Testing for specific gravity, absorption and soundness, and correct bedding layers, determine long-term performance.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["concept:riprap", "material:rockfill-material", "facility:levee-system", "concept:freeboard"]
+    last_verified: 2026-12-19
+  - slug: reinforcing-steel
+    name: Reinforcing steel
+    category: Construction materials
+    summary: Steel bars embedded in concrete to resist tension in spillway walls, slabs, piers, intakes and powerhouses.
+    details:
+      what_it_is: Deformed steel bar (rebar) and anchors embedded in or drilled into concrete and rock.
+      role_at_dams: Provides tensile strength to structural concrete; anchors tie spillway slabs and walls to foundations to resist uplift and sliding.
+      typical_sources:
+        - Steel mills and fabricators
+      used_in:
+        - Spillway chutes, walls and slabs
+        - Gate piers and bridges
+        - Intakes, powerhouses and outlet structures
+        - Rock anchors in rehabilitation projects
+      durability_and_resilience: Corrosion from cracking, inadequate cover or chlorides can weaken structures over decades. Investigations at aging spillways often include assessing anchors and reinforcement.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["material:conventional-concrete", "concept:spillway", "concept:uplift-pressure", "guidance:aging-infrastructure"]
+    last_verified: 2026-12-19
+  - slug: structural-steel
+    name: Structural steel
+    category: Hydromechanical materials
+    summary: Fabricated steel used for gates, penstocks, trash racks, bulkheads and hoist structures.
+    details:
+      what_it_is: Rolled and fabricated steel plates and shapes, welded or bolted, protected by coatings.
+      role_at_dams: Forms spillway and outlet gates, penstocks, stoplogs, bulkheads, trash racks and many hoist and bridge components.
+      typical_sources:
+        - Steel mills and specialised hydromechanical fabricators
+      used_in:
+        - Radial, vertical lift and crest gates
+        - Penstocks and steel liners
+        - Trash racks and fish screens
+      durability_and_resilience: Corrosion, fatigue and coating failure are the main long-term concerns. Gate trunnions and anchorages need periodic inspection; failures of components such as trunnion pins have historically prompted industry-wide inspections.
+    sources: [usbr-design-standards, usace-publications, ferc-engineering-guidelines]
+    related: ["concept:radial-gate", "concept:penstock", "category:gates-and-hydromechanical-equipment", "safety:operations-and-maintenance"]
+    last_verified: 2026-12-19
+  - slug: geosynthetics
+    name: Geosynthetics
+    category: Construction materials
+    summary: Manufactured polymer materials - geomembranes, geotextiles, geogrids and drainage composites - used for watertightness, separation and reinforcement.
+    details:
+      what_it_is: Synthetic sheets, fabrics and grids made from polymers such as polyethylene, polypropylene and PVC.
+      role_at_dams: Geomembranes provide watertight facings and liners; geotextiles provide separation beneath riprap; geogrids reinforce fills. They are widely used in tailings and coal combustion residual impoundments.
+      typical_sources:
+        - Specialised geosynthetics manufacturers
+      used_in:
+        - Upstream geomembrane facings on rehabilitated dams
+        - Liners for CCR and industrial impoundments
+        - Separation layers beneath riprap
+      durability_and_resilience: Performance depends on installation quality, protection from puncture and UV, and long-term ageing. In critical dam filter applications, engineers use geotextiles cautiously because clogging can impair drainage.
+    sources: [usbr-design-standards, epa-ccr, ussd]
+    related: ["facility:coal-combustion-residual-impoundment", "facility:mine-tailings-dam", "concept:filters-and-drains", "regulation:epa-ccr-rule"]
+    last_verified: 2026-12-19
+  - slug: grout-material
+    name: Grout
+    category: Construction materials
+    summary: Cement-based or chemical mixtures injected into rock or soil to fill voids and reduce seepage.
+    details:
+      what_it_is: Mixtures of cement and water (sometimes with bentonite, fillers or additives), or chemical grouts, designed to penetrate fractures and set.
+      role_at_dams: Forms grout curtains, consolidates foundation rock, fills voids behind spillway slabs and around conduits, and seals cracks in concrete.
+      typical_sources:
+        - Cement suppliers and specialised grouting contractors
+      used_in:
+        - Foundation grout curtains
+        - Consolidation grouting
+        - Remedial void filling and crack injection
+      durability_and_resilience: Curtains can degrade through dissolution or erosion of grout over time. Grouting pressures must be controlled to avoid damaging foundations or embankments.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["concept:grout-curtain", "concept:uplift-pressure", "concept:seepage", "concept:gallery"]
+    last_verified: 2026-12-19
+  - slug: water-resource
+    name: Water
+    category: Natural resources
+    summary: The resource every dam exists to store, divert, control or use - for supply, irrigation, power, navigation, flood risk reduction and ecosystems.
+    details:
+      what_it_is: Surface water flowing in rivers and stored in reservoirs, derived from rainfall, snowmelt and groundwater.
+      role_at_dams: Reservoirs store water for later use; river flow and head drive hydropower; controlled releases support navigation, ecosystems and downstream users; flood storage reduces peak flows.
+      typical_sources:
+        - River basins and watersheds
+        - Snowpack in mountainous regions
+      used_in:
+        - Municipal and industrial water supply
+        - Irrigation
+        - Hydropower generation
+        - Navigation and recreation
+      durability_and_resilience: Water availability varies with drought, climate and competing demands. Reservoir operations, water rights and environmental requirements govern its allocation. USGS streamflow data and forecasts support management.
+    sources: [usgs-water, usbr-dam-safety, eia-hydropower-explained]
+    related: ["segment:water-supply-and-irrigation", "segment:hydropower", "facility:water-supply-reservoir", "sector:water-and-wastewater", "concept:rule-curve"]
+    last_verified: 2026-12-19
+  - slug: sediment
+    name: Sediment
+    category: Natural resources
+    summary: Sand, silt, clay and gravel carried by rivers. Dams trap it, reducing reservoir storage and starving downstream channels and coasts.
+    details:
+      what_it_is: Particles eroded from watersheds and transported as suspended load or bed load by rivers.
+      role_at_dams: Accumulates in reservoirs, affecting storage, intakes and outlets; its interruption changes downstream river form and habitat; its release is a key issue in dam removal.
+      typical_sources:
+        - Watershed erosion
+        - Channel banks and beds
+      used_in:
+        - Reservoir sedimentation studies
+        - Dam removal and river restoration planning
+        - Beneficial reuse of dredged material
+      durability_and_resilience: Managing sediment through bypassing, sluicing, flushing or dredging helps sustain reservoir function. USGS studies of dam removals document how released sediment moves and how rivers adjust.
+    sources: [usgs-water, usgs-dam-removal, usace-publications]
+    related: ["concept:reservoir-sedimentation", "concept:dead-storage", "segment:environmental-stewardship", "safety:rehabilitation-and-removal"]
+    last_verified: 2026-12-19
+  - slug: electrical-steel-and-copper
+    name: Electrical steel and copper
+    category: Hydromechanical materials
+    summary: The core materials of generators, transformers and power cables in hydropower plants.
+    details:
+      what_it_is: Grain-oriented and non-oriented electrical steels used in magnetic cores, and copper (and sometimes aluminium) conductors used in windings, bus and cable.
+      role_at_dams: Generator stators and rotors, step-up transformers and electrical systems at hydropower plants rely on these materials to convert mechanical rotation to electricity and deliver it to the grid.
+      typical_sources:
+        - Specialised steel producers
+        - Copper refiners and wire and cable manufacturers
+        - Generator and transformer manufacturers
+      used_in:
+        - Hydro generators and rewinds
+        - Generator step-up transformers
+        - Switchyards and station service systems
+      durability_and_resilience: Insulation ageing, heat and vibration determine winding life; rewinds and transformer replacements are major maintenance projects. Lead times for large transformers and generator components can be long, so spare parts strategies matter.
+    sources: [doe-wpto, eia-hydropower-explained]
+    related: ["technology:generator-excitation-protection", "category:turbine-and-generator-manufacturing", "guidance:spare-parts-and-supply-chain", "segment:hydropower"]
+    last_verified: 2026-12-19
+  - slug: lubricants-and-hydraulic-fluids
+    name: Lubricants and hydraulic fluids
+    category: Operating consumables
+    summary: Oils and greases that lubricate turbines, bearings and gates and transmit power in hydraulic systems.
+    details:
+      what_it_is: Mineral or environmentally acceptable (biodegradable) oils and greases used in bearings, wicket gate mechanisms, Kaplan runner hubs, governors, gate hoists and hydraulic cylinders.
+      role_at_dams: Keep rotating and sliding equipment working and allow gates and turbine controls to operate reliably.
+      typical_sources:
+        - Lubricant manufacturers and distributors
+      used_in:
+        - Turbine guide and thrust bearings
+        - Governor and gate hydraulic systems
+        - Gate trunnions and hoists
+      durability_and_resilience: Leaks of oil into water can harm aquatic life and are subject to environmental requirements; many owners have adopted environmentally acceptable lubricants and greaseless bushings. Lubrication of gate components is a key reliability factor.
+    sources: [doe-wpto, usbr-design-standards]
+    related: ["concept:kaplan-turbine", "concept:radial-gate", "technology:turbine-governor-control", "segment:environmental-stewardship"]
+    last_verified: 2026-12-19

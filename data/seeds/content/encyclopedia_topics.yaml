@@ -1,0 +1,102 @@
+table: encyclopedia_topics
+items:
+  - slug: dam-fundamentals
+    name: Dam fundamentals
+    category: Engineering discipline
+    summary: The basic vocabulary of dams - what a dam is, its main parts, why it was built and how its owner keeps it safe. Start here if you are new to the subject.
+    details:
+      scope: Covers the anatomy of a dam (crest, abutments, foundation, spillway, outlet works, intake), the main dam types, the purposes dams serve (flood risk reduction, water supply, irrigation, hydropower, navigation, recreation, mine waste storage) and the core ideas of dam safety such as hazard potential classification, emergency action plans and potential failure modes.
+      why_it_matters: Every other topic in this encyclopedia builds on these terms. Engineers, emergency managers, regulators, utility staff and members of the public living downstream all need a shared vocabulary to understand inspection reports, inundation maps and public notices, and to take part in decisions about rehabilitation or removal.
+    sources: [fema-dam-safety-publications, usbr-design-standards, asdso, icold]
+    related: ["concept:crest", "concept:abutment", "concept:spillway", "concept:outlet-works", "concept:hazard-potential", "concept:emergency-action-plan", "course:dams-101", "sector:dams"]
+    last_verified: 2026-12-19
+  - slug: embankment-engineering
+    name: Embankment dam engineering
+    category: Engineering discipline
+    summary: How dams built from compacted soil and rock are designed, built and kept watertight and stable. Embankment dams are by far the most common dam type in the United States.
+    details:
+      scope: Zoning of embankments (impervious core, shells, filters, drains), selection and compaction of earthfill and rockfill, slope stability, seepage control, filter design, upstream slope protection with riprap, crest details and freeboard, and the surveillance needed to detect internal erosion, settlement and cracking.
+      why_it_matters: Embankment dams are vulnerable to two of the most important failure modes in dam engineering - internal erosion (piping) and overtopping - because soil can be carried away by flowing water. Modern design practice, especially properly designed filters and drains, was developed to control these mechanisms, and much of today's rehabilitation work brings older embankments up to that standard.
+    sources: [usbr-design-standards, usace-publications, fema-dam-safety-publications, ussd]
+    related: ["concept:impervious-core", "concept:filters-and-drains", "concept:internal-erosion", "concept:seepage", "concept:riprap", "facility:earthfill-embankment-dam", "facility:rockfill-dam", "safety:internal-erosion-and-seepage"]
+    last_verified: 2026-12-19
+  - slug: concrete-dam-engineering
+    name: Concrete and masonry dam engineering
+    category: Engineering discipline
+    summary: How gravity, arch, buttress and roller-compacted concrete dams resist the push of the reservoir, and how engineers manage cracking, uplift and aging of concrete.
+    details:
+      scope: Structural behaviour of gravity, arch and buttress dams; stability against sliding and overturning; uplift pressure and foundation drainage; concrete mix design, thermal control during construction and roller-compacted concrete placement; galleries, joints and waterstops; and long-term deterioration processes such as alkali-aggregate reaction and freeze-thaw damage.
+      why_it_matters: Concrete dams often impound large reservoirs in narrow valleys and many are decades old. Understanding how loads travel through the dam into its foundation and abutments, and how concrete changes over time, lets owners judge whether a dam still meets current criteria and plan repairs before problems develop.
+    sources: [usbr-design-standards, usace-publications, ferc-engineering-guidelines, icold]
+    related: ["concept:uplift-pressure", "concept:gallery", "concept:alkali-aggregate-reaction", "concept:grout-curtain", "facility:concrete-gravity-dam", "facility:arch-dam", "facility:roller-compacted-concrete-dam", "material:conventional-concrete"]
+    last_verified: 2026-12-19
+  - slug: hydraulics-and-spillways
+    name: Hydraulics and spillways
+    category: Engineering discipline
+    summary: How water is safely passed over, through or around a dam - spillways, gates, outlet works and energy dissipators - and the hydraulic phenomena engineers must control.
+    details:
+      scope: Spillway types (service, auxiliary and emergency spillways, ogee crests, chutes, labyrinth weirs, fuse plugs), spillway gates, outlet works and intakes, energy dissipation in stilling basins and plunge pools, the hydraulic jump, cavitation and erosion of chute surfaces, tailwater conditions, and physical and numerical hydraulic modelling.
+      why_it_matters: Spillways are the dam's safety valve during floods. Inadequate spillway capacity leads to overtopping, and deteriorated spillway chutes and foundations can fail under high flows, as the 2017 Oroville spillway incident showed. Good hydraulic design and maintenance keep floods passing in a controlled way.
+    sources: [usbr-design-standards, usace-publications, fema-dam-safety-publications, ferc-engineering-guidelines]
+    related: ["concept:spillway", "concept:auxiliary-spillway", "concept:stilling-basin", "concept:hydraulic-jump", "concept:cavitation", "concept:radial-gate", "incident:oroville-spillway-2017", "safety:overtopping-protection"]
+    last_verified: 2026-12-19
+  - slug: geotechnics-and-foundations
+    name: Geotechnics and foundations
+    category: Engineering discipline
+    summary: The ground beneath and beside a dam - how rock and soil foundations are investigated, treated and monitored so they carry the dam's load and limit seepage.
+    details:
+      scope: Site investigation (borings, geologic mapping, testing), foundation and abutment treatment, grout curtains and cutoff walls, seepage and uplift control, slope stability, earthquake response including liquefaction of loose saturated soils, and foundation instrumentation such as piezometers and inclinometers.
+      why_it_matters: Many historic dam failures, including St. Francis (1928) and Teton (1976), were rooted in foundation or abutment conditions. A dam is only as safe as the ground it rests on, so geotechnical engineering is central to both new design and the evaluation of existing dams.
+    sources: [usbr-design-standards, usace-publications, fema-dam-safety-publications, ussd]
+    related: ["concept:grout-curtain", "concept:liquefaction", "concept:seepage", "concept:abutment", "concept:piezometer", "safety:seismic-safety", "incident:teton-dam-1976", "incident:st-francis-dam-1928"]
+    last_verified: 2026-12-19
+  - slug: hydrology-and-floods
+    name: Hydrology and floods
+    category: Engineering discipline
+    summary: How engineers estimate the floods a dam must survive and how floods move through reservoirs and down river valleys.
+    details:
+      scope: Precipitation and runoff analysis, flood frequency and extreme flood estimation (including the probable maximum flood), inflow design floods, hydrographs, reservoir routing, dam breach and inundation modelling, and forecasting and early warning in real time.
+      why_it_matters: Spillway capacity, freeboard and emergency planning all depend on hydrologic analysis. As data, methods and climate conditions change, owners periodically re-evaluate whether their dams can safely pass extreme floods - one of the most common reasons for dam safety upgrades.
+    sources: [fema-dam-safety-publications, usbr-design-standards, usace-publications, usgs-water]
+    related: ["concept:probable-maximum-flood", "concept:inflow-design-flood", "concept:hydrograph", "concept:reservoir-routing", "concept:dam-breach-analysis", "regulation:fema-p94-inflow-design-floods", "safety:hydrologic-adequacy"]
+    last_verified: 2026-12-19
+  - slug: instrumentation-and-monitoring
+    name: Instrumentation and monitoring
+    category: Engineering discipline
+    summary: The instruments, inspections and data review that tell an owner how a dam is performing - and warn early when something changes.
+    details:
+      scope: Visual inspection, piezometers, weirs and flumes for seepage measurement, settlement monuments and survey, inclinometers, crack and joint meters, strong-motion accelerographs, reservoir and tailwater gauges, automated data acquisition, alarm thresholds and the engineering review of trends against expected behaviour.
+      why_it_matters: Instruments only add safety when their readings are reviewed by people who understand the potential failure modes they are meant to watch. Good monitoring programmes link each instrument to a specific question, set thresholds for action, and feed the emergency action plan when readings fall outside expected ranges.
+    sources: [fema-dam-safety-publications, usbr-dam-safety, usace-dam-safety, ferc-engineering-guidelines]
+    related: ["concept:piezometer", "concept:inclinometer", "concept:settlement-monument", "concept:weir", "technology:automated-dam-monitoring", "technology:geotechnical-instrumentation", "safety:performance-monitoring"]
+    last_verified: 2026-12-19
+  - slug: hydropower-equipment
+    name: Hydropower equipment
+    category: Engineering discipline
+    summary: The machines that turn falling water into electricity - turbines, generators, governors and the water passages that feed them.
+    details:
+      scope: Intakes, penstocks and surge tanks; reaction turbines (Francis and Kaplan) and impulse turbines (Pelton); draft tubes and tailraces; generators, excitation and protection; governors and unit control; pumped storage pump-turbines; and performance measures such as head, efficiency and capacity factor.
+      why_it_matters: Hydropower provides flexible, dispatchable electricity and grid services. Matching turbine type to head and flow, maintaining equipment that may be many decades old, and reducing effects on fish are central engineering challenges for owners and the equipment industry.
+    sources: [eia-hydropower-explained, doe-wpto, ornl-hydrosource, usbr-design-standards]
+    related: ["concept:francis-turbine", "concept:kaplan-turbine", "concept:pelton-wheel", "concept:penstock", "concept:hydraulic-head", "segment:hydropower", "facility:pumped-storage-project", "technology:turbine-governor-control"]
+    last_verified: 2026-12-19
+  - slug: reservoir-operations
+    name: Reservoir operations
+    category: Engineering discipline
+    summary: How operators decide when to store and when to release water, balancing flood risk, water supply, power, navigation, recreation and the environment.
+    details:
+      scope: Storage zones (flood control pool, conservation pool, dead storage), rule curves and water control manuals, release scheduling, forecast-informed operations, minimum flows, coordination with downstream users and emergency managers, and sedimentation management over a reservoir's life.
+      why_it_matters: A dam's benefits and its effects on people and rivers depend as much on how it is operated as on how it was built. Clear operating rules, good forecasts and communication with downstream communities reduce flood risk and conflict among water users.
+    sources: [usace-publications, usbr-dam-safety, usgs-water, fema-dam-safety-publications]
+    related: ["concept:rule-curve", "concept:flood-control-pool", "concept:dead-storage", "concept:minimum-flow", "concept:reservoir-sedimentation", "technology:hydrologic-forecasting", "segment:flood-risk-reduction"]
+    last_verified: 2026-12-19
+  - slug: environmental-engineering
+    name: Environmental engineering at dams
+    category: Engineering discipline
+    summary: How dams affect rivers, fish and water quality, and the engineering used to reduce those effects - from fish passage to environmental flows and dam removal.
+    details:
+      scope: Fish passage (ladders, lifts, bypasses, screens and fish-friendly turbines), environmental and minimum flows, water temperature and dissolved oxygen management, sediment transport and reservoir sedimentation, habitat restoration, and dam removal studies and monitoring.
+      why_it_matters: Dams change flow, temperature, sediment and connectivity in rivers. Federal laws such as the Clean Water Act, the Endangered Species Act and NEPA, and the hydropower licensing process, require owners to consider and mitigate these effects; good environmental engineering lets dams keep providing services with less harm to ecosystems.
+    sources: [noaa-fisheries, usfws-fish-passage, usgs-dam-removal, doe-wpto]
+    related: ["concept:fish-ladder", "concept:minimum-flow", "concept:reservoir-sedimentation", "segment:environmental-stewardship", "regulation:endangered-species-act", "regulation:clean-water-act-section-401", "course:rivers-reservoirs-and-the-environment"]
+    last_verified: 2026-12-19

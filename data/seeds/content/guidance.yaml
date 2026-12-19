@@ -1,0 +1,557 @@
+table: guidance_topics
+# Protective principles and organisational checklists for physical security, emergency preparedness and
+# resilience in the Dams Sector. Educational only. Checklists support discussion and planning; completing one does
+# not demonstrate compliance with any requirement. Physical security content stays at the level of principles:
+# nothing here describes site details, security postures or ways to defeat protective measures.
+items:
+  # ---------------------------------------------------------------- physical security
+  - slug: security-risk-management
+    name: Security risk management for dams
+    module: physical-security
+    category: Governance
+    summary: Treating security as a managed risk - identifying what matters most at a dam, what could threaten it, and what protection is proportionate - with clear ownership by leadership.
+    details:
+      principles:
+        - A named leader is accountable for security across physical, cyber and personnel domains
+        - Protective measures are proportionate to the consequences of loss, damage or misuse
+        - Security, dam safety, operations and IT/OT teams share one picture of risk
+        - Risk assessments are repeated on a schedule and after significant changes or events
+        - Assessment results and protective details are handled as sensitive information
+      checklist:
+        - Is there a written security policy approved by leadership?
+        - Has a security risk assessment been completed and reviewed within the planned interval?
+        - Are critical assets and functions (for example spillway and outlet control) identified?
+        - Are corrective actions funded, assigned and tracked to completion?
+        - Is sensitive security information marked and access to it limited to those who need it?
+        - Are voluntary assessments and resources from CISA and sector partners considered?
+      training_points:
+        - Why dams need security as well as safety programmes
+        - How to report a security concern and to whom
+        - Handling of sensitive information about the project
+    sources: [cisa-dams-sector, cisa-dams-ssp, nist-csf-2]
+    related: ["guidance:insider-risk-programs", "guidance:law-enforcement-coordination", "guidance:cross-sector-coordination", "threat:physical-cyber-convergence", "org:cisa", "control:physical-protection-of-control-systems"]
+    last_verified: 2026-12-19
+
+  - slug: access-control-and-perimeter
+    name: Access control and perimeter protection
+    module: physical-security
+    category: Access
+    summary: Making sure only authorised people and vehicles reach sensitive parts of a dam project, while respecting the public access to reservoirs and recreation areas that many projects provide.
+    details:
+      principles:
+        - Layer protection, with stronger controls closer to critical equipment and control rooms
+        - Grant access according to role and need, and remove it promptly when no longer needed
+        - Balance public recreation and access with protection of operational areas
+        - Protect control buildings, equipment rooms and communication paths as well as structures
+        - Keep access records and review them
+      checklist:
+        - Are operational areas clearly separated from public areas?
+        - Is there a documented process for issuing, reviewing and revoking keys, cards and codes?
+        - Are visitors and contractors escorted or otherwise supervised in operational areas?
+        - Are access records retained and periodically reviewed?
+        - Is access to remote or unstaffed equipment sites periodically checked?
+      training_points:
+        - Recognising and reporting unauthorised presence in operational areas
+        - Responsibilities when escorting visitors and contractors
+        - Protecting keys, badges and access codes
+    sources: [cisa-dams-sector, cisa-dams-ssp]
+    related: ["guidance:surveillance-and-detection", "guidance:security-risk-management", "control:physical-protection-of-control-systems", "technology:physical-security-systems", "segment:recreation"]
+    last_verified: 2026-12-19
+
+  - slug: surveillance-and-detection
+    name: Surveillance and detection
+    module: physical-security
+    category: Detection
+    summary: Using people, procedures and technology so that unusual activity at a dam is noticed and assessed in time to respond.
+    details:
+      principles:
+        - Detection is only useful when someone assesses alerts and can respond
+        - Combine staff observation, community reporting and technology
+        - Integrate physical security alerts with operations so unusual events are seen in context
+        - Protect security systems themselves, including their networks, from tampering
+        - Test detection systems regularly
+      checklist:
+        - Is it defined who monitors security alerts and how they escalate?
+        - Are detection and camera systems maintained and tested on a schedule?
+        - Are security system networks separated from business and control networks as appropriate?
+        - Do staff know how to report suspicious activity?
+        - Are false alarms tracked and causes addressed so alerts are not ignored?
+      training_points:
+        - What counts as suspicious activity and how to report it
+        - The "If You See Something, Say Something" approach to public reporting
+        - Preserving information for law enforcement
+    sources: [cisa-dams-sector, cisa-dams-ssp]
+    related: ["technology:physical-security-systems", "guidance:access-control-and-perimeter", "guidance:law-enforcement-coordination", "threat:physical-cyber-convergence", "control:ot-monitoring-and-anomaly-detection"]
+    last_verified: 2026-12-19
+
+  - slug: insider-risk-programs
+    name: Insider risk programmes
+    module: physical-security
+    category: Personnel
+    summary: Reducing the chance that someone with legitimate access - an employee, contractor or former worker - causes harm, whether deliberately or by mistake.
+    details:
+      principles:
+        - Most insider incidents are preventable through good management practices
+        - Apply least privilege for both physical and system access
+        - Remove access promptly when roles change or people leave
+        - Encourage a supportive culture where concerns can be raised safely
+        - Coordinate human resources, security, IT/OT and legal functions
+      checklist:
+        - Are background checks used where appropriate and lawful for sensitive roles?
+        - Is access removed on the day employment or a contract ends?
+        - Are critical operations designed so that no single person can cause serious harm unnoticed?
+        - Is there a confidential way to report concerns?
+        - Are privileged accounts and keys reviewed periodically?
+      training_points:
+        - Recognising concerning behaviours and reporting them appropriately
+        - Why access is limited to job needs
+        - Protecting credentials and not sharing accounts
+    sources: [cisa-dams-sector, nist-csf-2]
+    related: ["threat:insider-threat", "control:privileged-access-management", "guidance:security-risk-management", "guidance:workforce-development"]
+    last_verified: 2026-12-19
+
+  - slug: drone-awareness
+    name: Drone (UAS) awareness
+    module: physical-security
+    category: Emerging issues
+    summary: Small unmanned aircraft are useful tools for dam inspection, but unauthorised flights over dams can raise safety, privacy and security concerns. Owners should know the rules and whom to contact.
+    details:
+      principles:
+        - Drones are widely used legitimately for dam inspection and mapping
+        - Airspace is regulated by the Federal Aviation Administration; owners do not control it themselves
+        - Mitigation of drones is restricted by federal law; owners should report, not interfere
+        - Plan for drone sightings through coordination with law enforcement
+        - Manage the owner's own drone programme with clear policies
+      checklist:
+        - Is there a procedure for reporting unauthorised drone activity to law enforcement?
+        - Do staff know not to attempt to interfere with or disable aircraft?
+        - Does the owner's own drone use follow FAA rules and internal policy?
+        - Are drone-captured inspection images stored and shared appropriately?
+      training_points:
+        - The difference between legitimate and concerning drone activity
+        - What information to record and report
+        - Legal limits on counter-drone actions
+    sources: [cisa-dams-sector]
+    related: ["technology:drones-and-robotic-inspection", "guidance:law-enforcement-coordination", "guidance:surveillance-and-detection", "org:cisa"]
+    last_verified: 2026-12-19
+
+  - slug: law-enforcement-coordination
+    name: Law enforcement coordination
+    module: physical-security
+    category: Partnerships
+    summary: Building relationships with local, state and federal law enforcement before an event, so that reporting and response are fast and well informed.
+    details:
+      principles:
+        - Know the responsible agencies before you need them
+        - Share appropriate project information in advance, handled as sensitive
+        - Report suspicious activity through established channels, including fusion centres where available
+        - Include law enforcement in exercises
+        - Coordinate on cyber incidents with CISA and the FBI as well
+      checklist:
+        - Are current contacts for local, state and federal law enforcement on file?
+        - Have local agencies been invited to orientation visits?
+        - Is there a documented process for reporting suspicious activity?
+        - Are law enforcement partners included in EAP and security exercises?
+        - Is it known how to report a cyber incident to CISA or the FBI?
+      training_points:
+        - Who to call in different situations
+        - Information to provide when reporting
+        - Preserving evidence
+    sources: [cisa-dams-sector, cisa-dams-ssp, fema-nims]
+    related: ["guidance:surveillance-and-detection", "guidance:security-training-and-drills", "control:threat-information-sharing", "control:incident-response-planning", "org:cisa"]
+    last_verified: 2026-12-19
+
+  - slug: security-training-and-drills
+    name: Security training and drills
+    module: physical-security
+    category: Training
+    summary: Regular training and practice so that staff know their security responsibilities and can respond calmly and correctly when something unusual happens.
+    details:
+      principles:
+        - Every role has security responsibilities, not only security staff
+        - Training is refreshed and tailored to roles
+        - Drills and tabletop exercises test plans and reveal gaps
+        - Lessons from exercises lead to tracked improvements
+        - Physical and cyber scenarios are practised together where relevant
+      checklist:
+        - Do new employees and contractors receive security orientation?
+        - Is refresher training provided on a schedule?
+        - Are security scenarios included in tabletop exercises at least annually?
+        - Are after-action findings documented and tracked?
+        - Are cyber and physical security teams exercised together?
+      training_points:
+        - Reporting procedures
+        - Roles during a security incident
+        - Coordinating with operations so dam safety is maintained during a security event
+    sources: [cisa-dams-sector, fema-preparedness]
+    related: ["control:security-awareness-training", "control:tabletop-and-joint-exercises", "guidance:eap-exercises", "guidance:law-enforcement-coordination", "course:ot-cybersecurity-for-dams"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- emergency preparedness
+  - slug: eap-exercises
+    name: Emergency action plan exercises
+    module: emergency-preparedness
+    category: Exercises
+    summary: Practising the dam's emergency action plan with local emergency managers and responders, so that notification, decision making and evacuation work when needed.
+    details:
+      principles:
+        - A plan that has never been exercised is untested
+        - Exercises progress from orientation seminars and tabletop exercises to functional and full-scale exercises
+        - Include the owner, operators, emergency managers, the National Weather Service and responders
+        - Use realistic scenarios, including failures without a storm
+        - Capture lessons in an after-action report and update the plan
+      checklist:
+        - Has the EAP been reviewed and contacts updated in the last year?
+        - When was the last tabletop exercise, and who participated?
+        - Have notification procedures been tested by actually contacting the listed parties?
+        - Are after-action improvements tracked to completion?
+        - Is exercise design consistent with recognised exercise programmes?
+      training_points:
+        - Emergency classification levels and triggers
+        - Notification responsibilities
+        - How the EAP fits into local emergency operations plans
+    sources: [fema-dam-safety-publications, ecfr-18-12, fema-preparedness]
+    related: ["safety:emergency-action-plans", "regulation:fema-p64-emergency-action-planning", "guidance:warning-and-notification", "control:tabletop-and-joint-exercises", "course:emergency-action-planning"]
+    last_verified: 2026-12-19
+
+  - slug: warning-and-notification
+    name: Warning and notification
+    module: emergency-preparedness
+    category: Warning
+    summary: Getting timely, clear warnings from the dam operator to emergency managers, and from them to the people at risk downstream.
+    details:
+      principles:
+        - Warning time is the single most important factor in reducing loss of life
+        - The owner notifies emergency managers; emergency managers warn the public
+        - Use multiple, redundant communication paths
+        - Messages should be simple, specific and actionable
+        - Work with the National Weather Service, which issues flash flood warnings for dam failures
+      checklist:
+        - Does the EAP notification flowchart list current primary and backup contacts?
+        - Are there backup communications if power, phone or internet fail?
+        - Do emergency managers know which public alerting tools they will use?
+        - Are pre-scripted messages available for different emergency levels?
+        - Have notification paths been tested in the last year?
+      training_points:
+        - Who notifies whom, and when
+        - What information to give when notifying
+        - Avoiding delay while waiting for certainty
+    sources: [fema-dam-safety-publications, noaa-nws, fema-preparedness]
+    related: ["technology:emergency-notification-systems", "technology:flood-early-warning-systems", "safety:emergency-action-plans", "guidance:evacuation-coordination", "guidance:public-communication", "org:noaa"]
+    last_verified: 2026-12-19
+
+  - slug: evacuation-coordination
+    name: Evacuation coordination
+    module: emergency-preparedness
+    category: Response
+    summary: Planning with local emergency managers how people in a dam's inundation area would be moved to safety, including those who need extra help.
+    details:
+      principles:
+        - Evacuation decisions belong to local officials, informed by the dam owner
+        - Inundation maps and flood arrival times shape evacuation zones and routes
+        - Plan for people with access and functional needs, hospitals, schools and care facilities
+        - Evacuation routes should not themselves be flooded
+        - Plan for sheltering and re-entry as well as departure
+      checklist:
+        - Do local emergency managers have current inundation maps?
+        - Are evacuation zones and routes defined for dam emergencies?
+        - Are critical facilities in inundation areas identified?
+        - Is there a plan for re-entry decisions after the emergency?
+      training_points:
+        - How inundation maps are used to plan evacuations
+        - Roles of the owner versus local officials
+    sources: [fema-dam-safety-publications, fema-nims, fema-preparedness]
+    related: ["concept:inundation-map", "safety:downstream-consequence-awareness", "guidance:warning-and-notification", "incident:oroville-spillway-2017", "incident:edenville-sanford-2020", "sector:emergency-services"]
+    last_verified: 2026-12-19
+
+  - slug: flood-response-operations
+    name: Flood response operations
+    module: emergency-preparedness
+    category: Response
+    summary: How dam operators prepare for and manage large floods - monitoring forecasts, operating spillways and outlets, staffing the dam and keeping downstream partners informed.
+    details:
+      principles:
+        - Prepare before the flood season with equipment checks and staffing plans
+        - Use weather and river forecasts to plan releases early
+        - Follow approved flood operating procedures and communicate changes
+        - Staff the dam continuously during major events where needed
+        - Coordinate releases with downstream dams, communities and agencies
+      checklist:
+        - Are flood operating procedures current and available?
+        - Have gates, backup power and communications been tested before the flood season?
+        - Are thresholds defined for increased monitoring and staffing?
+        - Are downstream notifications defined for large releases?
+        - Are access routes to the dam usable during floods?
+      training_points:
+        - Reading forecast products
+        - Gate operation procedures and authority
+        - Recognising signs of distress during high water
+    sources: [noaa-nws, usace-dam-safety, fema-dam-safety]
+    related: ["technology:hydrologic-forecasting", "technology:gate-control-systems", "safety:operations-and-maintenance", "safety:hydrologic-adequacy", "concept:flood-control-pool", "segment:flood-risk-reduction"]
+    last_verified: 2026-12-19
+
+  - slug: post-event-inspection
+    name: Post-event inspection
+    module: emergency-preparedness
+    category: Recovery
+    summary: Inspecting a dam promptly and systematically after a flood, earthquake or other unusual event to confirm it is still safe.
+    details:
+      principles:
+        - Define in advance what events trigger a special inspection
+        - Use qualified inspectors with checklists focused on likely damage
+        - Prioritise structures whose failure would have the greatest consequences
+        - Compare monitoring data with pre-event readings
+        - Report findings to the regulator as required
+      checklist:
+        - Are trigger thresholds for post-event inspection defined (for example flood levels or earthquake magnitude and distance)?
+        - Are inspection checklists and contact lists prepared?
+        - Is safe access for inspectors planned?
+        - Are regulators notified as required after an event?
+      training_points:
+        - Signs of damage after floods and earthquakes
+        - Safe practices when inspecting damaged structures
+    sources: [fema-dam-safety-publications, ferc-dam-safety, asdso]
+    related: ["safety:routine-and-periodic-inspections", "safety:seismic-safety", "safety:performance-monitoring", "guidance:recovery-planning"]
+    last_verified: 2026-12-19
+
+  - slug: public-communication
+    name: Public communication
+    module: emergency-preparedness
+    category: Communication
+    summary: Communicating honestly and clearly with the public about dams, releases and emergencies, before, during and after events.
+    details:
+      principles:
+        - Build awareness of dams and inundation risk before emergencies
+        - Coordinate messages with emergency managers so the public hears one voice
+        - Be clear about what is known and unknown
+        - Use plain language and multiple channels
+        - Avoid releasing security-sensitive details
+      checklist:
+        - Is there a designated spokesperson and backup?
+        - Are templates prepared for releases, high flows and emergencies?
+        - Are public messages coordinated through a joint information system during emergencies?
+        - Is there regular outreach about water safety near dams, including dangerous currents below low-head dams?
+      training_points:
+        - Joint information principles under NIMS
+        - Explaining hazard classification without causing alarm
+    sources: [fema-nims, fema-dam-safety, asdso]
+    related: ["safety:downstream-consequence-awareness", "guidance:warning-and-notification", "safety:hazard-potential-classification", "segment:recreation"]
+    last_verified: 2026-12-19
+
+  - slug: mutual-aid-and-resources
+    name: Mutual aid and emergency resources
+    module: emergency-preparedness
+    category: Resources
+    summary: Arranging in advance for the people, equipment and materials a dam owner might need in an emergency, from engineers and contractors to pumps and stone.
+    details:
+      principles:
+        - Identify likely emergency needs before an event
+        - Pre-arrange contracts and agreements for engineering and construction support
+        - Know how to request state and federal assistance through emergency management
+        - Use NIMS-compatible resource typing and requests
+        - Keep lists current
+      checklist:
+        - Are emergency contracts or on-call arrangements in place?
+        - Is there a list of local sources for materials and equipment?
+        - Do staff know how to request help through the local emergency management agency?
+        - Are agreements with other owners or utilities documented?
+      training_points:
+        - The resource request process during emergencies
+        - What emergency repairs require regulator notification
+    sources: [fema-nims, fema-preparedness, asdso]
+    related: ["guidance:flood-response-operations", "guidance:spare-parts-and-supply-chain", "guidance:cross-sector-coordination", "org:fema"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- resilience
+  - slug: business-continuity
+    name: Business continuity
+    module: resilience
+    category: Continuity
+    summary: Keeping essential dam functions - safe water control, flood operations, power generation and water supply - going through disruptions such as power loss, cyber incidents or staff shortages.
+    details:
+      principles:
+        - Identify essential functions and how long each can be interrupted
+        - Plan for loss of power, communications, control systems, facilities and staff
+        - Maintain the ability to operate critical equipment manually
+        - Test continuity plans regularly
+        - Align with recognised continuity standards
+      checklist:
+        - Are essential functions and recovery time objectives documented?
+        - Can spillway and outlet gates be operated if control systems are unavailable?
+        - Is backup power tested under load?
+        - Are alternate staffing and work locations planned?
+        - Are continuity plans exercised and updated?
+      training_points:
+        - Manual operation procedures
+        - Roles during continuity events
+    sources: [iso-22301, fema-preparedness, nist-csf-2]
+    related: ["regulation:iso-22301", "control:manual-operation-fallback", "control:backup-and-recovery", "guidance:recovery-planning", "threat:ransomware"]
+    last_verified: 2026-12-19
+
+  - slug: climate-adaptation
+    name: Climate adaptation
+    module: resilience
+    category: Adaptation
+    summary: Preparing dams for changing patterns of rainfall, floods, drought, wildfire and temperature, which can affect both safety and the services dams provide.
+    details:
+      principles:
+        - Past records may not represent future floods and droughts
+        - Review hydrologic adequacy with current data and methods
+        - Consider wildfire effects on watershed runoff and debris
+        - Plan for drought impacts on water supply and hydropower
+        - Use adaptive approaches that can be adjusted as conditions change
+      checklist:
+        - When was the dam's hydrology last re-evaluated?
+        - Are post-wildfire runoff and debris considered for the watershed?
+        - Are operating rules reviewed for changing conditions?
+        - Are adaptation needs included in long-term capital plans?
+      training_points:
+        - How changing precipitation affects design floods
+        - Drought effects on reservoir operations and generation
+    sources: [noaa-nws, usgs-water, doe-wpto]
+    related: ["safety:hydrologic-adequacy", "guidance:asset-management", "segment:hydropower", "segment:water-supply-and-irrigation", "topic:hydrology-and-floods"]
+    last_verified: 2026-12-19
+
+  - slug: aging-infrastructure
+    name: Aging infrastructure
+    module: resilience
+    category: Asset condition
+    summary: Many U.S. dams were built decades ago. Age alone does not make a dam unsafe, but materials deteriorate, standards evolve and downstream conditions change, so old dams need deliberate attention.
+    details:
+      principles:
+        - Age is a reason for evaluation, not proof of deficiency
+        - Concrete, steel, mechanical and electrical components each age differently
+        - Older designs may lack features now considered essential, such as filters
+        - Plan for rehabilitation, replacement or removal well in advance
+        - Track condition consistently to support funding decisions
+      checklist:
+        - Is there a current condition assessment for the dam and its equipment?
+        - Are known deficiencies documented with plans and timelines?
+        - Are funding sources, including state and federal programmes, identified?
+        - Has removal been considered for dams that no longer serve a purpose?
+      training_points:
+        - Common deterioration mechanisms in embankments, concrete and equipment
+        - How condition differs from hazard potential classification
+    sources: [asdso, fema-hhpd, asce-infrastructure, usace-nid]
+    related: ["safety:rehabilitation-and-removal", "guidance:asset-management", "regulation:hhpd-grant-program", "concept:alkali-aggregate-reaction", "course:reading-dam-statistics"]
+    last_verified: 2026-12-19
+
+  - slug: asset-management
+    name: Asset management
+    module: resilience
+    category: Asset condition
+    summary: A disciplined way to know what assets a dam project has, what condition they are in, and how to invest in maintaining, repairing and replacing them over their life.
+    details:
+      principles:
+        - Maintain a complete inventory of civil, mechanical, electrical and control assets
+        - Base investment decisions on condition, criticality and risk
+        - Plan over the full life cycle, not year to year
+        - Link dam safety findings to capital planning
+        - Include OT and control system assets in the inventory
+      checklist:
+        - Is there a current asset register with condition ratings?
+        - Are critical assets identified?
+        - Is there a multi-year capital plan tied to risk?
+        - Are dam safety recommendations integrated with asset plans?
+      training_points:
+        - Condition assessment basics
+        - How risk is used to prioritise investment
+    sources: [usace-dam-safety, usbr-dam-safety, doe-wpto]
+    related: ["control:asset-inventory", "guidance:aging-infrastructure", "guidance:spare-parts-and-supply-chain", "safety:risk-informed-decision-making"]
+    last_verified: 2026-12-19
+
+  - slug: spare-parts-and-supply-chain
+    name: Spare parts and supply chain
+    module: resilience
+    category: Supply chain
+    summary: Making sure critical equipment can be repaired or replaced quickly, despite long lead times for large components such as gates, hoists, transformers and turbine parts.
+    details:
+      principles:
+        - Identify components with long lead times or single suppliers
+        - Hold critical spares or arrange access to shared inventories
+        - Assess supplier security and quality, including for control system components
+        - Document equipment specifications so replacements can be sourced
+        - Plan for obsolescence of control system hardware and software
+      checklist:
+        - Is there a list of critical spares and their storage locations?
+        - Are lead times known for major components?
+        - Are obsolete or unsupported control system components identified?
+        - Are vendor security expectations included in procurement?
+      training_points:
+        - Why spares matter for dam safety and continuity
+        - Secure handling of vendor-supplied equipment and software
+    sources: [cisa-dams-sector, isa-62443, doe-wpto]
+    related: ["control:vendor-and-supply-chain-risk", "control:secure-procurement", "threat:supply-chain-compromise", "guidance:asset-management", "category:gates-and-hydromechanical-equipment"]
+    last_verified: 2026-12-19
+
+  - slug: workforce-development
+    name: Workforce development
+    module: resilience
+    category: People
+    summary: Building and keeping the engineers, operators, technicians and security specialists that dam safety and operations depend on, and passing on knowledge before experienced staff retire.
+    details:
+      principles:
+        - Plan for retirements and capture institutional knowledge
+        - Combine dam safety, operations, OT and cybersecurity skills
+        - Use training from professional associations and agencies
+        - Cross-train to avoid single points of knowledge
+        - Support continuing education and certification
+      checklist:
+        - Are critical roles and successors identified?
+        - Is knowledge about the dam's history and operation documented?
+        - Do staff have access to dam safety and OT security training?
+        - Is cross-training in place for essential operations?
+      training_points:
+        - Available training from ASDSO, USSD, FEMA and CISA
+        - Documenting operational knowledge
+    sources: [asdso, ussd, fema-dam-safety, doe-wpto]
+    related: ["control:security-awareness-training", "guidance:security-training-and-drills", "org:asdso", "org:ussd", "course:dams-101"]
+    last_verified: 2026-12-19
+
+  - slug: cross-sector-coordination
+    name: Cross-sector coordination
+    module: resilience
+    category: Partnerships
+    summary: Dams depend on, and support, other critical infrastructure sectors - energy, water, transportation, communications and emergency services. Coordination helps manage those interdependencies.
+    details:
+      principles:
+        - Understand upstream dependencies (power, communications) and downstream dependents (water supply, navigation, grid)
+        - Participate in sector partnership structures and information sharing
+        - Share threat and incident information through trusted channels
+        - Plan jointly for cascading failures
+        - Keep shared information appropriately protected
+      checklist:
+        - Are key dependencies documented?
+        - Does the organisation participate in sector or regional partnerships?
+        - Are information sharing channels with CISA and sector partners in place?
+        - Are interdependencies considered in exercises?
+      training_points:
+        - The Dams Sector's role among the 16 critical infrastructure sectors
+        - How to share and receive threat information
+    sources: [cisa-dams-sector, cisa-sectors, cisa-dams-ssp]
+    related: ["sector:energy", "sector:water-and-wastewater", "sector:transportation-systems", "sector:emergency-services", "control:threat-information-sharing", "org:cisa"]
+    last_verified: 2026-12-19
+
+  - slug: recovery-planning
+    name: Recovery planning
+    module: resilience
+    category: Recovery
+    summary: Planning how a dam project returns to safe, normal operation after a damaging flood, earthquake, failure, or cyber incident.
+    details:
+      principles:
+        - Restore safety first, then services
+        - Pre-plan assessments, repairs and regulatory approvals
+        - Rebuild with lessons learned, not just to the previous condition
+        - Restore control systems from trusted, tested backups
+        - Communicate recovery progress to stakeholders
+      checklist:
+        - Is there a recovery plan covering structures, equipment and control systems?
+        - Are clean, tested backups of control system configurations kept offline?
+        - Are regulatory notification and approval steps for emergency repairs known?
+        - Are lessons learned captured after every significant event?
+      training_points:
+        - Safe restoration of operations
+        - Recovery roles and decision authority
+    sources: [nist-csf-2, nist-sp-800-61, fema-preparedness]
+    related: ["control:backup-and-recovery", "control:incident-response-planning", "guidance:business-continuity", "guidance:post-event-inspection", "regulation:nist-csf-2"]
+    last_verified: 2026-12-19

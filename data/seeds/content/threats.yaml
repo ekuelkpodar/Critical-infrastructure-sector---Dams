@@ -1,0 +1,573 @@
+table: threat_categories
+items:
+  - slug: ransomware
+    name: Ransomware
+    category: Extortion and disruption
+    summary: Ransomware is malicious software that makes systems or data unusable, usually by encrypting them, so that criminals can demand payment. Many groups also steal data first and threaten to publish it. Dam owners, utilities and the local governments that own many dams are all potential victims.
+    details:
+      business_consequences:
+        - Loss of business systems used for maintenance work orders, engineering records, billing, water accounting and power marketing
+        - Precautionary shutdown or isolation of control networks while the extent of an intrusion is determined, leading to reduced automation and more manual operation
+        - Loss of access to electronic copies of emergency action plans, drawings and inspection records if no offline copies exist
+        - Recovery costs, lost generation revenue and regulatory reporting obligations
+        - Exposure of sensitive engineering or employee information
+      defensive_principles:
+        - Assume corporate IT could be lost and make sure dams can still be operated safely, including locally and manually, without it
+        - Limit how far an intrusion can spread through segmentation and least privilege
+        - Make recovery dependable through offline or immutable backups that an intruder cannot reach
+        - Decide in advance who has authority to isolate networks and how operations continue while isolated
+      prevention:
+        - Require multifactor authentication for remote access, email and privileged accounts
+        - Remediate known exploited vulnerabilities on internet-facing systems promptly
+        - Separate business and control networks and restrict connections between them
+        - Filter malicious email and web content and train staff to report suspicious messages
+        - Limit administrative privileges and protect privileged credentials
+      detection:
+        - Centralise logs and alert on unusual authentication and administrative activity
+        - Monitor for unexpected mass file changes or large outbound data transfers
+        - Watch the IT/OT boundary for traffic that does not match approved flows
+        - Use endpoint protection where operationally suitable and vendor-supported
+      incident_response:
+        - Activate the incident response plan and establish clear leadership early
+        - Involve operations and dam safety staff before isolating anything that touches control systems
+        - Move to local or manual operation under approved procedures if supervisory systems are in doubt
+        - Preserve evidence and report to CISA or the FBI, and to regulators where required
+      recovery:
+        - Restore from offline, tested backups in a pre-agreed priority order
+        - Rebuild or verify systems before reconnecting them to control networks
+        - Reset credentials that may have been exposed
+        - Return to normal remote and automatic operation only after verification
+        - Capture lessons learned and update plans
+      workforce_education:
+        - How to recognise and report suspicious messages and system behaviour
+        - What to do, and not do, when a ransom note or unexpected lockout appears
+        - Manual and local operating procedures for gates, units and monitoring
+      guidance:
+        - CISA StopRansomware Guide
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-61 Rev. 3 incident response recommendations
+        - NIST SP 800-82 Rev. 3 for OT considerations
+    sources: [cisa-stopransomware, cisa-cpg, nist-sp-800-61, nist-sp-800-82r3]
+    related:
+      - threat:phishing-and-credential-theft
+      - threat:remote-access-compromise
+      - "MITIGATED_BY control:backup-and-recovery"
+      - "MITIGATED_BY control:network-segmentation"
+      - "MITIGATED_BY control:multi-factor-authentication"
+      - "MITIGATED_BY control:incident-response-planning"
+      - "MITIGATED_BY control:manual-operation-fallback"
+      - technology:corporate-it-systems
+    last_verified: 2026-12-19
+
+  - slug: phishing-and-credential-theft
+    name: Phishing and credential theft
+    category: Social engineering
+    summary: Phishing uses deceptive emails, text messages, phone calls or websites to trick people into revealing passwords, opening harmful files or taking actions such as changing payment details. Stolen credentials are one of the most common starting points for intrusions.
+    details:
+      business_consequences:
+        - Stolen usernames and passwords that open the way to further intrusion, including into remote access systems
+        - Malware introduced onto business systems
+        - Fraudulent payments or changes to supplier bank details
+        - Disclosure of sensitive engineering or personal information
+      defensive_principles:
+        - Expect that some deceptive messages will get through and someone will eventually be fooled
+        - Make a single mistaken click or stolen password insufficient to cause serious harm
+        - Encourage fast, blame-free reporting
+      prevention:
+        - Use email authentication and filtering to reduce spoofed and malicious messages
+        - Require phishing-resistant multifactor authentication where feasible, and multifactor authentication everywhere else
+        - Use separate credentials for OT systems that are never used for email or web browsing
+        - Verify payment and bank detail changes through a separate, known channel
+        - Restrict execution of unapproved software and macros
+      detection:
+        - Provide a simple reporting button or address and act on reports quickly
+        - Alert on impossible travel, unusual sign-in locations and repeated failures
+        - Monitor for new mailbox forwarding rules and unusual account changes
+      incident_response:
+        - Reset compromised credentials and revoke active sessions
+        - Check whether the same credentials could reach remote access or OT systems
+        - Search for and remove similar messages delivered to other staff
+      recovery:
+        - Review what the compromised account accessed
+        - Strengthen authentication for affected services
+        - Share anonymised lessons with staff
+      workforce_education:
+        - Recognising pressure tactics, urgency and impersonation
+        - Never sharing passwords or multifactor codes, including with apparent IT staff or vendors
+        - How and where to report, and that reporting a mistake is welcomed
+      guidance:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST Cybersecurity Framework 2.0 (Protect - awareness and training; identity management)
+        - CISA StopRansomware Guide
+    sources: [cisa-cpg, nist-csf-2, cisa-stopransomware]
+    related:
+      - threat:ransomware
+      - threat:remote-access-compromise
+      - "MITIGATED_BY control:multi-factor-authentication"
+      - "MITIGATED_BY control:security-awareness-training"
+      - "MITIGATED_BY control:privileged-access-management"
+      - technology:corporate-it-systems
+    last_verified: 2026-12-19
+
+  - slug: remote-access-compromise
+    name: Remote access compromise
+    category: Access and exposure
+    summary: Remote access compromise is the misuse of the connections that let staff and vendors reach systems from elsewhere, whether through stolen credentials, unpatched gateways or unmanaged third-party tools. At remote and unstaffed dams, remote access is both essential and a key risk.
+    details:
+      business_consequences:
+        - Unauthorised visibility into, or interference with, supervisory systems
+        - Loss of confidence in remote operation and a forced return to staffed or manual operation
+        - Costly investigation and rebuild of remote access infrastructure
+        - Regulatory reporting where facilities are subject to grid reliability standards
+      defensive_principles:
+        - Provide one well-protected, monitored path for remote access instead of many ad hoc ones
+        - Grant remote access only when needed, to the minimum systems, for a limited time
+        - Default remote sessions to view-only where operations allow
+        - Keep the ability to operate locally if remote access must be shut off
+      prevention:
+        - Require multifactor authentication and individual accounts for all remote access
+        - Broker sessions through hardened jump hosts or secure remote access platforms
+        - Patch remote access gateways promptly, prioritising the CISA Known Exploited Vulnerabilities Catalog
+        - Inventory and remove unapproved remote desktop tools and vendor modems
+        - Approve and time-limit vendor sessions
+      detection:
+        - Log every remote session and review logs regularly
+        - Alert on access outside approved windows or from unexpected locations
+        - Monitor for remote access software appearing on OT hosts
+      incident_response:
+        - Disable affected accounts and remote paths under a pre-agreed procedure
+        - Coordinate with operations so that remote paths can be closed without leaving sites unsupervised
+        - Check configuration and logic on systems the session could reach
+      recovery:
+        - Rebuild remote access with stronger controls before re-enabling
+        - Reissue credentials and review vendor access agreements
+        - Exercise the revised procedure
+      workforce_education:
+        - Why remote access rules exist and how to request access properly
+        - Recognising unexpected remote activity on operator screens and reporting it
+        - Vendor and contractor obligations when connecting
+      guidance:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-82 Rev. 3
+        - NERC CIP Reliability Standards (interactive remote access requirements, where applicable)
+        - Public context - the 2016 Department of Justice indictment concerning unauthorised access to a small New York dam's control system
+    sources: [cisa-cpg, nist-sp-800-82r3, nerc-cip, cisa-kev, doj-2016-iran-indictment]
+    related:
+      - threat:internet-exposed-ot
+      - threat:phishing-and-credential-theft
+      - "MITIGATED_BY control:secure-remote-access"
+      - "MITIGATED_BY control:multi-factor-authentication"
+      - "MITIGATED_BY control:vendor-and-supply-chain-risk"
+      - technology:remote-access-gateways
+      - "ASSOCIATED_WITH incident:bowman-avenue-dam-intrusion-2013"
+    last_verified: 2026-12-19
+
+  - slug: internet-exposed-ot
+    name: Internet-exposed operational technology
+    category: Access and exposure
+    summary: Control and monitoring devices that can be reached directly from the internet, sometimes without the owner realising it, are easy for opportunistic and targeted actors to find. Exposure is a long-standing concern in CISA guidance across water, energy and dam systems.
+    details:
+      business_consequences:
+        - Unauthorised viewing or manipulation of HMIs, controllers or monitoring devices
+        - Public disclosure of exposed systems and resulting reputational harm
+        - Emergency changes to architecture under time pressure
+      defensive_principles:
+        - No OT device should be directly reachable from the internet
+        - Know what you have exposed before someone else tells you
+        - Treat every external connection as an architecture decision with a named owner
+      prevention:
+        - Remove direct internet exposure and place necessary connections behind brokered, authenticated access
+        - Check vendor-installed cellular modems and remote support connections
+        - Change default credentials and disable unused services
+        - Use CISA's free vulnerability scanning service or similar external attack surface reviews
+      detection:
+        - Periodically review the organisation's external attack surface
+        - Alert on new inbound connections to OT networks
+        - Monitor for configuration changes on devices that were exposed
+      incident_response:
+        - Remove exposure in coordination with operations to avoid unsafe loss of monitoring
+        - Check exposed devices for unauthorised changes
+        - Report suspected compromise to CISA
+      recovery:
+        - Restore verified configurations
+        - Redesign connectivity through approved secure remote access
+        - Add exposure checks to change management
+      workforce_education:
+        - Why direct internet connections to control devices are unacceptable
+        - How to request connectivity properly
+      guidance:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - CISA Industrial Control Systems resources
+        - NIST SP 800-82 Rev. 3
+    sources: [cisa-cpg, cisa-ics, nist-sp-800-82r3]
+    related:
+      - threat:remote-access-compromise
+      - threat:misconfiguration-and-weak-defaults
+      - "MITIGATED_BY control:network-segmentation"
+      - "MITIGATED_BY control:asset-inventory"
+      - "MITIGATED_BY control:default-credential-elimination"
+      - technology:rtu-telemetry
+      - technology:low-head-and-conduit-hydropower
+    last_verified: 2026-12-19
+
+  - slug: legacy-ot-vulnerabilities
+    name: Legacy OT vulnerabilities
+    category: Technology lifecycle
+    summary: Dams and powerhouses often run control equipment for decades. Older systems may use unsupported operating systems, protocols without authentication and devices that cannot be patched, so they must be protected by other means.
+    details:
+      business_consequences:
+        - Known weaknesses that cannot be removed without major investment
+        - Difficulty obtaining spare parts and vendor support
+        - Higher effort to monitor and recover legacy systems
+      defensive_principles:
+        - Accept that some systems cannot be patched and compensate with architecture, monitoring and procedure
+        - Plan technology lifecycles as part of capital planning
+        - Prioritise by consequence, starting with gates, units and monitoring that matter most to safety
+      prevention:
+        - Isolate legacy systems in tightly controlled network zones
+        - Restrict and supervise any access to them
+        - Apply vendor-approved patches when they become available and can be tested
+        - Maintain spare hardware and verified software images
+      detection:
+        - Monitor legacy zones passively for unexpected communications
+        - Periodically compare running configurations and logic to approved baselines
+      incident_response:
+        - Have procedures to run affected equipment locally or manually
+        - Keep vendor and integrator contacts current
+      recovery:
+        - Restore from verified images and logic backups
+        - Use incidents and audits to justify modernisation
+      workforce_education:
+        - Understanding of legacy system limits and compensating controls
+        - Retaining knowledge of older equipment as staff retire
+      guidance:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+        - CISA Industrial Control Systems advisories
+    sources: [nist-sp-800-82r3, isa-62443, cisa-ics]
+    related:
+      - "MITIGATED_BY control:network-segmentation"
+      - "MITIGATED_BY control:vulnerability-and-patch-management"
+      - "MITIGATED_BY control:ot-monitoring-and-anomaly-detection"
+      - technology:plc-controllers
+      - guidance:aging-infrastructure
+      - threat:misconfiguration-and-weak-defaults
+    last_verified: 2026-12-19
+
+  - slug: supply-chain-compromise
+    name: Supply chain and third-party compromise
+    category: Supply chain
+    summary: Dam owners rely on equipment manufacturers, integrators, software suppliers, monitoring contractors and service providers. A weakness or compromise at any of them, in a product, an update or a trusted connection, can affect the owner.
+    details:
+      business_consequences:
+        - Malicious or vulnerable components introduced into control systems
+        - Intrusion through a trusted vendor connection
+        - Delays to projects or maintenance when a supplier is compromised or unavailable
+        - Exposure of sensitive engineering data held by contractors
+      defensive_principles:
+        - Know which suppliers have access to systems or sensitive information
+        - Write security expectations into procurement and contracts
+        - Verify what is delivered and supervise what is connected
+      prevention:
+        - Include security requirements in specifications for new control and monitoring equipment
+        - Verify the integrity of software and firmware before installation
+        - Require suppliers to notify incidents and vulnerabilities promptly
+        - Limit and supervise vendor remote and on-site access
+      detection:
+        - Monitor vendor sessions and new devices on OT networks
+        - Track vendor security advisories and CISA ICS advisories for installed products
+      incident_response:
+        - Suspend affected vendor access and coordinate with the supplier
+        - Assess which systems the compromised product or connection could affect
+      recovery:
+        - Replace or reinstall affected components from trusted sources
+        - Reassess the supplier relationship and contract terms
+      workforce_education:
+        - Procurement and engineering staff awareness of supply chain risk
+        - Recognising unexpected changes after vendor work
+      guidance:
+        - NIST Cybersecurity Framework 2.0 (Govern - cybersecurity supply chain risk management)
+        - ISA/IEC 62443-2-4 requirements for service providers (summary)
+        - CISA Cross-Sector Cybersecurity Performance Goals
+    sources: [nist-csf-2, isa-62443, cisa-cpg, cisa-ics]
+    related:
+      - "MITIGATED_BY control:vendor-and-supply-chain-risk"
+      - "MITIGATED_BY control:secure-procurement"
+      - "MITIGATED_BY control:secure-remote-access"
+      - technology:engineering-workstations
+      - technology:cloud-and-iiot-platforms
+      - guidance:spare-parts-and-supply-chain
+    last_verified: 2026-12-19
+
+  - slug: insider-threat
+    name: Insider threat
+    category: Insider
+    summary: An insider threat is harm caused, intentionally or not, by someone with authorised access, such as an employee, contractor or vendor. Most insider incidents involve mistakes or carelessness rather than malice, but both need defences.
+    details:
+      business_consequences:
+        - Unsafe or unauthorised changes to control systems or settings
+        - Disclosure of sensitive engineering or security information
+        - Sabotage or theft of equipment
+        - Loss of trust within teams
+      defensive_principles:
+        - Grant the minimum access needed and remove it promptly when roles change
+        - Require review and approval for significant changes
+        - Combine fairness and support for staff with clear accountability
+      prevention:
+        - Apply least privilege and separation of duties for critical changes
+        - Use individual accounts so actions are attributable
+        - Manage joiners, movers and leavers promptly, including vendors
+        - Conduct background checks consistent with law and policy for sensitive roles
+      detection:
+        - Log and review privileged actions and configuration changes
+        - Compare running configurations with approved baselines
+        - Provide confidential channels to report concerns
+      incident_response:
+        - Involve human resources, legal and security under a defined process
+        - Preserve evidence and revoke access promptly
+        - Verify the integrity of systems the person could change
+      recovery:
+        - Restore verified configurations
+        - Review access policies and supervision
+      workforce_education:
+        - Why access rules and change procedures exist
+        - How to raise concerns confidentially
+        - Handling of sensitive dam information
+      guidance:
+        - CISA insider threat mitigation resources
+        - NIST Cybersecurity Framework 2.0
+        - Dams Sector-Specific Plan
+    sources: [cisa-cpg, nist-csf-2, cisa-dams-ssp]
+    related:
+      - "MITIGATED_BY control:privileged-access-management"
+      - "MITIGATED_BY control:configuration-and-change-management"
+      - "MITIGATED_BY control:logging-and-log-review"
+      - guidance:insider-risk-programs
+      - threat:physical-cyber-convergence
+    last_verified: 2026-12-19
+
+  - slug: nation-state-ot-targeting
+    name: Nation-state targeting of operational technology
+    category: Advanced persistent threats
+    summary: Well-resourced state-sponsored actors may seek long-term access to critical infrastructure networks for intelligence or to hold systems at risk. U.S. agencies have publicly warned about such activity across multiple sectors, and the Dams Sector is considered within that broader threat environment.
+    details:
+      business_consequences:
+        - Persistent, hard-to-detect access to business and control networks
+        - Theft of sensitive engineering and operational information
+        - Potential for disruption during a geopolitical crisis
+        - Extensive and costly investigation and remediation
+      defensive_principles:
+        - Make intrusion and lateral movement difficult through segmentation and strong identity controls
+        - Invest in visibility so that unusual behaviour can be noticed
+        - Plan to operate safely in a degraded mode, including manual operation
+        - Participate in government and sector information sharing
+      prevention:
+        - Implement the CISA Cross-Sector Cybersecurity Performance Goals as a baseline
+        - Harden and patch internet-facing devices, prioritising known exploited vulnerabilities
+        - Separate IT and OT and minimise connections between them
+        - Protect privileged accounts and remove unused accounts
+      detection:
+        - Collect and retain logs long enough to investigate slow, stealthy activity
+        - Monitor OT networks for new connections, protocols and devices
+        - Use threat intelligence and advisories from CISA and partners to hunt for known behaviours
+      incident_response:
+        - Engage CISA and the FBI early
+        - Coordinate isolation decisions with operations and dam safety staff
+        - Use the MITRE ATT&CK for ICS knowledge base to structure analysis
+      recovery:
+        - Rebuild compromised infrastructure from trusted sources
+        - Reset credentials across affected domains
+        - Validate control system configurations before returning to normal operation
+      workforce_education:
+        - Leadership understanding of the strategic threat
+        - Staff awareness that well-resourced actors use legitimate tools and credentials
+      guidance:
+        - CISA Industrial Control Systems resources and advisories
+        - MITRE ATT&CK for ICS
+        - NIST SP 800-82 Rev. 3
+        - Public context - the 2016 Department of Justice indictment of Iranian nationals that included unauthorised access to a dam control system
+    sources: [cisa-ics, mitre-attack-ics, nist-sp-800-82r3, cisa-cpg, doj-2016-iran-indictment]
+    related:
+      - threat:remote-access-compromise
+      - threat:internet-exposed-ot
+      - "MITIGATED_BY control:threat-information-sharing"
+      - "MITIGATED_BY control:ot-monitoring-and-anomaly-detection"
+      - "MITIGATED_BY control:network-segmentation"
+      - "MITIGATED_BY control:manual-operation-fallback"
+      - "ASSOCIATED_WITH incident:bowman-avenue-dam-intrusion-2013"
+    last_verified: 2026-12-19
+
+  - slug: denial-of-service
+    name: Denial of service and communications loss
+    category: Extortion and disruption
+    summary: Denial of service is any attack or failure that makes systems or communications unavailable, from flooding a website or network link with traffic to disrupting the telemetry that carries dam data. For dams, loss of communications during a flood is a particular concern.
+    details:
+      business_consequences:
+        - Loss of public websites and customer services
+        - Interruption of telemetry, remote monitoring or emergency notifications
+        - Increased reliance on staffed and manual operation
+      defensive_principles:
+        - Build redundancy into critical communications
+        - Ensure operations can continue safely without remote connectivity
+        - Separate public-facing services from operational networks
+      prevention:
+        - Use diverse communication paths and carriers for critical data
+        - Work with internet service providers on denial-of-service protection for public services
+        - Keep control networks free of dependencies on public internet services
+      detection:
+        - Alarm on loss of communication and degraded data quality
+        - Monitor network utilisation and anomalies
+      incident_response:
+        - Switch to backup communications and staffed or local operation as needed
+        - Notify emergency management partners if warning capability is affected
+      recovery:
+        - Restore primary paths and review redundancy
+        - Test failover arrangements
+      workforce_education:
+        - Procedures for loss of SCADA or telemetry
+        - Use of backup communications such as radios and satellite phones
+      guidance:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-82 Rev. 3
+        - FEMA P-64 emergency action planning (communication redundancy)
+    sources: [cisa-cpg, nist-sp-800-82r3, fema-dam-safety-publications]
+    related:
+      - technology:rtu-telemetry
+      - technology:industrial-network-infrastructure
+      - technology:emergency-notification-systems
+      - "MITIGATED_BY control:manual-operation-fallback"
+      - "MITIGATED_BY control:incident-response-planning"
+      - guidance:warning-and-notification
+    last_verified: 2026-12-19
+
+  - slug: sensor-data-integrity
+    name: Sensor and data integrity threats
+    category: Data integrity
+    summary: Operators, engineers and forecasters act on data. If readings of reservoir level, gate position or dam instruments are wrong, whether from failure, error or tampering, people may make wrong decisions or miss a developing problem.
+    details:
+      business_consequences:
+        - Incorrect release or generation decisions
+        - Missed early signs of dam safety issues
+        - False alarms that erode trust in monitoring systems
+        - Questionable records for regulatory reporting
+      defensive_principles:
+        - Do not rely on a single sensor or data path for safety-critical decisions
+        - Cross-check automated data with independent measurements and visual observation
+        - Protect the integrity of data, thresholds and configurations, not only their availability
+      prevention:
+        - Provide redundant or diverse instruments for critical parameters
+        - Restrict who can change thresholds, calibrations and alarm settings
+        - Use authenticated communication where supported
+        - Calibrate and maintain instruments on schedule
+      detection:
+        - Compare related measurements for consistency, such as reservoir level against inflow and release
+        - Alarm on flat-lined, out-of-range or rapidly jumping values
+        - Review data quality during routine engineering reviews
+      incident_response:
+        - Verify readings in the field before acting on suspicious data where safe to do so
+        - Switch to manual readings and local indications
+        - Investigate whether the cause is failure, error or interference
+      recovery:
+        - Restore verified configurations and calibrations
+        - Annotate affected data records
+      workforce_education:
+        - Recognising implausible readings
+        - Procedures for verifying data during floods and emergencies
+      guidance:
+        - NIST SP 800-82 Rev. 3
+        - FERC Engineering Guidelines (instrumentation and monitoring)
+        - MITRE ATT&CK for ICS (impact on process data, for defensive understanding)
+    sources: [nist-sp-800-82r3, ferc-engineering-guidelines, mitre-attack-ics]
+    related:
+      - technology:automated-dam-monitoring
+      - technology:hmi-operator-stations
+      - technology:geotechnical-instrumentation
+      - "MITIGATED_BY control:ot-monitoring-and-anomaly-detection"
+      - "MITIGATED_BY control:configuration-and-change-management"
+      - safety:performance-monitoring
+    last_verified: 2026-12-19
+
+  - slug: physical-cyber-convergence
+    name: Physical and cyber convergence threats
+    category: Cyber-physical
+    summary: Physical and cyber security are intertwined at dams. Physical access to control rooms, remote cabinets or communication sites can bypass network defences, and networked cameras and access controllers can themselves be cyber targets.
+    details:
+      business_consequences:
+        - Tampering with control or communication equipment at remote sites
+        - Disabled surveillance or access control
+        - Combined events that stretch both security and operations teams
+      defensive_principles:
+        - Manage physical and cyber security risk together
+        - Protect the places where control systems and communications live
+        - Share information between security, IT, OT and operations teams
+      prevention:
+        - Control access to control rooms, gate houses, communication huts and equipment cabinets
+        - Segment and harden networked physical security devices
+        - Lock and alarm remote enclosures
+        - Escort and log visitors and contractors near critical equipment
+      detection:
+        - Monitor door and enclosure alarms alongside network alerts
+        - Correlate physical access records with system activity
+      incident_response:
+        - Joint response procedures for security, OT and operations staff
+        - Coordinate with local law enforcement
+      recovery:
+        - Inspect and verify equipment after physical intrusion
+        - Review site protection measures
+      workforce_education:
+        - Challenging unknown persons politely and reporting concerns
+        - Recognising signs of tampering
+      guidance:
+        - CISA Dams Sector resources
+        - Dams Sector-Specific Plan
+        - CISA Cross-Sector Cybersecurity Performance Goals
+    sources: [cisa-dams-sector, cisa-dams-ssp, cisa-cpg]
+    related:
+      - technology:physical-security-systems
+      - "MITIGATED_BY control:physical-protection-of-control-systems"
+      - guidance:access-control-and-perimeter
+      - guidance:security-risk-management
+      - threat:insider-threat
+    last_verified: 2026-12-19
+
+  - slug: misconfiguration-and-weak-defaults
+    name: Misconfiguration and weak defaults
+    category: Access and exposure
+    summary: Many security problems come not from sophisticated attacks but from devices left with default passwords, unnecessary services switched on, overly permissive firewall rules or undocumented changes. These are common in OT and comparatively cheap to fix.
+    details:
+      business_consequences:
+        - Easy routes in for opportunistic attackers
+        - Unexpected system behaviour after undocumented changes
+        - Difficulty recovering because the correct configuration is unknown
+      defensive_principles:
+        - Secure configuration is a baseline, not an option
+        - Every change should be planned, reviewed, recorded and reversible
+      prevention:
+        - Change all default credentials before devices go into service
+        - Disable unused ports, services and protocols
+        - Maintain documented configuration baselines
+        - Review firewall rules periodically and remove unused ones
+      detection:
+        - Compare running configurations with baselines
+        - Scan carefully, with operations approval, using methods safe for OT
+      incident_response:
+        - Correct misconfigurations through change management
+        - Check whether the weakness was exploited
+      recovery:
+        - Restore known-good configurations
+        - Update procurement and commissioning checklists
+      workforce_education:
+        - Secure commissioning practices for engineers and vendors
+        - Why change management applies to small changes too
+      guidance:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+    sources: [cisa-cpg, nist-sp-800-82r3, isa-62443]
+    related:
+      - "MITIGATED_BY control:default-credential-elimination"
+      - "MITIGATED_BY control:configuration-and-change-management"
+      - "MITIGATED_BY control:asset-inventory"
+      - threat:internet-exposed-ot
+      - threat:legacy-ot-vulnerabilities
+    last_verified: 2026-12-19

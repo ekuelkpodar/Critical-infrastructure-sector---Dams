@@ -1,0 +1,1230 @@
+table: encyclopedia_entries
+items:
+  - slug: abutment
+    name: Abutment
+    category: Structure
+    summary: The valley walls or sides of the foundation against which the ends of a dam rest. Abutments carry part of the dam's load and must resist seepage just like the foundation beneath it.
+    synonyms: [Left abutment, Right abutment, Dam abutment]
+    topics: [dam-fundamentals, geotechnics-and-foundations]
+    details:
+      definition: The part of the valley side (natural rock or soil) against which a dam is constructed. By convention the left and right abutments are named as seen by an observer looking downstream.
+      how_it_works: The dam transmits water load into its abutments as well as its foundation. For an arch dam much of the reservoir thrust is carried sideways into the abutments; for an embankment the abutments mainly provide a watertight, stable contact along the dam's ends. Abutments are usually excavated to sound material, cleaned and often grouted before the dam is placed against them.
+      why_it_matters: Weak, fractured or erodible abutment rock, and poorly treated contacts between the dam and the abutment, are classic paths for seepage and instability. Several historic failures, including St. Francis (1928), involved abutment or foundation conditions.
+      where_you_see_it:
+        - Both ends of the dam crest where it meets the hillside
+        - Seepage observation points and drains along the downstream abutment contact
+        - Grout curtains and drainage tunnels driven into abutment rock
+        - Geologic investigation reports for new and existing dams
+      safety_and_performance: Inspectors look for wet areas, springs, slides and erosion on the downstream abutment slopes and along the dam contact. Piezometers and seepage weirs in the abutments are monitored for changes that might signal developing seepage paths.
+      common_misconceptions:
+        - Abutments are not just scenery - they are a structural part of the dam system.
+        - Strong-looking rock can still contain joints or weak layers that need treatment.
+    sources: [usbr-design-standards, fema-dam-safety-publications, usace-publications]
+    related: ["topic:geotechnics-and-foundations", "concept:grout-curtain", "concept:seepage", "facility:arch-dam", "incident:st-francis-dam-1928"]
+    last_verified: 2026-12-19
+  - slug: crest
+    name: Crest
+    category: Structure
+    summary: The top of the dam. On embankments it is often a road or path; its elevation sets how high the reservoir can rise before water overtops the dam.
+    synonyms: [Dam crest, Top of dam]
+    topics: [dam-fundamentals]
+    details:
+      definition: The uppermost surface of the dam structure, excluding parapets or walls that are not part of the water-retaining section unless they are designed to be. The crest elevation is one of the most important numbers describing a dam.
+      how_it_works: The crest is set high enough above the maximum expected reservoir level to provide freeboard for waves, wind setup, settlement and uncertainty. On embankment dams the crest width is chosen for construction access, stability and resistance to cracking; it often carries a road and sometimes a parapet wall.
+      why_it_matters: If the reservoir rises above the lowest point of the crest the dam overtops. For embankment dams overtopping is one of the most frequent failure modes, so keeping the crest at its design elevation - and free of low spots from settlement or ruts - is essential.
+      where_you_see_it:
+        - Roads and walkways across dams
+        - Crest surveys that check for settlement and low spots
+        - Freeboard and inflow design flood calculations
+      safety_and_performance: Owners survey crest elevations periodically, repair settlement and erosion, and look for longitudinal or transverse cracking that might indicate movement. Vehicle traffic, animal burrows and utility trenches on the crest are managed because they can weaken it.
+      common_misconceptions:
+        - A small dip in the crest is not harmless; floods overtop the lowest point first and concentrate flow there.
+        - A parapet wall does not automatically add safe freeboard unless it was designed to hold back water.
+    sources: [fema-dam-safety-publications, usbr-design-standards]
+    related: ["concept:freeboard", "concept:overtopping", "concept:settlement-monument", "topic:dam-fundamentals", "safety:overtopping-protection"]
+    last_verified: 2026-12-19
+  - slug: freeboard
+    name: Freeboard
+    category: Hydraulics
+    summary: The vertical distance between the reservoir water surface and the top of the dam. It is the safety margin that keeps waves and floods from spilling over the crest.
+    synonyms: [Normal freeboard, Minimum freeboard, Residual freeboard]
+    topics: [dam-fundamentals, hydrology-and-floods]
+    details:
+      definition: The height of the dam crest above a specified reservoir level. Normal freeboard is measured from the normal operating level; minimum (or residual) freeboard is measured from the maximum level reached during the inflow design flood.
+      how_it_works: Designers add allowances for wind setup, wave run-up, settlement of the embankment, seismic slumping and uncertainty in flood estimates. The required freeboard depends on fetch (the open-water distance over which wind blows), wind speed, slope protection and dam type.
+      why_it_matters: Without enough freeboard, waves can splash over and erode an embankment crest even when the still-water level is below the top. Freeboard is the last margin of safety before overtopping.
+      where_you_see_it:
+        - Design reports and spillway adequacy studies
+        - Reservoir operating limits and rule curves
+        - Wave run-up protection such as riprap and parapet walls
+      safety_and_performance: Owners maintain freeboard by keeping spillways clear, repairing crest settlement and following operating rules. Reviews check whether freeboard remains adequate when flood estimates are updated.
+      common_misconceptions:
+        - Freeboard is not wasted storage; it is a deliberate safety allowance.
+        - Calm-water freeboard alone does not account for wind-driven waves.
+    sources: [usbr-design-standards, fema-dam-safety-publications, usace-publications]
+    related: ["concept:crest", "concept:overtopping", "concept:inflow-design-flood", "concept:riprap", "safety:overtopping-protection"]
+    last_verified: 2026-12-19
+  - slug: spillway
+    name: Spillway
+    category: Hydraulics
+    summary: The structure that safely passes flood water past a dam so the reservoir does not overtop it. It is often called the dam's safety valve.
+    synonyms: [Service spillway, Principal spillway, Overflow spillway]
+    topics: [hydraulics-and-spillways, dam-fundamentals]
+    details:
+      definition: A channel, chute, conduit or overflow section that conveys excess water from the reservoir to the river downstream. The service (or principal) spillway handles frequent floods; auxiliary or emergency spillways operate only during rarer events.
+      how_it_works: Water flows over a control section - such as an ogee crest, weir or gated opening - then down a chute, tunnel or conduit and into an energy dissipator such as a stilling basin, flip bucket or plunge pool. Gated spillways let operators control releases; ungated spillways pass flow automatically once the reservoir exceeds the crest elevation.
+      why_it_matters: Inadequate spillway capacity is a leading cause of dam overtopping, and deteriorated spillway chutes can themselves fail under high flows. The 2017 Oroville spillway incident drew national attention to spillway condition, design detailing and the foundations beneath chutes.
+      where_you_see_it:
+        - Concrete chutes beside or through dams
+        - Overflow sections built into concrete gravity dams
+        - Drop inlets and conduits through small embankment dams
+        - Grassed or rock channels used as auxiliary spillways
+      safety_and_performance: Owners inspect spillway slabs, joints, drains and walls; remove debris; test gates; and evaluate capacity against the current inflow design flood. Underdrains and joint details are checked because uplift and water entering cracks can lift slabs during high flows.
+      common_misconceptions:
+        - A spillway that has never been used is not necessarily safe; it may never have been tested by a large flood.
+        - Spillways do not cause flooding; they pass water that would otherwise overtop the dam and are operated to reduce downstream peaks where possible.
+    sources: [usbr-design-standards, fema-dam-safety-publications, ferc-engineering-guidelines, usace-publications]
+    related: ["concept:auxiliary-spillway", "concept:stilling-basin", "concept:radial-gate", "concept:labyrinth-weir", "incident:oroville-spillway-2017", "safety:hydrologic-adequacy"]
+    last_verified: 2026-12-19
+  - slug: auxiliary-spillway
+    name: Auxiliary spillway
+    category: Hydraulics
+    summary: A secondary spillway that operates only during large floods, after the main spillway is already carrying flow. It adds capacity without the cost of an enormous main spillway.
+    synonyms: [Emergency spillway, Secondary spillway]
+    topics: [hydraulics-and-spillways]
+    details:
+      definition: A spillway designed to operate infrequently, during floods larger than the service spillway is meant to handle alone. Some older documents use "emergency spillway" for the same idea.
+      how_it_works: Its crest is set above the service spillway crest so it only begins to flow at high reservoir levels. Auxiliary spillways are often unlined or lightly protected channels cut into rock or soil, or they may include fuse plugs, labyrinth weirs or concrete control sections. Designers accept some damage during rare flows provided the dam itself stays safe.
+      why_it_matters: Auxiliary spillways allow owners to pass very large floods economically. However, erosion of an auxiliary spillway channel can progress toward its control section; at Oroville in 2017 erosion downstream of the emergency spillway weir prompted a large precautionary evacuation.
+      where_you_see_it:
+        - Grass-lined channels around the end of small embankment dams
+        - Rock-cut channels on saddles of large reservoirs
+        - Fuse plug embankments that wash out at a set level
+      safety_and_performance: Engineers evaluate erodibility of the channel, the potential for headcutting toward the control section, and access for repairs. Vegetation, trees and debris are managed so flow is not blocked.
+      common_misconceptions:
+        - Rarely used does not mean unimportant; it may be essential to passing the design flood.
+        - Accepting some damage in a rare flood does not mean accepting failure of the dam.
+    sources: [usbr-design-standards, fema-dam-safety-publications, usace-publications]
+    related: ["concept:spillway", "concept:fuse-plug", "concept:labyrinth-weir", "concept:inflow-design-flood", "incident:oroville-spillway-2017"]
+    last_verified: 2026-12-19
+  - slug: outlet-works
+    name: Outlet works
+    category: Hydraulics
+    summary: The conduits, gates and valves that release water from a reservoir in a controlled way - for downstream needs, drawdown and emergencies.
+    synonyms: [Low-level outlet, Reservoir outlet, Regulating outlet]
+    topics: [hydraulics-and-spillways, reservoir-operations]
+    details:
+      definition: A combination of intake, conduit or tunnel, control gates or valves and an energy dissipator that releases water from the reservoir independently of the spillway.
+      how_it_works: Water enters an intake structure, passes through a conduit beneath or through the dam or a tunnel in the abutment, and is controlled by gates or valves before discharging into a stilling basin or channel. Guard gates upstream allow regulating valves to be maintained; some outlets serve water supply, irrigation or minimum flow needs.
+      why_it_matters: A working low-level outlet lets an owner lower the reservoir during an emergency or for repairs. Conduits through embankments are also a known location for internal erosion along their outside walls, so their condition is closely watched.
+      where_you_see_it:
+        - Gate towers rising from reservoirs
+        - Valve houses at the downstream toe
+        - Conduits through small embankment dams
+        - Releases for downstream water users and aquatic habitat
+      safety_and_performance: Owners exercise gates and valves, inspect conduits (often with cameras or remotely operated vehicles), and repair cracks and joint separations. Filter diaphragms or collars are added around conduits in modern practice to intercept seepage.
+      common_misconceptions:
+        - Outlet works are not a backup spillway; their capacity is usually far smaller than flood flows.
+        - Gates that are never exercised may not open when needed.
+    sources: [usbr-design-standards, fema-dam-safety-publications, usace-publications]
+    related: ["concept:intake-structure", "concept:internal-erosion", "concept:stilling-basin", "concept:minimum-flow", "facility:earthfill-embankment-dam", "safety:operations-and-maintenance"]
+    last_verified: 2026-12-19
+  - slug: intake-structure
+    name: Intake structure
+    category: Hydraulics
+    summary: The entrance where water leaves the reservoir to enter an outlet conduit, penstock or water supply pipe. Intakes usually include trash racks and gates.
+    synonyms: [Intake, Intake tower, Power intake]
+    topics: [hydraulics-and-spillways, hydropower-equipment]
+    details:
+      definition: A structure at the upstream end of a waterway that controls and screens flow entering a conduit, tunnel or penstock.
+      how_it_works: Trash racks keep debris out, gates or bulkheads allow the waterway to be closed for maintenance, and smooth entrance shapes reduce head loss and vortices. Multi-level or selective-withdrawal intakes draw water from different depths to manage downstream temperature and water quality.
+      why_it_matters: Intakes protect turbines and valves from debris, allow safe dewatering for inspection, and can improve the environmental performance of releases. Their gates are part of the system that lets an owner stop flow quickly.
+      where_you_see_it:
+        - Towers in reservoirs connected to the crest by bridges
+        - Openings on the upstream face of concrete dams
+        - Water supply intakes in municipal reservoirs
+      safety_and_performance: Operators clean trash racks, check for debris and ice, inspect gates and seals, and monitor head loss across racks. Fish screens at some intakes reduce entrainment.
+      common_misconceptions:
+        - An intake is not just a hole in the dam - it is an engineered structure with gates, racks and controlled flow paths.
+        - Selective withdrawal is about water quality, not quantity.
+    sources: [usbr-design-standards, usace-publications, doe-wpto]
+    related: ["concept:outlet-works", "concept:penstock", "concept:dead-storage", "topic:hydropower-equipment", "facility:storage-hydropower"]
+    last_verified: 2026-12-19
+  - slug: penstock
+    name: Penstock
+    category: Hydropower equipment
+    summary: The large pressurised pipe or tunnel that carries water from the intake down to the turbines in a hydropower plant.
+    synonyms: [Pressure conduit, Pressure shaft]
+    topics: [hydropower-equipment]
+    details:
+      definition: A closed conduit, usually steel or concrete-lined, that conveys water under pressure from the intake or surge tank to the turbine.
+      how_it_works: The penstock converts the elevation of the reservoir into water pressure at the turbine. It is designed for static pressure plus transient pressure rises (water hammer) that occur when turbine gates close. Anchors, supports and expansion joints carry the forces on exposed penstocks.
+      why_it_matters: Penstocks are high-energy components; a rupture can release large volumes of water rapidly and damage the powerhouse. Their integrity also governs how quickly a unit may be loaded or shut down.
+      where_you_see_it:
+        - Steel pipes running down hillsides to a powerhouse
+        - Embedded conduits through concrete dams
+        - Rock tunnels and pressure shafts at high-head plants
+      safety_and_performance: Owners inspect coatings, welds, joints, supports and wall thickness, and control gate closure times to limit transient pressures. Surge tanks or relief valves protect long penstocks.
+      common_misconceptions:
+        - A penstock is not simply a large water pipe - it must withstand rapid pressure transients.
+        - Buried or embedded penstocks still need inspection.
+    sources: [usbr-design-standards, doe-wpto, eia-hydropower-explained]
+    related: ["concept:surge-tank", "concept:hydraulic-head", "concept:intake-structure", "concept:francis-turbine", "facility:storage-hydropower", "material:structural-steel"]
+    last_verified: 2026-12-19
+  - slug: tailrace
+    name: Tailrace
+    category: Hydropower equipment
+    summary: The channel or tunnel that returns water from the turbines back to the river below a hydropower plant.
+    synonyms: [Tailrace channel, Tailrace tunnel]
+    topics: [hydropower-equipment, environmental-engineering]
+    details:
+      definition: The waterway downstream of the turbine draft tubes that carries discharged water back to the river or lower reservoir.
+      how_it_works: Water leaves the draft tube at low velocity and flows through the tailrace. The tailrace water level (tailwater) affects the net head available to the turbines and the submergence needed to prevent cavitation.
+      why_it_matters: Tailrace conditions influence plant efficiency, the safety of people near the plant when flows change suddenly, and fish behaviour, since migrating fish are attracted to strong flows.
+      where_you_see_it:
+        - Outflow areas below powerhouses
+        - Tailrace tunnels at underground plants
+        - Fishing restrictions and warning signs below dams
+      safety_and_performance: Owners post warnings because flows can rise rapidly when units start. Tailrace erosion, debris and sediment deposition are monitored.
+      common_misconceptions:
+        - Calm water below a powerhouse can become fast and dangerous within minutes.
+        - The tailrace is not the same as the spillway channel.
+    sources: [doe-wpto, eia-hydropower-explained, usbr-design-standards]
+    related: ["concept:tailwater", "concept:draft-tube", "concept:hydraulic-head", "topic:hydropower-equipment", "facility:run-of-river-hydropower"]
+    last_verified: 2026-12-19
+  - slug: cofferdam
+    name: Cofferdam
+    category: Structure
+    summary: A temporary dam built to keep a work area dry while a permanent dam or repair is constructed.
+    synonyms: [Temporary dam]
+    topics: [dam-fundamentals]
+    details:
+      definition: A temporary barrier - of earth, rock, sheet piling, cells or concrete - that encloses or diverts water away from a construction site.
+      how_it_works: River flow is diverted through tunnels, conduits or part of the channel while cofferdams protect the excavation. Pumps remove seepage. Cofferdams are sized for a construction-period flood chosen by weighing risk against cost; some are incorporated into the permanent dam.
+      why_it_matters: Overtopping or failure of a cofferdam can flood a work site, endanger workers and damage partly completed structures. Diversion and cofferdam planning is a major part of dam construction risk management.
+      where_you_see_it:
+        - New dam construction sites
+        - Spillway and outlet repair projects
+        - Dam removal projects that stage work in phases
+      safety_and_performance: Contractors monitor river forecasts, maintain evacuation plans for workers, and inspect cofferdams for seepage and erosion.
+      common_misconceptions:
+        - Temporary does not mean low-risk; cofferdams can hold back significant water.
+        - Cofferdams are designed for a chosen flood size, not every possible flood.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["topic:dam-fundamentals", "concept:seepage", "concept:overtopping", "safety:rehabilitation-and-removal", "facility:diversion-dam"]
+    last_verified: 2026-12-19
+  - slug: impervious-core
+    name: Impervious core
+    category: Structure
+    summary: The central zone of low-permeability soil, usually clay-rich, that acts as the watertight barrier inside a zoned embankment dam.
+    synonyms: [Clay core, Earth core, Central core]
+    topics: [embankment-engineering]
+    details:
+      definition: A zone of fine-grained, compacted soil within an embankment dam that limits seepage through the dam. Cores may be central or inclined toward the upstream side.
+      how_it_works: The core's low permeability causes most of the water pressure drop across the dam to occur within it. More permeable shells of sand, gravel or rock on either side provide stability, while filters on the downstream face of the core prevent core particles from being carried away by seepage.
+      why_it_matters: A cracked or poorly compacted core, or one without proper filters, can allow concentrated leaks that start internal erosion. Teton Dam (1976) failed by internal erosion that began in its core material in the foundation key trench.
+      where_you_see_it:
+        - Cross-section drawings of zoned earthfill and rockfill dams
+        - Borrow areas where clay is excavated for construction
+        - Laboratory testing of soil gradation and plasticity
+      safety_and_performance: Designers control moisture and compaction during construction and specify filters compatible with the core. Owners monitor piezometers and seepage to confirm the core is performing as intended.
+      common_misconceptions:
+        - The core does not stop all seepage; it controls it so that filters and drains can handle the remainder safely.
+        - A core alone is not enough; modern dams rely on core-plus-filter systems.
+    sources: [usbr-design-standards, fema-dam-safety-publications, usace-publications]
+    related: ["concept:filters-and-drains", "concept:internal-erosion", "concept:phreatic-surface", "material:clay-core-material", "facility:earthfill-embankment-dam", "incident:teton-dam-1976"]
+    last_verified: 2026-12-19
+  - slug: filters-and-drains
+    name: Filters and drains
+    category: Structure
+    summary: Carefully graded zones of sand and gravel that let seepage water pass while holding soil particles in place. They are the main defence against internal erosion in embankment dams.
+    synonyms: [Filter zone, Chimney filter, Blanket drain, Filter diaphragm]
+    topics: [embankment-engineering, geotechnics-and-foundations]
+    details:
+      definition: A filter is a zone of granular material sized so that the soil it protects cannot pass through its pores, while water can. A drain is a more permeable zone that collects filtered seepage and carries it safely out of the dam.
+      how_it_works: Engineers design filters using particle-size criteria relative to the base soil (filter compatibility). A typical modern embankment has a vertical or inclined chimney filter downstream of the core, connected to a horizontal blanket drain that discharges at the toe. Filter diaphragms or collars surround conduits. Filters must be clean (low fines) so they do not crack and hold an open path.
+      why_it_matters: Properly designed filters are widely regarded as one of the most important advances in embankment dam safety. They stop internal erosion even if cracks or concentrated leaks form in the core. Many older dams built before modern filter criteria are being retrofitted with filters at the downstream toe.
+      where_you_see_it:
+        - Chimney and blanket drains in modern embankment cross-sections
+        - Filter berms added during dam rehabilitation
+        - Filter diaphragms around outlet conduits
+        - Toe drains and outfall pipes discharging clear water
+      safety_and_performance: Owners measure drain flows and check whether water is clear or carries sediment - cloudy seepage can indicate soil movement. Drains are kept free of roots and clogging.
+      common_misconceptions:
+        - Coarser is not always better; a filter too coarse for the soil will let particles through.
+        - Geotextile fabric is not a direct substitute for granular filters in critical dam zones without careful engineering review.
+    sources: [usbr-design-standards, fema-dam-safety-publications, usace-publications, ussd]
+    related: ["concept:internal-erosion", "concept:impervious-core", "concept:toe-drain", "material:filter-sand-and-gravel", "safety:internal-erosion-and-seepage", "topic:embankment-engineering"]
+    last_verified: 2026-12-19
+  - slug: riprap
+    name: Riprap
+    category: Structure
+    summary: A layer of large, durable rock placed on slopes and channels to protect soil from waves and fast-moving water.
+    synonyms: [Slope protection, Armor stone, Rock armor]
+    topics: [embankment-engineering, hydraulics-and-spillways]
+    details:
+      definition: Graded, angular rock placed over a bedding or filter layer to resist erosion from wave action, currents or spillway flows.
+      how_it_works: Individual stones are large and heavy enough that waves or flowing water cannot move them, and the layer is thick enough to interlock. A bedding layer or geotextile beneath stops the underlying soil from washing out through gaps in the rock.
+      why_it_matters: Without slope protection, waves can carve beaches or scarps into the upstream face of an embankment, reducing freeboard and stability. Riprap also protects channels below spillways and outlets.
+      where_you_see_it:
+        - Upstream faces of embankment dams
+        - Spillway approach and exit channels
+        - Levee slopes and riverbanks
+      safety_and_performance: Inspectors look for displaced or weathered stones, sloughing and missing bedding. Rock quality (durability against freeze-thaw and wetting-drying) is tested before placement.
+      common_misconceptions:
+        - Any rock is not riprap; size, gradation, shape and durability all matter.
+        - Riprap placed without a proper bedding layer can fail even if the stones are large.
+    sources: [usbr-design-standards, usace-publications, fema-dam-safety-publications]
+    related: ["material:riprap-stone", "concept:freeboard", "concept:stilling-basin", "facility:earthfill-embankment-dam", "facility:levee-system"]
+    last_verified: 2026-12-19
+  - slug: toe-drain
+    name: Toe drain
+    category: Structure
+    summary: A drain along the downstream base (toe) of an embankment that collects seepage and carries it away so it can be measured.
+    synonyms: [Toe drainage system, Collector drain]
+    topics: [embankment-engineering, instrumentation-and-monitoring]
+    details:
+      definition: A perforated pipe or gravel trench, surrounded by filter material, installed at or near the downstream toe of an embankment dam.
+      how_it_works: Seepage passing through or under the dam is intercepted by the drain, conveyed in pipes to outfalls and measured at weirs or flumes. Inspection manholes allow camera inspection and cleaning.
+      why_it_matters: Toe drains lower water pressures in the downstream slope, improving stability, and provide a single point where the owner can watch seepage quantity and clarity.
+      where_you_see_it:
+        - Outfall pipes discharging along the downstream toe
+        - Seepage measurement weirs
+        - Rehabilitation projects that replace clogged drains
+      safety_and_performance: Owners record flows regularly and correlate them with reservoir level. Sudden changes, muddy water or loss of flow (which may mean clogging) are investigated.
+      common_misconceptions:
+        - A dry drain is not always good news; it may be clogged.
+        - Seepage at a drain outfall is normal - what matters is whether it is clear and stable.
+    sources: [usbr-design-standards, fema-dam-safety-publications]
+    related: ["concept:filters-and-drains", "concept:weir", "concept:seepage", "safety:performance-monitoring", "facility:earthfill-embankment-dam"]
+    last_verified: 2026-12-19
+  - slug: relief-wells
+    name: Relief wells
+    category: Geotechnics
+    summary: Vertical wells installed downstream of a dam or levee to release water pressure in permeable foundation layers before it can heave the ground.
+    synonyms: [Pressure relief wells]
+    topics: [geotechnics-and-foundations, embankment-engineering]
+    details:
+      definition: Screened wells that penetrate a pervious foundation layer beneath a less permeable top stratum, allowing confined groundwater to discharge in a controlled way.
+      how_it_works: When the reservoir or river is high, pressure builds in sand and gravel layers under the dam or levee. Relief wells give that water a filtered exit, lowering pressure under the landside blanket and reducing the risk of heave and sand boils.
+      why_it_matters: Excess underseepage pressure can lift the ground surface at the toe, leading to boils and backward erosion piping in the foundation - a significant concern for levees along large rivers.
+      where_you_see_it:
+        - Rows of well heads along the landside toe of levees
+        - Downstream toes of dams on alluvial foundations
+      safety_and_performance: Wells lose efficiency over time due to clogging and biofouling, so owners pump-test, clean and rehabilitate them. Flows and pressures are monitored during high water.
+      common_misconceptions:
+        - Water flowing from relief wells during floods usually means they are working.
+        - Relief wells do not stop seepage; they manage its pressure.
+    sources: [usace-publications, usace-levee-safety, fema-dam-safety-publications]
+    related: ["concept:seepage", "concept:internal-erosion", "concept:piezometer", "facility:levee-system", "safety:internal-erosion-and-seepage"]
+    last_verified: 2026-12-19
+  - slug: piezometer
+    name: Piezometer
+    category: Instrumentation
+    summary: An instrument that measures water pressure inside a dam or its foundation. Piezometers show how seepage and pore pressure behave as the reservoir rises and falls.
+    synonyms: [Pore pressure gauge, Observation well (related)]
+    topics: [instrumentation-and-monitoring, geotechnics-and-foundations]
+    details:
+      definition: A device installed in soil, rock or concrete to measure pore water pressure or groundwater level at a specific point.
+      how_it_works: Open standpipe piezometers are measured with a probe lowered down the pipe. Vibrating-wire, pneumatic and other sealed piezometers convert pressure to an electrical or pneumatic signal that can be read manually or by an automated data acquisition system.
+      why_it_matters: Pore pressure controls the stability of embankments and the uplift on concrete dams. Rising piezometric levels can indicate clogging drains, new seepage paths or cracking, giving early warning of potential failure modes.
+      where_you_see_it:
+        - Instrument houses and readout panels on dams
+        - Data plots comparing pressure with reservoir level
+        - Monitoring sections in foundations and abutments
+      safety_and_performance: Readings are compared with expected behaviour and historical trends, with thresholds that trigger engineering review. Malfunctioning instruments are replaced because a gap in data can hide a developing problem.
+      common_misconceptions:
+        - A single reading means little; trends and correlation with reservoir level are what matter.
+        - More instruments do not automatically mean more safety if no one reviews the data.
+    sources: [fema-dam-safety-publications, usbr-dam-safety, usace-dam-safety]
+    related: ["concept:phreatic-surface", "concept:uplift-pressure", "technology:geotechnical-instrumentation", "technology:automated-dam-monitoring", "safety:performance-monitoring", "topic:instrumentation-and-monitoring"]
+    last_verified: 2026-12-19
+  - slug: inclinometer
+    name: Inclinometer
+    category: Instrumentation
+    summary: An instrument that measures sideways movement of the ground below the surface, used to detect slope movement in embankments, abutments and reservoir rims.
+    synonyms: [Slope inclinometer]
+    topics: [instrumentation-and-monitoring, geotechnics-and-foundations]
+    details:
+      definition: A grooved casing installed in a borehole and surveyed with a probe (or fitted with fixed in-place sensors) to measure changes in tilt with depth.
+      how_it_works: Repeated surveys compare the casing profile with the initial reading. The depth where deflection concentrates reveals the location of a shear zone; the rate shows whether movement is accelerating.
+      why_it_matters: Slope instability of an embankment, abutment or reservoir rim can threaten a dam. Inclinometers detect movement long before it is visible at the surface.
+      where_you_see_it:
+        - Embankment slopes after earthquakes or high reservoir levels
+        - Landslide areas around reservoirs
+        - Construction monitoring of new fills
+      safety_and_performance: Data are reviewed for trends and acceleration; in-place sensors can be connected to automated alarms. Casings are protected from damage.
+      common_misconceptions:
+        - Small, steady movements can be normal settlement; acceleration is the warning sign.
+        - Inclinometers measure where movement happens, not just whether it happens.
+    sources: [fema-dam-safety-publications, usbr-dam-safety, usace-publications]
+    related: ["concept:settlement-monument", "concept:piezometer", "technology:geotechnical-instrumentation", "safety:performance-monitoring", "topic:instrumentation-and-monitoring"]
+    last_verified: 2026-12-19
+  - slug: settlement-monument
+    name: Settlement monument
+    category: Instrumentation
+    summary: A fixed survey marker on a dam whose position is measured over time to track settlement and movement.
+    synonyms: [Survey monument, Movement point, Deformation monument]
+    topics: [instrumentation-and-monitoring]
+    details:
+      definition: A benchmark or target set into the crest, slopes or structures of a dam, surveyed against stable reference points away from the dam.
+      how_it_works: Surveyors use levelling, total stations or GNSS to measure vertical and horizontal changes. Results are plotted over time and compared with expected consolidation and seasonal movement. Satellite radar and drones increasingly complement traditional surveys.
+      why_it_matters: Excessive or uneven settlement can reduce freeboard, open cracks in embankments and misalign concrete joints and gates. Movement trends are a key indicator of structural behaviour.
+      where_you_see_it:
+        - Small brass caps or pins along the dam crest
+        - Periodic survey reports in dam safety files
+      safety_and_performance: Owners maintain undisturbed monuments and reference benchmarks, and investigate unexpected movement promptly.
+      common_misconceptions:
+        - Some settlement after construction is normal and expected.
+        - A monument that is damaged or reset breaks the record; protecting it matters.
+    sources: [fema-dam-safety-publications, usbr-dam-safety, usace-dam-safety]
+    related: ["concept:crest", "concept:inclinometer", "technology:satellite-insar-monitoring", "technology:structural-health-monitoring", "safety:performance-monitoring"]
+    last_verified: 2026-12-19
+  - slug: weir
+    name: Weir
+    category: Hydraulics
+    summary: An overflow structure with a known shape. Weirs control water levels and, because flow over them follows predictable formulas, are used to measure seepage and streamflow.
+    synonyms: [V-notch weir, Measuring weir, Overflow weir]
+    topics: [hydraulics-and-spillways, instrumentation-and-monitoring]
+    details:
+      definition: A barrier over which water flows, with a crest geometry (sharp-crested, broad-crested, V-notch, rectangular) that gives a reliable relationship between upstream water depth and discharge.
+      how_it_works: Measuring the head of water above the weir crest allows discharge to be calculated using standard equations. Small V-notch weirs are common for measuring dam seepage; larger weirs form spillway controls or low river structures.
+      why_it_matters: Seepage weirs provide the quantitative record that shows whether a dam's seepage is stable, increasing or carrying sediment. Low-head weirs in rivers can also create dangerous recirculating currents for swimmers and boaters.
+      where_you_see_it:
+        - Small seepage measurement boxes below embankment dams
+        - Ogee and broad-crested spillway control sections
+        - Low-head river weirs ("low-head dams") in towns
+      safety_and_performance: Weirs must be kept clean and level for accurate readings. Public safety programmes warn about the hazardous hydraulic roller that can form below low-head dams.
+      common_misconceptions:
+        - A low weir is not harmless; the recirculating current below can trap people.
+        - Readings are only meaningful if the weir crest is clean and undamaged.
+    sources: [usbr-design-standards, fema-dam-safety-publications, asdso]
+    related: ["concept:toe-drain", "concept:seepage", "concept:labyrinth-weir", "concept:spillway", "facility:diversion-dam"]
+    last_verified: 2026-12-19
+  - slug: stilling-basin
+    name: Stilling basin
+    category: Hydraulics
+    summary: A concrete basin at the bottom of a spillway or outlet where fast-moving water is slowed down so it does not erode the river channel.
+    synonyms: [Energy dissipator, Stilling pool]
+    topics: [hydraulics-and-spillways]
+    details:
+      definition: A structure designed to dissipate the kinetic energy of high-velocity flow, usually by forcing a hydraulic jump to form within a protected concrete apron.
+      how_it_works: Chute blocks, baffle blocks and an end sill help stabilise the hydraulic jump within the basin across a range of flows and tailwater levels. The basin's length and floor elevation are set from model studies and design guidance.
+      why_it_matters: Without energy dissipation, spillway flows would scour the riverbed and could undermine the spillway or the dam itself. Basin floors are subject to abrasion, cavitation and uplift.
+      where_you_see_it:
+        - Below spillway chutes and outlet works
+        - Concrete aprons with rows of baffle blocks
+      safety_and_performance: Owners dewater or dive-inspect basins for abrasion from rocks and debris, check underdrains and anchors, and keep the downstream channel clear.
+      common_misconceptions:
+        - Turbulent water in the basin is intended; it is where the energy is being destroyed.
+        - Basins designed for one flow range may perform poorly outside it.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["concept:hydraulic-jump", "concept:tailwater", "concept:spillway", "concept:cavitation", "topic:hydraulics-and-spillways"]
+    last_verified: 2026-12-19
+  - slug: hydraulic-jump
+    name: Hydraulic jump
+    category: Hydraulics
+    summary: A sudden, turbulent rise in water level where fast, shallow flow abruptly becomes slow, deep flow. Engineers use it on purpose to destroy energy below spillways.
+    synonyms: [Hydraulic jump energy dissipation]
+    topics: [hydraulics-and-spillways]
+    details:
+      definition: A rapid transition from supercritical flow (Froude number greater than one) to subcritical flow (Froude number less than one), accompanied by intense turbulence and energy loss.
+      how_it_works: When high-velocity flow meets deeper, slower water - as at the end of a spillway chute entering a basin - it cannot continue smoothly and "jumps" to a greater depth. The incoming Froude number determines the jump's form and how much energy is dissipated, which guides basin design.
+      why_it_matters: The jump converts dangerous kinetic energy into turbulence and heat inside a protected basin. If tailwater is too low the jump may sweep out of the basin and scour the channel.
+      where_you_see_it:
+        - Stilling basins below spillways
+        - Natural rapids and channel transitions
+        - Laboratory flumes in hydraulic engineering classes
+      safety_and_performance: Designers check jump location across flows and tailwater conditions. The strong currents make areas near jumps hazardous to people.
+      common_misconceptions:
+        - The jump is not a malfunction; it is a designed feature.
+        - The same turbulence that protects the dam is dangerous to boaters and swimmers.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["concept:stilling-basin", "concept:tailwater", "concept:spillway", "topic:hydraulics-and-spillways"]
+    last_verified: 2026-12-19
+  - slug: cavitation
+    name: Cavitation
+    category: Hydraulics
+    summary: The formation and violent collapse of vapour bubbles in fast-moving water. It can pit concrete and steel, damaging spillways, gates and turbines.
+    synonyms: [Cavitation damage, Cavitation erosion]
+    topics: [hydraulics-and-spillways, hydropower-equipment]
+    details:
+      definition: A phenomenon in which local water pressure falls below vapour pressure, forming vapour cavities that collapse when they move into higher-pressure regions.
+      how_it_works: High velocity and surface irregularities (offsets, joints, roughness) create low-pressure zones. Bubble collapse near a surface produces intense, repeated micro-impacts that erode material. In turbines, cavitation depends on runner design, setting relative to tailwater and operating point.
+      why_it_matters: Cavitation has caused severe damage to high-velocity spillway tunnels and chutes and is a common maintenance issue for turbine runners. It reduces efficiency and can lead to costly outages.
+      where_you_see_it:
+        - Spillway tunnels and chutes with high flow velocities
+        - Turbine runners and draft tube cones
+        - Gate slots and valve outlets
+      safety_and_performance: Designers use smooth surfaces, controlled offsets and aeration (introducing air into the flow) to protect spillways, and set turbines low enough below tailwater. Operators avoid prolonged operation in rough zones and repair pitting with weld overlays or resistant materials.
+      common_misconceptions:
+        - Cavitation is not boiling from heat; it is caused by low pressure.
+        - Small surface offsets can matter a great deal at high velocity.
+    sources: [usbr-design-standards, usace-publications, doe-wpto]
+    related: ["concept:spillway", "concept:francis-turbine", "concept:draft-tube", "concept:tailwater", "topic:hydraulics-and-spillways"]
+    last_verified: 2026-12-19
+  - slug: uplift-pressure
+    name: Uplift pressure
+    category: Structure
+    summary: Water pressure acting upward on the base of a concrete dam or structure. It reduces the effective weight holding the dam in place.
+    synonyms: [Uplift, Base pressure]
+    topics: [concrete-dam-engineering, geotechnics-and-foundations]
+    details:
+      definition: The pressure of water seeping through the foundation and pushing upward on the underside of a dam, spillway slab or other structure.
+      how_it_works: Reservoir water seeps along the dam-foundation contact and through rock joints. The uplift distribution is typically highest at the upstream heel and lowest at the downstream toe. Grout curtains reduce seepage and foundation drains relieve pressure downstream of the curtain.
+      why_it_matters: Uplift reduces resistance to sliding and overturning in gravity dams. Excess uplift under spillway slabs can lift them during high flows. Monitoring and maintaining drains is therefore central to concrete dam safety.
+      where_you_see_it:
+        - Foundation drains drilled from galleries
+        - Uplift piezometers in concrete dams
+        - Stability analyses in periodic safety reviews
+      safety_and_performance: Owners measure uplift, compare it with design assumptions, and clean or redrill drains that clog with mineral deposits.
+      common_misconceptions:
+        - A heavy concrete dam is not automatically stable; uplift can reduce its effective weight considerably.
+        - Clogged drains are a safety issue, not just a maintenance chore.
+    sources: [usbr-design-standards, ferc-engineering-guidelines, usace-publications]
+    related: ["concept:gallery", "concept:grout-curtain", "concept:piezometer", "facility:concrete-gravity-dam", "topic:concrete-dam-engineering"]
+    last_verified: 2026-12-19
+  - slug: internal-erosion
+    name: Internal erosion
+    category: Geotechnics
+    summary: The gradual removal of soil particles from inside a dam or its foundation by seeping water. Along with overtopping, it is one of the leading causes of embankment dam failure.
+    synonyms: [Piping, Backward erosion piping, Concentrated leak erosion, Suffusion]
+    topics: [embankment-engineering, geotechnics-and-foundations]
+    details:
+      definition: A family of mechanisms in which seepage carries soil particles out of an embankment or foundation. Engineers commonly distinguish concentrated leak erosion (along a crack or gap), backward erosion piping (progressing upstream from an unfiltered exit), contact erosion (between coarse and fine layers) and suffusion (fine particles washing out of a widely graded soil).
+      how_it_works: In general terms, internal erosion develops in stages - initiation, continuation, progression and breach - and each stage needs certain conditions. If seepage exits into a properly designed filter, particles are held in place and the process stops at the continuation stage. This is why filters are the primary design defence. Conduits through embankments, poorly treated foundation contacts, cracks from differential settlement and animal burrows are common places where conditions for initiation can exist.
+      why_it_matters: Internal erosion can develop out of sight and progress quickly once a pipe forms. Teton Dam (1976) is the best-known U.S. example. Because of this, dam safety agencies devote substantial guidance to identifying internal erosion potential failure modes and to filter retrofits.
+      where_you_see_it:
+        - Potential failure mode analyses for embankment dams and levees
+        - Filter and drain retrofits at the downstream toe
+        - Seepage monitoring with weirs, piezometers and visual inspection
+        - Sand boils along levees during floods
+      safety_and_performance: Owners prevent internal erosion with filters, drains, conduit filter diaphragms and good foundation treatment, and detect it through routine inspection for wet spots, sinkholes, boils and turbid seepage, supported by instrument monitoring. Emergency action plans include specific detection and response actions such as lowering the reservoir and placing filtered weighting berms under engineering direction.
+      common_misconceptions:
+        - Seepage alone is not internal erosion; clear, stable seepage through a filtered dam is expected.
+        - Internal erosion is not limited to old dams; it depends on design details, materials and construction quality.
+    sources: [fema-dam-safety-publications, usbr-dam-safety, usace-dam-safety, usbr-risk]
+    related: ["concept:filters-and-drains", "concept:seepage", "concept:impervious-core", "concept:potential-failure-mode", "safety:internal-erosion-and-seepage", "incident:teton-dam-1976"]
+    last_verified: 2026-12-19
+  - slug: overtopping
+    name: Overtopping
+    category: Hydraulics
+    summary: Water flowing over the crest of a dam at a place not designed to pass it. For embankment dams it can rapidly erode the downstream slope and lead to breach.
+    synonyms: [Dam overtopping, Overtopping failure]
+    topics: [hydraulics-and-spillways, hydrology-and-floods]
+    details:
+      definition: Flow over the top of a dam or levee resulting from a reservoir level higher than the crest, typically during floods that exceed spillway capacity, or from waves, landslide-generated surges, blocked spillways or malfunctioning gates.
+      how_it_works: Flow over an embankment accelerates down the downstream slope and can erode soil, starting a headcut that moves upstream through the crest. Concrete dams usually tolerate some overtopping better, but water can scour the foundation and abutments at the toe.
+      why_it_matters: Overtopping is historically among the most frequent causes of dam failure in the United States, and many small, older dams have limited spillway capacity. South Fork Dam (1889) and Kelly Barnes Dam (1977) are well-documented historic failures associated with overtopping.
+      where_you_see_it:
+        - Spillway adequacy and hydrologic studies
+        - Armoring projects using roller-compacted concrete or articulated blocks on embankments
+        - Operating procedures for gates and debris removal before floods
+      safety_and_performance: Owners prevent overtopping by providing adequate spillway capacity and freeboard, keeping spillways clear of debris, maintaining reliable gates and power supplies, and following forecast-informed operations. Some dams are deliberately armoured to survive overtopping. Emergency action plans define reservoir levels at which warnings are issued.
+      common_misconceptions:
+        - A dam that has never overtopped has not necessarily faced its design flood.
+        - Overtopping is not only caused by rain; blocked spillways and gate problems also contribute.
+    sources: [fema-dam-safety-publications, usbr-design-standards, asdso, usace-dam-safety]
+    related: ["concept:freeboard", "concept:spillway", "concept:inflow-design-flood", "safety:overtopping-protection", "incident:south-fork-dam-1889", "incident:kelly-barnes-dam-1977"]
+    last_verified: 2026-12-19
+  - slug: probable-maximum-flood
+    name: Probable maximum flood (PMF)
+    category: Hydrology
+    summary: The largest flood considered reasonably possible at a site, derived from the most severe combination of meteorological and hydrological conditions. High hazard dams are often designed to pass it.
+    synonyms: [PMF, Probable maximum precipitation (PMP) - related]
+    topics: [hydrology-and-floods]
+    details:
+      definition: The flood that may be expected from the most severe combination of critical meteorologic and hydrologic conditions that are reasonably possible in a drainage basin. It is usually computed from the probable maximum precipitation (PMP).
+      how_it_works: Engineers apply PMP estimates (historically from National Weather Service hydrometeorological reports, and increasingly from state-specific or site-specific studies) to a rainfall-runoff model of the watershed, with conservative assumptions about soil moisture, snowmelt and antecedent conditions. The result is a flood hydrograph routed through the reservoir.
+      why_it_matters: The PMF is the common upper bound for the inflow design flood of high hazard potential dams. Updated PMP studies can increase or decrease PMF estimates, changing whether existing spillways are judged adequate.
+      where_you_see_it:
+        - Spillway adequacy evaluations
+        - State dam safety design criteria
+        - FERC and federal agency hydrologic reviews
+      safety_and_performance: Because the PMF is a deterministic estimate, risk-informed programmes may also consider the full range of flood probabilities. Engineers document assumptions carefully so the estimate can be reviewed.
+      common_misconceptions:
+        - The PMF is not a "1,000-year" or "10,000-year" flood; it is not assigned a return period in the traditional method.
+        - It is not the largest flood physically imaginable, but an estimate of a reasonable upper limit.
+    sources: [fema-dam-safety-publications, usbr-design-standards, noaa-nws, ferc-engineering-guidelines]
+    related: ["concept:inflow-design-flood", "concept:hydrograph", "concept:reservoir-routing", "regulation:fema-p94-inflow-design-floods", "safety:hydrologic-adequacy"]
+    last_verified: 2026-12-19
+  - slug: inflow-design-flood
+    name: Inflow design flood (IDF)
+    category: Hydrology
+    summary: The flood a dam and its spillways are designed to pass safely. Its size depends on the dam's hazard potential and the consequences of failure.
+    synonyms: [IDF, Spillway design flood]
+    topics: [hydrology-and-floods, hydraulics-and-spillways]
+    details:
+      definition: The flood hydrograph used in the design or evaluation of a dam, its spillways and freeboard. It ranges from a specified frequency flood for low hazard dams up to the probable maximum flood for high hazard dams.
+      how_it_works: FEMA's federal guidance on selecting and accommodating inflow design floods describes selecting the IDF based on hazard potential, with incremental consequence analysis allowing a smaller IDF where failure during the flood would not significantly increase downstream consequences. State laws set their own criteria.
+      why_it_matters: The IDF determines spillway size, crest elevation and much of a dam's construction cost. Many dam safety upgrades are driven by re-evaluation of the IDF as downstream development changes hazard classifications.
+      where_you_see_it:
+        - Dam design reports and periodic safety inspections
+        - State dam safety regulations
+        - Spillway rehabilitation projects
+      safety_and_performance: Owners re-evaluate the IDF when hazard potential, hydrologic data or methods change. Incremental consequence analyses must be documented and reviewed.
+      common_misconceptions:
+        - The IDF is not the same for every dam; it depends on consequences.
+        - Passing the IDF does not mean any larger flood is impossible.
+    sources: [fema-dam-safety-publications, ferc-engineering-guidelines, usbr-design-standards]
+    related: ["concept:probable-maximum-flood", "concept:hazard-potential", "concept:freeboard", "regulation:fema-p94-inflow-design-floods", "safety:hydrologic-adequacy"]
+    last_verified: 2026-12-19
+  - slug: hydrograph
+    name: Hydrograph
+    category: Hydrology
+    summary: A graph of river flow (or water level) over time. Flood hydrographs show how quickly a flood rises, how high it peaks and how long it lasts.
+    synonyms: [Flood hydrograph, Inflow hydrograph, Outflow hydrograph]
+    topics: [hydrology-and-floods]
+    details:
+      definition: A plot of discharge or stage versus time at a particular location on a stream or for inflow to or outflow from a reservoir.
+      how_it_works: Hydrographs are measured at stream gauges (such as those operated by the USGS) or computed from rainfall-runoff models. Their shape - time to peak, peak flow and volume - depends on rainfall, watershed size, slope, land use and soil conditions.
+      why_it_matters: Dam designers need the whole hydrograph, not just the peak, because reservoir storage can absorb flood volume and reduce the peak released downstream. Forecast hydrographs support operations and warnings.
+      where_you_see_it:
+        - USGS streamgage records
+        - National Weather Service river forecasts
+        - Spillway design and dam breach studies
+      safety_and_performance: Comparing inflow and outflow hydrographs shows how much a reservoir attenuates a flood. Breach hydrographs inform inundation maps used in emergency planning.
+      common_misconceptions:
+        - Peak flow alone does not tell you whether a reservoir will overtop; volume matters too.
+        - Gauge data are measurements with uncertainty, especially at extreme flows.
+    sources: [usgs-water, noaa-nws, usbr-design-standards]
+    related: ["concept:reservoir-routing", "concept:inflow-design-flood", "concept:dam-breach-analysis", "technology:hydrologic-forecasting", "topic:hydrology-and-floods"]
+    last_verified: 2026-12-19
+  - slug: reservoir-routing
+    name: Reservoir routing
+    category: Hydrology
+    summary: A calculation that tracks how a flood entering a reservoir changes the water level and the outflow over time.
+    synonyms: [Flood routing, Level-pool routing, Storage routing]
+    topics: [hydrology-and-floods, reservoir-operations]
+    details:
+      definition: A hydrologic method that solves the storage equation - inflow minus outflow equals change in storage - step by step through a flood, using the reservoir's storage-elevation curve and the spillway and outlet rating curves.
+      how_it_works: For each time step, the computed storage gives a reservoir level, which sets the spillway discharge, which in turn affects storage at the next step. Gate operations can be included. The result is the peak reservoir level and outflow hydrograph.
+      why_it_matters: Routing shows whether a dam has enough spillway capacity and freeboard for its inflow design flood, and how much flood reduction a reservoir provides downstream.
+      where_you_see_it:
+        - Spillway adequacy studies
+        - Flood operations planning
+        - Educational simulators that show reservoir response to storms
+      safety_and_performance: Accurate storage curves (updated for sedimentation) and rating curves are essential. Assumptions about gate availability and starting reservoir level are documented and tested.
+      common_misconceptions:
+        - A large reservoir does not automatically absorb any flood; it depends on available storage at the time.
+        - Routing results are sensitive to the starting water level.
+    sources: [usbr-design-standards, usace-publications, fema-dam-safety-publications]
+    related: ["concept:hydrograph", "concept:flood-control-pool", "concept:spillway", "concept:freeboard", "topic:reservoir-operations"]
+    last_verified: 2026-12-19
+  - slug: dam-breach-analysis
+    name: Dam breach analysis
+    category: Safety programme
+    summary: Engineering studies that estimate what would happen downstream if a dam failed, so owners and emergency managers can prepare warning and evacuation plans.
+    synonyms: [Breach modelling, Dam failure analysis, Inundation study]
+    topics: [hydrology-and-floods, dam-fundamentals]
+    details:
+      definition: The estimation of a hypothetical breach (its size, shape and timing) and the resulting flood wave as it travels down the valley, used to produce inundation maps and consequence estimates.
+      how_it_works: Analysts use empirical relationships and hydraulic models (for example the USACE HEC-RAS software) to simulate hypothetical "sunny day" and flood-related failure scenarios. Results include flood arrival times, depths and velocities downstream.
+      why_it_matters: Breach analyses underpin hazard potential classification, emergency action plan inundation maps and risk analysis. They help communities understand who would need warning and how much time they might have.
+      where_you_see_it:
+        - Inundation maps in emergency action plans
+        - Hazard classification studies
+        - Risk assessments and floodplain planning
+      safety_and_performance: Results depend on assumptions and are typically presented conservatively. Owners share inundation information with emergency management agencies under appropriate information-handling practices.
+      common_misconceptions:
+        - A breach analysis does not mean a dam is expected to fail; it is a planning tool.
+        - Inundation maps are scenario estimates, not predictions of a specific event.
+    sources: [fema-dam-safety-publications, usace-publications, ferc-engineering-guidelines]
+    related: ["concept:inundation-map", "concept:hazard-potential", "concept:emergency-action-plan", "regulation:fema-p64-emergency-action-planning", "safety:downstream-consequence-awareness"]
+    last_verified: 2026-12-19
+  - slug: seepage
+    name: Seepage
+    category: Geotechnics
+    summary: The slow movement of water through or under a dam. Some seepage is normal for nearly all dams; what matters is whether it is controlled, clear and stable.
+    synonyms: [Underseepage, Through-seepage, Leakage]
+    topics: [embankment-engineering, geotechnics-and-foundations]
+    details:
+      definition: The flow of water through the pores and cracks of an embankment, its foundation, its abutments or a concrete structure, driven by the difference between reservoir and downstream water levels.
+      how_it_works: Water follows paths of least resistance. Its rate depends on permeability and hydraulic gradient. Designers control seepage with impervious cores, cutoffs, grout curtains and blankets, and manage what remains with filters, drains and relief wells.
+      why_it_matters: Uncontrolled seepage can raise pore pressures, reducing slope stability, and can carry soil particles (internal erosion). Changes in seepage are among the most important signals in dam surveillance.
+      where_you_see_it:
+        - Wet areas on downstream slopes and abutments
+        - Measured flows at toe drains and weirs
+        - Seepage analyses in design reports
+      safety_and_performance: Inspectors record location, quantity and clarity of seepage, and compare flows with reservoir levels over time. New seepage, increased flow or cloudy water triggers engineering evaluation.
+      common_misconceptions:
+        - A completely dry dam is rare; controlled seepage is expected.
+        - The amount of seepage matters less than whether it is carrying soil.
+    sources: [fema-dam-safety-publications, usbr-design-standards, usace-publications]
+    related: ["concept:internal-erosion", "concept:phreatic-surface", "concept:filters-and-drains", "concept:grout-curtain", "safety:internal-erosion-and-seepage"]
+    last_verified: 2026-12-19
+  - slug: phreatic-surface
+    name: Phreatic surface
+    category: Geotechnics
+    summary: The upper boundary of saturated soil within an embankment - the level at which water pressure equals atmospheric pressure.
+    synonyms: [Line of saturation, Seepage line, Phreatic line]
+    topics: [embankment-engineering, geotechnics-and-foundations]
+    details:
+      definition: In a cross-section of an embankment, the line separating saturated soil below from unsaturated soil above under steady seepage conditions.
+      how_it_works: Water enters the upstream face at reservoir level and the phreatic surface descends through the dam. Cores lower it sharply; internal drains pull it down further so it does not emerge on the downstream slope.
+      why_it_matters: A high phreatic surface means high pore pressures in the downstream slope, reducing stability and increasing the chance of seepage exiting unfiltered on the slope.
+      where_you_see_it:
+        - Seepage and stability analyses
+        - Piezometer data plotted on embankment cross-sections
+      safety_and_performance: Owners compare measured piezometric levels with the design phreatic surface; a rise may point to clogged drains or new seepage paths.
+      common_misconceptions:
+        - The phreatic surface is not fixed; it changes with reservoir level and drain performance.
+        - Water above the phreatic surface can still exist in soil as moisture, but at negative pressure.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["concept:seepage", "concept:piezometer", "concept:impervious-core", "concept:filters-and-drains", "topic:embankment-engineering"]
+    last_verified: 2026-12-19
+  - slug: liquefaction
+    name: Liquefaction
+    category: Geotechnics
+    summary: The loss of strength in loose, saturated sandy soils during earthquake shaking, causing them to behave temporarily like a liquid.
+    synonyms: [Soil liquefaction, Seismic liquefaction]
+    topics: [geotechnics-and-foundations, embankment-engineering]
+    details:
+      definition: A process in which cyclic loading increases pore water pressure in loose, saturated, cohesionless soil until effective stress - and therefore shear strength - drops sharply.
+      how_it_works: Earthquake shaking tends to compact loose sands; because water cannot drain quickly, pore pressure rises instead. Embankments built by hydraulic fill methods or founded on loose alluvium are of particular concern.
+      why_it_matters: Liquefaction can cause large slope slides and settlement in embankment dams. During the 1971 San Fernando earthquake in California, a major slide in the upstream slope of the Lower San Fernando Dam, built largely by hydraulic fill, led to a large precautionary evacuation and became a landmark case in seismic dam engineering.
+      where_you_see_it:
+        - Seismic safety evaluations of embankment dams and levees
+        - Foundation improvement projects (densification, buttresses)
+        - Tailings dam stability assessments
+      safety_and_performance: Engineers evaluate liquefaction potential with in-situ tests and analyses, and remediate with buttresses, soil improvement or reservoir restrictions. Post-earthquake inspection procedures are part of emergency plans.
+      common_misconceptions:
+        - Liquefaction is not limited to coastal areas; it depends on soil type, saturation and shaking.
+        - Clay-rich soils behave differently and are evaluated with other methods.
+    sources: [usbr-design-standards, fema-dam-safety-publications, usace-publications]
+    related: ["safety:seismic-safety", "facility:mine-tailings-dam", "facility:earthfill-embankment-dam", "topic:geotechnics-and-foundations", "guidance:post-event-inspection"]
+    last_verified: 2026-12-19
+  - slug: alkali-aggregate-reaction
+    name: Alkali-aggregate reaction (AAR)
+    category: Structure
+    summary: A slow chemical reaction between alkalis in cement and certain minerals in aggregate that produces an expansive gel, causing concrete to swell and crack over decades.
+    synonyms: [AAR, Alkali-silica reaction (ASR), Concrete growth]
+    topics: [concrete-dam-engineering]
+    details:
+      definition: A deleterious reaction, most commonly alkali-silica reaction, in which reactive silica in aggregate reacts with alkali hydroxides in concrete pore solution, forming a gel that absorbs water and expands.
+      how_it_works: The reaction needs reactive aggregate, enough alkali and moisture - all usually present in dams. Expansion develops slowly, causing map cracking, displacement of structures and binding of gates and turbine components.
+      why_it_matters: AAR can affect the structural behaviour of dams and the operation of spillway gates and powerhouse equipment, leading to costly long-term management such as slot cutting to relieve stress.
+      where_you_see_it:
+        - Map-pattern cracking on concrete surfaces
+        - Monitoring of dam growth and gate clearances
+        - Aggregate testing for new concrete
+      safety_and_performance: For new work, engineers select non-reactive aggregates, low-alkali cement and supplementary materials such as fly ash. For affected dams, owners monitor expansion and perform structural assessments and remedial measures.
+      common_misconceptions:
+        - Cracking from AAR does not mean imminent failure, but it does require evaluation.
+        - AAR cannot simply be "sealed away" since moisture inside mass concrete is persistent.
+    sources: [usbr-design-standards, usace-publications, icold]
+    related: ["material:conventional-concrete", "facility:concrete-gravity-dam", "facility:arch-dam", "topic:concrete-dam-engineering", "guidance:aging-infrastructure"]
+    last_verified: 2026-12-19
+  - slug: grout-curtain
+    name: Grout curtain
+    category: Geotechnics
+    summary: A wall of cement or other grout injected into the rock beneath and beside a dam to reduce seepage through joints and fractures.
+    synonyms: [Grouting, Foundation grouting, Curtain grouting]
+    topics: [geotechnics-and-foundations, concrete-dam-engineering]
+    details:
+      definition: A row (or rows) of drilled holes into which grout is injected under pressure to fill fractures in the foundation and abutment rock, forming a low-permeability barrier.
+      how_it_works: Holes are drilled at progressively closer spacing (split spacing) and grouted until refusal criteria are met. Water pressure tests measure permeability before and after. Drains are commonly placed downstream of the curtain to relieve remaining pressure.
+      why_it_matters: Grout curtains reduce seepage volume and uplift, and limit flow along erodible joints. Curtains can deteriorate over time, so long-term monitoring of seepage and uplift is needed.
+      where_you_see_it:
+        - Grouting galleries inside concrete dams
+        - Foundation treatment records from construction
+        - Remedial grouting during rehabilitation
+      safety_and_performance: Grouting must be controlled to avoid hydrofracturing or lifting foundation rock. Owners compare uplift and seepage records over time to assess curtain performance.
+      common_misconceptions:
+        - A grout curtain does not make the foundation watertight; it reduces seepage.
+        - Grouting soil-like or soluble foundations requires different methods and may not be effective.
+    sources: [usbr-design-standards, usace-publications, ussd]
+    related: ["concept:uplift-pressure", "concept:gallery", "concept:seepage", "material:grout-material", "concept:abutment"]
+    last_verified: 2026-12-19
+  - slug: gallery
+    name: Gallery
+    category: Structure
+    summary: A tunnel or passage built inside a concrete dam for inspection, drainage, grouting and instrument access.
+    synonyms: [Inspection gallery, Drainage gallery, Grouting gallery]
+    topics: [concrete-dam-engineering, instrumentation-and-monitoring]
+    details:
+      definition: A longitudinal or transverse passage within a dam or its foundation that provides access to the interior.
+      how_it_works: Galleries near the foundation allow drilling and maintenance of grout curtains and foundation drains, collection of seepage, and reading of instruments such as uplift piezometers, joint meters and plumblines.
+      why_it_matters: Galleries let engineers see and measure the interior of a dam, which is essential for monitoring uplift and seepage and for performing remedial work.
+      where_you_see_it:
+        - Concrete gravity and arch dams
+        - Some large embankment dam foundations
+      safety_and_performance: Galleries are confined spaces with ventilation, lighting and access controls. Seepage and deposits in galleries are monitored for changes.
+      common_misconceptions:
+        - Water in a gallery is normal and often collected deliberately.
+        - Galleries are not hollow weaknesses; they are designed into the structure.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["concept:uplift-pressure", "concept:grout-curtain", "facility:concrete-gravity-dam", "facility:arch-dam", "safety:performance-monitoring"]
+    last_verified: 2026-12-19
+  - slug: radial-gate
+    name: Radial gate
+    category: Hydraulics
+    summary: A curved spillway gate that pivots around a horizontal pin. It is one of the most common gate types for controlling spillway releases.
+    synonyms: [Tainter gate, Segment gate]
+    topics: [hydraulics-and-spillways]
+    details:
+      definition: A gate with a curved skin plate supported by radial arms that converge on trunnion pins anchored to piers. Water pressure acts toward the pivot, reducing the force needed to lift it.
+      how_it_works: Hoists (wire rope, chain or hydraulic cylinders) rotate the gate upward to release water beneath it. Seals along the sides and bottom limit leakage. Gate position is controlled locally or remotely through the dam's control systems.
+      why_it_matters: Gates allow precise control of reservoir levels and releases. Gate failure or inability to operate during a flood can lead to uncontrolled releases or overtopping. The 1995 failure of a spillway radial gate at Folsom Dam, California, attributed to trunnion friction and corrosion, prompted widespread inspection of trunnion pins.
+      where_you_see_it:
+        - Spillway crests of concrete dams
+        - Navigation dams and lock-and-dam structures
+        - Irrigation diversion structures
+      safety_and_performance: Owners inspect structural members and trunnions, lubricate, test gates through their range, provide redundant power and manual operation methods, and secure control systems against unauthorized operation.
+      common_misconceptions:
+        - Gates do not lift the full weight of water; the curved shape directs pressure through the pivot.
+        - A gate that operates in tests at low head may behave differently under full flood load.
+    sources: [usbr-design-standards, usace-publications, ferc-engineering-guidelines]
+    related: ["concept:crest-gate", "concept:spillway", "technology:gate-control-systems", "control:manual-operation-fallback", "safety:operations-and-maintenance"]
+    last_verified: 2026-12-19
+  - slug: crest-gate
+    name: Crest gate
+    category: Hydraulics
+    summary: A gate mounted on top of a spillway crest or weir to raise the normal water level while still allowing flood flows to pass.
+    synonyms: [Flashboards (related), Bascule gate, Obermeyer-type gate, Inflatable gate]
+    topics: [hydraulics-and-spillways, reservoir-operations]
+    details:
+      definition: A movable barrier on a spillway crest - such as bascule (hinged flap) gates, inflatable rubber or bladder-supported gates, or flashboards - that adds storage height above a fixed crest.
+      how_it_works: In normal conditions the gate is raised to store more water. As floods arrive it is lowered, either by operators, automatic controls or (for flashboards) by designed failure, restoring the full spillway opening.
+      why_it_matters: Crest gates increase storage or head for hydropower and water supply, but their reliable lowering during floods is critical to avoid overtopping.
+      where_you_see_it:
+        - Small hydropower and water-supply dams
+        - Low-head diversion weirs
+      safety_and_performance: Owners test gate lowering, maintain air or hydraulic supply systems, and ensure backup power and manual lowering procedures.
+      common_misconceptions:
+        - Adding a crest gate does not add spillway capacity; it requires reliable operation to avoid reducing it.
+        - Flashboards that fail on purpose are a design feature, not a malfunction.
+    sources: [usbr-design-standards, ferc-engineering-guidelines]
+    related: ["concept:radial-gate", "concept:spillway", "technology:gate-control-systems", "concept:freeboard"]
+    last_verified: 2026-12-19
+  - slug: labyrinth-weir
+    name: Labyrinth weir
+    category: Hydraulics
+    summary: A spillway crest folded into a zig-zag shape in plan, giving a much longer crest - and more capacity - in the same width.
+    synonyms: [Labyrinth spillway, Piano key weir (related)]
+    topics: [hydraulics-and-spillways]
+    details:
+      definition: An ungated overflow weir whose crest is arranged in repeating triangular or trapezoidal cycles, increasing the effective crest length for a given channel width.
+      how_it_works: Because discharge over a weir is proportional to crest length, folding the crest increases capacity at a given reservoir level. Efficiency decreases at higher heads as flow from adjacent walls interferes. Design relies on model studies and published design methods.
+      why_it_matters: Labyrinth weirs are a common, cost-effective way to increase spillway capacity at existing dams without raising the dam or adding gates.
+      where_you_see_it:
+        - Spillway rehabilitation projects at small and medium dams
+        - Auxiliary spillway control sections
+      safety_and_performance: Ungated weirs avoid reliance on operators and power. Debris can accumulate in the folds and must be managed.
+      common_misconceptions:
+        - Doubling crest length does not double capacity at every head.
+        - A labyrinth weir is passive; it cannot regulate releases.
+    sources: [usbr-design-standards, fema-dam-safety-publications]
+    related: ["concept:weir", "concept:spillway", "concept:auxiliary-spillway", "safety:overtopping-protection", "safety:rehabilitation-and-removal"]
+    last_verified: 2026-12-19
+  - slug: fuse-plug
+    name: Fuse plug
+    category: Hydraulics
+    summary: A section of embankment designed to erode away in a controlled manner when the reservoir rises to a set level, opening extra spillway capacity during an extreme flood.
+    synonyms: [Fuse plug embankment, Erodible plug]
+    topics: [hydraulics-and-spillways]
+    details:
+      definition: An erodible embankment placed across an auxiliary spillway channel, with a pilot channel or lower section that initiates erosion at a predetermined water level.
+      how_it_works: When the reservoir reaches the trigger level, water flows through the pilot channel and progressively erodes the plug, which is built of materials selected to wash out predictably onto an erosion-resistant base sill. Multiple plugs at different elevations can open in stages.
+      why_it_matters: Fuse plugs provide large, infrequently needed capacity at low cost without gates. After operation they must be rebuilt.
+      where_you_see_it:
+        - Auxiliary spillways at large embankment dams
+        - Model studies of erosion behaviour
+      safety_and_performance: Engineers must ensure the plug erodes at the intended level and that the channel below can carry the flow. Downstream communities and emergency managers need to understand when a plug might operate.
+      common_misconceptions:
+        - A fuse plug washing out is the design working, not the dam failing.
+        - Fuse plugs are not suitable everywhere; downstream impacts of sudden releases must be considered.
+    sources: [usbr-design-standards, fema-dam-safety-publications]
+    related: ["concept:auxiliary-spillway", "concept:spillway", "concept:inflow-design-flood", "safety:overtopping-protection"]
+    last_verified: 2026-12-19
+  - slug: francis-turbine
+    name: Francis turbine
+    category: Hydropower equipment
+    summary: The most widely used hydropower turbine type, suited to a broad range of medium heads. Water flows inward through a runner of fixed curved blades.
+    synonyms: [Francis runner, Reaction turbine]
+    topics: [hydropower-equipment]
+    details:
+      definition: A reaction turbine in which water enters radially through adjustable wicket gates, passes through a runner with fixed blades and exits axially into a draft tube.
+      how_it_works: A spiral case distributes water around the runner. Wicket gates controlled by the governor regulate flow and power. The runner converts both pressure and velocity energy into rotation, driving the generator. Reversible Francis pump-turbines are used in most pumped storage plants.
+      why_it_matters: Francis units cover a wide middle range of head and are found in many of the largest hydropower plants. Efficiency drops and cavitation or vibration can increase when they run far from their best operating point.
+      where_you_see_it:
+        - Powerhouses at storage dams
+        - Pumped storage plants (as pump-turbines)
+      safety_and_performance: Operators monitor vibration, cavitation, bearing temperatures and efficiency, and schedule overhauls. Rough operating zones may be avoided to limit damage.
+      common_misconceptions:
+        - Francis turbines are not limited to one head; designs vary greatly.
+        - A turbine's maximum output is not the same as its most efficient output.
+    sources: [doe-wpto, eia-hydropower-explained, usbr-design-standards]
+    related: ["concept:kaplan-turbine", "concept:pelton-wheel", "concept:draft-tube", "concept:hydraulic-head", "technology:turbine-governor-control", "facility:pumped-storage-project"]
+    last_verified: 2026-12-19
+  - slug: kaplan-turbine
+    name: Kaplan turbine
+    category: Hydropower equipment
+    summary: A propeller-type turbine with adjustable blades, designed for low heads and large flows, common at run-of-river and navigation dams.
+    synonyms: [Adjustable-blade propeller turbine, Axial-flow turbine]
+    topics: [hydropower-equipment]
+    details:
+      definition: An axial-flow reaction turbine whose runner blades can be rotated in coordination with the wicket gates, maintaining high efficiency over a wide range of flows.
+      how_it_works: Water passes through wicket gates and then axially through a propeller-like runner. The governor adjusts both gates and blade angle ("double regulation"). Bulb turbines are a related arrangement with the generator housed in a watertight bulb in the flow.
+      why_it_matters: Kaplan units make low-head sites practical, such as large river dams with modest drops in water level. Fish passage through turbines is an important environmental consideration, and newer designs aim to reduce injury.
+      where_you_see_it:
+        - Run-of-river plants on large rivers
+        - Navigation lock-and-dam projects with hydropower
+      safety_and_performance: Blade mechanisms require oil-filled hubs and seals; owners manage leak prevention and use environmentally acceptable lubricants where appropriate.
+      common_misconceptions:
+        - Low head does not mean low output if flows are large.
+        - Fixed-blade propeller turbines are a related but less flexible design.
+    sources: [doe-wpto, eia-hydropower-explained, usace-publications]
+    related: ["concept:francis-turbine", "concept:hydraulic-head", "facility:run-of-river-hydropower", "technology:fish-friendly-turbines", "material:lubricants-and-hydraulic-fluids"]
+    last_verified: 2026-12-19
+  - slug: pelton-wheel
+    name: Pelton wheel
+    category: Hydropower equipment
+    summary: An impulse turbine for high heads, in which jets of water strike spoon-shaped buckets on a wheel.
+    synonyms: [Pelton turbine, Impulse turbine]
+    topics: [hydropower-equipment]
+    details:
+      definition: An impulse turbine in which the pressure of the water is converted entirely to velocity in nozzles before striking double-cupped buckets mounted around a runner operating in air.
+      how_it_works: One or more nozzles, each with a needle valve controlled by the governor, direct high-velocity jets onto the buckets. Jet deflectors can divert water away from the runner quickly to prevent overspeed without suddenly stopping flow in the penstock.
+      why_it_matters: Pelton wheels suit sites with very high heads and relatively small flows, typical of mountain hydropower. Deflectors help manage water hammer during load rejection.
+      where_you_see_it:
+        - Mountain hydropower plants fed by long penstocks
+        - Small high-head micro-hydro installations
+      safety_and_performance: Bucket erosion from sediment and cracking from fatigue are monitored; nozzles and needles are maintained for efficiency.
+      common_misconceptions:
+        - Pelton wheels are not obsolete; they remain the standard for high-head sites.
+        - The runner is not submerged; it spins in air inside a housing.
+    sources: [doe-wpto, eia-hydropower-explained, usbr-design-standards]
+    related: ["concept:francis-turbine", "concept:penstock", "concept:hydraulic-head", "topic:hydropower-equipment"]
+    last_verified: 2026-12-19
+  - slug: draft-tube
+    name: Draft tube
+    category: Hydropower equipment
+    summary: The gradually widening passage below a reaction turbine that slows the exiting water and recovers energy that would otherwise be lost.
+    synonyms: [Draft tube cone, Draft tube elbow]
+    topics: [hydropower-equipment]
+    details:
+      definition: A diverging conduit connecting the turbine runner outlet to the tailrace.
+      how_it_works: By decelerating the flow, the draft tube converts kinetic energy back into pressure, creating a pressure below atmospheric at the runner exit and increasing the effective head across the runner.
+      why_it_matters: Draft tubes improve efficiency of Francis and Kaplan turbines. Their flow conditions affect vibration (draft tube surges at part load), cavitation and fish survival.
+      where_you_see_it:
+        - Below each unit in a hydropower powerhouse
+        - Draft tube gates and stoplogs used to dewater units
+      safety_and_performance: Owners inspect concrete and steel liners for erosion and cavitation, and manage aeration systems that reduce pressure pulsations and improve dissolved oxygen in releases.
+      common_misconceptions:
+        - The draft tube is not just an outlet pipe; it contributes significantly to turbine performance.
+        - Low pressure at the runner exit is intended but must be limited to avoid cavitation.
+    sources: [doe-wpto, usbr-design-standards]
+    related: ["concept:francis-turbine", "concept:kaplan-turbine", "concept:tailrace", "concept:cavitation", "concept:tailwater"]
+    last_verified: 2026-12-19
+  - slug: surge-tank
+    name: Surge tank
+    category: Hydropower equipment
+    summary: A vertical shaft or tank connected to a long waterway that absorbs pressure surges when turbine flows change suddenly.
+    synonyms: [Surge chamber, Surge shaft]
+    topics: [hydropower-equipment]
+    details:
+      definition: An open or air-cushioned chamber placed between a long tunnel and the penstock to reduce water hammer and help the system respond to load changes.
+      how_it_works: When turbine gates close, water in the tunnel rises in the surge tank instead of producing a large pressure spike; when gates open, the tank supplies water while the tunnel flow accelerates. The water level oscillates and gradually settles.
+      why_it_matters: Without surge protection, rapid flow changes in long waterways can create damaging pressure transients and limit how quickly a plant can respond to grid demands.
+      where_you_see_it:
+        - Tall cylindrical towers on hillsides above powerhouses
+        - Underground surge shafts at tunnel plants
+      safety_and_performance: Engineers analyse transient behaviour for all operating cases, including emergency shutdowns. Overflow and air entrainment are designed against.
+      common_misconceptions:
+        - A surge tank is not a storage reservoir; its job is pressure control.
+        - Water level swings in a surge tank after a shutdown are normal.
+    sources: [usbr-design-standards, doe-wpto]
+    related: ["concept:penstock", "concept:hydraulic-head", "technology:turbine-governor-control", "topic:hydropower-equipment"]
+    last_verified: 2026-12-19
+  - slug: hydraulic-head
+    name: Hydraulic head
+    category: Hydropower equipment
+    summary: The height difference between the water surface upstream and downstream of a hydropower plant. Head and flow together determine how much power a site can produce.
+    synonyms: [Head, Gross head, Net head]
+    topics: [hydropower-equipment, hydraulics-and-spillways]
+    details:
+      definition: A measure of the energy per unit weight of water. In hydropower, gross head is the elevation difference between headwater and tailwater; net head subtracts friction and other losses in the waterways.
+      how_it_works: Hydraulic power is proportional to the product of water density, gravity, flow rate and net head, multiplied by the overall efficiency of turbine and generator. Head determines which turbine type is suitable - Pelton for high heads, Francis for medium, Kaplan and bulb for low heads.
+      why_it_matters: Head varies as reservoir and tailwater levels change, so a plant's output depends on reservoir operations. Head is also a basic concept for seepage analysis, where differences in hydraulic head drive water through soil.
+      where_you_see_it:
+        - Hydropower plant data sheets and turbine selection charts
+        - Seepage analyses (as hydraulic gradient)
+        - Pumped storage design (head between upper and lower reservoirs)
+      safety_and_performance: Operators track head to keep turbines in efficient, low-vibration ranges. Seepage engineers use head differences to assess gradients at exit points.
+      common_misconceptions:
+        - A taller dam does not always mean more power; flow matters equally.
+        - Head is not constant; drought and floods change it.
+    sources: [eia-hydropower-explained, doe-wpto, usbr-design-standards]
+    related: ["concept:francis-turbine", "concept:kaplan-turbine", "concept:pelton-wheel", "concept:tailwater", "concept:capacity-factor", "segment:hydropower"]
+    last_verified: 2026-12-19
+  - slug: capacity-factor
+    name: Capacity factor
+    category: Hydropower equipment
+    summary: How much electricity a plant actually produced compared with what it would have produced running at full rated power the whole time.
+    synonyms: [Net capacity factor, Plant factor]
+    topics: [hydropower-equipment, reservoir-operations]
+    details:
+      definition: The ratio of actual energy generated over a period to the energy that would have been generated at continuous full nameplate (or net summer) capacity over the same period, usually expressed as a percentage.
+      how_it_works: For hydropower, capacity factor depends on water availability, reservoir operating rules, environmental flow requirements, outages and the plant's role on the grid. Plants used for peaking deliberately run for fewer hours at high output.
+      why_it_matters: Capacity factor helps compare plants and track year-to-year changes, especially during drought. A low capacity factor is not necessarily a sign of poor performance for a flexible plant whose value comes from meeting peaks and providing grid services.
+      where_you_see_it:
+        - U.S. Energy Information Administration electricity statistics
+        - Hydropower market reports
+        - Statistics pages in this atlas that combine generation and capacity
+      safety_and_performance: Capacity factor is a performance metric, not a safety metric. Analysts note which capacity measure (nameplate or summer) is used when calculating it.
+      common_misconceptions:
+        - A lower capacity factor than a baseload plant does not mean hydropower is inefficient.
+        - Capacity factor and turbine efficiency are different quantities.
+    sources: [eia-hydropower-explained, eia-electricity-state, doe-wpto]
+    related: ["concept:hydraulic-head", "segment:hydropower", "facility:storage-hydropower", "facility:run-of-river-hydropower", "course:reading-dam-statistics"]
+    last_verified: 2026-12-19
+  - slug: minimum-flow
+    name: Minimum flow
+    category: Operations
+    summary: The least amount of water a dam must release downstream at all times, typically set to protect fish, habitat, water quality and downstream users.
+    synonyms: [Environmental flow, Instream flow, Minimum release]
+    topics: [reservoir-operations, environmental-engineering]
+    details:
+      definition: A required release, often specified in a hydropower licence, water right, permit or operating agreement, that maintains a stated flow below a dam.
+      how_it_works: Minimum flows may vary by season or water year type and are delivered through turbines, outlet works, small "minimum flow" units or spillway gates. Modern environmental flow approaches may also specify ramping rates and periodic higher flows that mimic natural patterns.
+      why_it_matters: Flow requirements protect aquatic ecosystems and downstream users but also affect power generation and water supply. Releases must be reliable, monitored and reported.
+      where_you_see_it:
+        - FERC hydropower licence conditions
+        - Clean Water Act section 401 certification conditions
+        - Biological opinions under the Endangered Species Act
+      safety_and_performance: Owners use gauges and alarms to confirm compliance and have backup release routes if turbines trip offline.
+      common_misconceptions:
+        - Minimum flow does not mean the river always runs at that level; it is a floor.
+        - More flow is not always better ecologically; timing and temperature also matter.
+    sources: [noaa-fisheries, ferc-hydropower, epa-cwa-401, doe-wpto]
+    related: ["regulation:clean-water-act-section-401", "regulation:endangered-species-act", "regulation:federal-power-act", "segment:environmental-stewardship", "concept:outlet-works"]
+    last_verified: 2026-12-19
+  - slug: reservoir-sedimentation
+    name: Reservoir sedimentation
+    category: Operations
+    summary: The gradual filling of a reservoir with sand, silt and clay carried by the river, which reduces storage and can affect outlets and intakes.
+    synonyms: [Sedimentation, Siltation, Reservoir siltation]
+    topics: [reservoir-operations, environmental-engineering]
+    details:
+      definition: The deposition of sediment in a reservoir as the river slows on entering still water, typically forming a delta at the upstream end and finer deposits near the dam.
+      how_it_works: Coarse sediment settles first; fine particles can travel farther as turbidity currents. Over decades this reduces both total and usable storage. Downstream, the river is starved of sediment, which can cause channel erosion.
+      why_it_matters: Lost storage reduces flood control, water supply and hydropower benefits, and sediment near the dam can block outlets. Sediment management is a major factor in long-term reservoir sustainability and in dam removal planning.
+      where_you_see_it:
+        - Bathymetric surveys updating storage-elevation curves
+        - Deltas and mudflats at the head of reservoirs
+        - Dam removal studies by the USGS and others
+      safety_and_performance: Owners update storage curves, keep low-level outlets functional, and evaluate methods such as dredging, flushing, sluicing and bypassing.
+      common_misconceptions:
+        - Sedimentation is not only a problem for old reservoirs; rates vary greatly by watershed.
+        - Dead storage does not always protect outlets from sediment.
+    sources: [usgs-water, usgs-dam-removal, usbr-design-standards, usace-publications]
+    related: ["material:sediment", "concept:dead-storage", "concept:reservoir-routing", "segment:environmental-stewardship", "safety:rehabilitation-and-removal"]
+    last_verified: 2026-12-19
+  - slug: fish-ladder
+    name: Fish ladder
+    category: Operations
+    summary: A series of stepped pools or channels that lets migratory fish swim past a dam. It is one of several fish passage methods.
+    synonyms: [Fishway, Fish pass, Pool-and-weir fishway, Vertical slot fishway]
+    topics: [environmental-engineering]
+    details:
+      definition: A structure that provides upstream passage for fish around a barrier, using a gradual sequence of small drops in water level that fish can swim or leap through.
+      how_it_works: Common designs include pool-and-weir, vertical slot and Denil (baffled channel) fishways. An attraction flow at the entrance helps fish find the ladder. Other passage approaches include fish lifts (elevators), trap-and-haul programmes, nature-like bypass channels and downstream passage screens and bypasses.
+      why_it_matters: Dams can block migratory species such as salmon, shad, eels and sturgeon from spawning habitat. Fish passage is often required under hydropower licences and Endangered Species Act consultations.
+      where_you_see_it:
+        - Visitor viewing windows at large river dams
+        - Hydropower licence requirements
+        - Federal fish passage engineering guidance
+      safety_and_performance: Ladders need adequate flow, maintenance and debris removal; effectiveness monitoring counts passing fish. Designs are species-specific.
+      common_misconceptions:
+        - A fish ladder does not work for all species; many fish cannot use pool-and-weir designs.
+        - Upstream passage alone does not solve downstream passage problems.
+    sources: [noaa-fisheries, usfws-fish-passage, doe-wpto]
+    related: ["segment:environmental-stewardship", "technology:fish-friendly-turbines", "regulation:endangered-species-act", "org:noaa-fisheries", "org:usfws"]
+    last_verified: 2026-12-19
+  - slug: rule-curve
+    name: Rule curve
+    category: Operations
+    summary: A guide showing the target reservoir level for each time of year, used by operators to balance flood storage with water conservation.
+    synonyms: [Guide curve, Operating curve, Water control plan]
+    topics: [reservoir-operations]
+    details:
+      definition: A curve (or set of curves) defining desired reservoir elevations through the year and the operating rules that apply when the reservoir is above or below them.
+      how_it_works: Before a flood season the reservoir is drawn down to create flood space; afterwards it is allowed to refill for water supply, power or recreation. Water control manuals describe releases for each zone. Forecast-informed operations may adjust targets using reliable weather and runoff forecasts.
+      why_it_matters: Rule curves encode the trade-offs between flood risk and other uses. They are central to how federal reservoirs are operated and to how much flood protection is available at any time.
+      where_you_see_it:
+        - USACE water control manuals
+        - Reclamation operating criteria
+        - Public reservoir level reports compared with targets
+      safety_and_performance: Deviations from rule curves are usually approved through formal processes. Some dams operate under interim restrictions (lower levels) while safety issues are addressed.
+      common_misconceptions:
+        - A reservoir below its rule curve is not necessarily mismanaged; drought may be the cause.
+        - Rule curves are not permanent and can be updated through study and public processes.
+    sources: [usace-publications, usbr-dam-safety, usgs-water]
+    related: ["concept:flood-control-pool", "concept:dead-storage", "technology:hydrologic-forecasting", "topic:reservoir-operations", "segment:flood-risk-reduction"]
+    last_verified: 2026-12-19
+  - slug: flood-control-pool
+    name: Flood control pool
+    category: Operations
+    summary: The part of a reservoir's storage kept empty, or emptied after floods, so it can capture floodwater and reduce peak flows downstream.
+    synonyms: [Flood storage, Flood control space, Flood pool]
+    topics: [reservoir-operations, hydrology-and-floods]
+    details:
+      definition: The storage zone between the top of the conservation pool and the top of the flood control pool, reserved for temporarily storing flood runoff.
+      how_it_works: During a flood, releases are limited to safe downstream channel capacity while the excess is stored. Afterwards stored water is released as quickly as downstream conditions allow to restore flood space for the next event.
+      why_it_matters: Flood control pools provide much of the flood risk reduction benefit of federal multipurpose reservoirs. Downstream development can be affected by how much storage is available and how releases are scheduled.
+      where_you_see_it:
+        - Storage allocation diagrams for multipurpose reservoirs
+        - Flood operations reports
+      safety_and_performance: Operators coordinate releases with the National Weather Service and emergency managers. Above the flood pool, surcharge storage and spillways handle extreme floods.
+      common_misconceptions:
+        - Releasing water after a flood is not "causing a flood"; it restores space to protect against the next one.
+        - A dam with flood storage cannot eliminate all flooding downstream.
+    sources: [usace-publications, usbr-dam-safety, noaa-nws]
+    related: ["concept:rule-curve", "concept:reservoir-routing", "concept:dead-storage", "segment:flood-risk-reduction", "facility:flood-detention-dam"]
+    last_verified: 2026-12-19
+  - slug: dead-storage
+    name: Dead storage
+    category: Operations
+    summary: The volume of a reservoir below the lowest outlet, which cannot be released by gravity in normal operation.
+    synonyms: [Inactive storage (related), Sediment storage]
+    topics: [reservoir-operations]
+    details:
+      definition: Storage below the invert of the lowest outlet. Inactive storage, a related term, is storage above dead storage that is not normally used for releases, often to keep minimum head for turbines.
+      how_it_works: Dead storage is often intended to hold sediment over the project's design life and to provide a minimum pool for fish and recreation.
+      why_it_matters: As sediment accumulates, dead storage may fill and deposits can reach outlets. Its volume also affects how far a reservoir can be lowered in an emergency.
+      where_you_see_it:
+        - Reservoir storage allocation diagrams
+        - Sedimentation studies
+      safety_and_performance: Owners consider whether a reservoir can be drawn down sufficiently during an emergency, and whether siphons or pumping may be needed.
+      common_misconceptions:
+        - Dead storage is not wasted; it serves sediment, habitat and head functions.
+        - Dead storage cannot be used in droughts without special measures.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["concept:reservoir-sedimentation", "concept:rule-curve", "concept:flood-control-pool", "concept:outlet-works"]
+    last_verified: 2026-12-19
+  - slug: tailwater
+    name: Tailwater
+    category: Hydraulics
+    summary: The water level in the river just downstream of a dam or powerhouse.
+    synonyms: [Tailwater elevation, Downstream water level]
+    topics: [hydraulics-and-spillways, hydropower-equipment]
+    details:
+      definition: The water surface elevation immediately below a dam, spillway, outlet or powerhouse, which varies with downstream flow and channel conditions.
+      how_it_works: Tailwater is described by a rating curve relating flow to level. It rises during floods and when downstream reservoirs or tributaries back up water.
+      why_it_matters: Tailwater affects hydropower net head, the position of hydraulic jumps in stilling basins, cavitation risk in turbines and the stability of structures. High tailwater can also reduce spillway effectiveness.
+      where_you_see_it:
+        - Tailwater gauges below dams
+        - Stilling basin and turbine setting design
+      safety_and_performance: Designers evaluate the full range of tailwater conditions. Rapid tailwater changes during unit starts or spillway releases are a public safety concern.
+      common_misconceptions:
+        - Tailwater is not constant; it can change rapidly with releases.
+        - High tailwater does not always help - it can reduce energy dissipation and head.
+    sources: [usbr-design-standards, usace-publications]
+    related: ["concept:stilling-basin", "concept:hydraulic-jump", "concept:hydraulic-head", "concept:tailrace", "concept:draft-tube"]
+    last_verified: 2026-12-19
+  - slug: inundation-map
+    name: Inundation map
+    category: Safety programme
+    summary: A map showing the areas that could be flooded if a dam failed or released very large flows. It is a core part of an emergency action plan.
+    synonyms: [Dam failure inundation map, EAP inundation map]
+    topics: [dam-fundamentals, hydrology-and-floods]
+    details:
+      definition: A map, derived from dam breach and flood routing analyses, that delineates areas downstream likely to be flooded under defined scenarios, often with flood arrival times and depths.
+      how_it_works: Engineers model hypothetical failure scenarios and map the results over terrain data. The maps guide emergency managers in identifying people to warn, evacuation routes and shelter locations.
+      why_it_matters: Clear inundation maps help emergency managers and communities prepare, and support land-use planning. FEMA guidance describes how inundation maps support emergency action planning, while recognising that detailed maps of critical infrastructure are handled with appropriate information-sharing controls.
+      where_you_see_it:
+        - Emergency action plans
+        - Local emergency operations plans
+        - Community dam safety outreach
+      safety_and_performance: Maps are reviewed and updated when downstream conditions or modelling methods change. Agencies balance public awareness with responsible handling of detailed infrastructure information.
+      common_misconceptions:
+        - Being outside a mapped area does not guarantee safety in every scenario.
+        - A map existing does not mean failure is likely.
+    sources: [fema-dam-safety-publications, fema-dam-safety, ferc-engineering-guidelines]
+    related: ["concept:dam-breach-analysis", "concept:emergency-action-plan", "regulation:fema-p64-emergency-action-planning", "safety:emergency-action-plans", "guidance:evacuation-coordination"]
+    last_verified: 2026-12-19
+  - slug: hazard-potential
+    name: Hazard potential classification
+    category: Safety programme
+    summary: A rating of the consequences that would occur if a dam failed or was misoperated - not a rating of the dam's condition or how likely it is to fail.
+    synonyms: [Hazard classification, Hazard potential, High hazard potential dam]
+    topics: [dam-fundamentals]
+    details:
+      definition: A classification based on the potential downstream consequences of a hypothetical failure or misoperation. The federal three-tier system describes High hazard potential (probable loss of human life), Significant hazard potential (no probable loss of life but possible economic loss, environmental damage or disruption of lifeline facilities) and Low hazard potential (no probable loss of life and low economic or environmental losses, generally limited to the owner's property).
+      how_it_works: Engineers evaluate what lies downstream within the area that could be flooded. Classification is independent of the dam's physical condition. States may use their own definitions and categories, and the classification can change as development occurs downstream.
+      why_it_matters: Hazard potential drives design standards (such as the inflow design flood), inspection frequency and emergency action plan requirements. Understanding that it reflects consequences, not condition, avoids a very common misreading of dam statistics.
+      where_you_see_it:
+        - The National Inventory of Dams
+        - State dam safety regulations
+        - FEMA's federal hazard potential classification guidance
+      safety_and_performance: Owners of high and significant hazard potential dams typically must maintain emergency action plans and undergo more frequent inspections. Reclassification often triggers upgrades.
+      common_misconceptions:
+        - A "high hazard" dam is not an unsafe dam; it is a dam whose failure could cost lives.
+        - A low hazard dam can still be in poor condition.
+    sources: [fema-dam-safety-publications, usace-nid, asdso]
+    related: ["safety:hazard-potential-classification", "concept:inflow-design-flood", "concept:emergency-action-plan", "regulation:federal-guidelines-for-dam-safety", "course:reading-dam-statistics"]
+    last_verified: 2026-12-19
+  - slug: emergency-action-plan
+    name: Emergency action plan (EAP)
+    category: Safety programme
+    summary: A formal document that identifies potential emergency conditions at a dam and specifies the actions to take to reduce loss of life and property damage.
+    synonyms: [EAP, Dam emergency plan]
+    topics: [dam-fundamentals]
+    details:
+      definition: A plan, prepared by the dam owner in coordination with emergency management agencies, that describes how to detect and respond to unusual or emergency events at the dam and how to notify those downstream.
+      how_it_works: FEMA's federal guidance for emergency action planning describes core elements - notification flowcharts, emergency detection and evaluation, emergency levels, responsibilities, preparedness actions, inundation maps and contact lists. Plans are exercised (from orientation seminars and tabletops to functional and full-scale exercises) and updated regularly.
+      why_it_matters: When a dam emergency develops, minutes matter. Studies of historic failures show that timely warning greatly reduces loss of life. EAPs ensure owners and responders know their roles before an event.
+      where_you_see_it:
+        - Requirements of state dam safety programmes and federal regulators such as FERC
+        - EAP exercises with local emergency management
+        - Statistics on EAP coverage in national dam safety reporting
+      safety_and_performance: Effective EAPs are short and usable, tested in exercises, and kept current with contact information and downstream changes.
+      common_misconceptions:
+        - Having an EAP does not mean a dam is unsafe; it is standard practice for consequential dams.
+        - An EAP on a shelf without exercises provides little value.
+    sources: [fema-dam-safety-publications, ferc-engineering-guidelines, fema-dam-safety]
+    related: ["regulation:fema-p64-emergency-action-planning", "safety:emergency-action-plans", "guidance:eap-exercises", "concept:inundation-map", "course:emergency-action-planning"]
+    last_verified: 2026-12-19
+  - slug: potential-failure-mode
+    name: Potential failure mode
+    category: Safety programme
+    summary: A specific, physically plausible sequence of events that could lead to dam failure. Identifying these helps owners focus monitoring and repairs where they matter most.
+    synonyms: [PFM, Potential failure mode analysis (PFMA), Failure mode]
+    topics: [dam-fundamentals, instrumentation-and-monitoring]
+    details:
+      definition: A description of how a dam could fail, stated as a chain from an initiating condition through progression to breach, tailored to the specific dam's features and conditions. A potential failure mode analysis (PFMA) is a facilitated team exercise to identify and evaluate them.
+      how_it_works: A team of engineers, operators and inspectors reviews design and construction records, performance data and site conditions, brainstorms failure modes, and classifies them by credibility and significance. Results guide surveillance and monitoring plans and risk analyses.
+      why_it_matters: PFMAs make dam safety programmes focused rather than generic - linking each instrument and inspection item to a reason. They are a standard part of FERC's dam safety programme and federal agency practice.
+      where_you_see_it:
+        - FERC Part 12D independent consultant reviews
+        - USBR and USACE risk analyses
+        - Surveillance and monitoring plans
+      safety_and_performance: PFMA documentation is maintained as a living record and updated as conditions change. Detailed failure mode information for specific dams is handled as sensitive engineering information.
+      common_misconceptions:
+        - Identifying a failure mode does not mean failure is likely.
+        - PFMA is not only for large dams; the approach scales to small dams.
+    sources: [ferc-engineering-guidelines, usbr-risk, fema-dam-safety-publications]
+    related: ["safety:potential-failure-mode-analysis", "concept:risk-informed-decision", "concept:internal-erosion", "regulation:ferc-part-12", "safety:performance-monitoring"]
+    last_verified: 2026-12-19
+  - slug: risk-informed-decision
+    name: Risk-informed decision making
+    category: Safety programme
+    summary: An approach to dam safety that considers the likelihood of failure, its consequences and uncertainties together, alongside engineering standards, to prioritise actions.
+    synonyms: [RIDM, Risk-informed dam safety, Risk analysis]
+    topics: [dam-fundamentals]
+    details:
+      definition: A decision process in which estimates of risk (probability of failure combined with consequences) inform - but do not mechanically dictate - decisions about investigations, monitoring, interim measures and remediation.
+      how_it_works: Teams develop potential failure modes, estimate likelihoods using event trees and expert elicitation, estimate consequences, and compare results with tolerable risk guidelines. The Bureau of Reclamation and the U.S. Army Corps of Engineers publish a joint best-practices manual for dam and levee safety risk analysis, and FERC has published risk-informed guidelines.
+      why_it_matters: With limited budgets and many aging dams, risk-informed approaches help owners focus on the most significant safety issues first and communicate why.
+      where_you_see_it:
+        - USACE and Reclamation dam safety portfolio management
+        - FERC risk-informed decision making guidelines
+        - Prioritisation of rehabilitation funding
+      safety_and_performance: Risk estimates carry large uncertainty, so decisions consider confidence, standards-based criteria and engineering judgment together.
+      common_misconceptions:
+        - Risk-informed does not mean accepting unsafe conditions; it means prioritising thoughtfully.
+        - Risk numbers are not precise predictions.
+    sources: [usbr-risk, usace-dam-safety, ferc-engineering-guidelines]
+    related: ["safety:risk-informed-decision-making", "regulation:best-practices-risk-analysis", "concept:potential-failure-mode", "concept:hazard-potential", "org:usbr", "org:usace"]
+    last_verified: 2026-12-19

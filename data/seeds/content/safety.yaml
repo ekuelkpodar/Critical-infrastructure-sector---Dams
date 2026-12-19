@@ -1,0 +1,590 @@
+table: safety_controls
+# Dam safety programme topics (rendered at /dam-safety). Educational only: this content does not replace a
+# licensed dam safety engineer, a state dam safety official or the regulator with jurisdiction over a dam.
+# Standards and guidelines are summarised, not reproduced. No site-specific or security information is given.
+items:
+  # ---------------------------------------------------------------- programme foundations
+  - slug: dam-safety-programs
+    name: How U.S. dam safety programmes are organised
+    category: Programme foundations
+    summary: Dam safety in the United States is shared among state programmes, which regulate most dams, and federal agencies that regulate or own particular groups of dams. FEMA leads the National Dam Safety Program that ties these efforts together.
+    details:
+      what_it_is: >-
+        A layered system rather than a single regulator. State dam safety programmes, created by state law, permit,
+        inspect and enforce requirements for the large majority of non-federal dams. The Federal Energy Regulatory
+        Commission (FERC) regulates the safety of non-federal hydropower dams it licenses under the Federal Power Act,
+        using 18 CFR Part 12. Federal owners such as the U.S. Army Corps of Engineers (USACE), the Bureau of
+        Reclamation and the Tennessee Valley Authority run safety programmes for their own dams. Other agencies
+        oversee particular kinds of impoundments, for example the Mine Safety and Health Administration for some
+        mine impoundments and the Environmental Protection Agency's rules for coal combustion residual units.
+        FEMA leads the National Dam Safety Program, which supports state programmes, training, research and public
+        awareness, and publishes the Federal Guidelines for Dam Safety.
+      why_it_matters: >-
+        Knowing who has jurisdiction over a dam tells owners which rules apply, tells emergency managers whom to call
+        and helps the public understand why requirements differ from one dam to the next. Gaps and overlaps between
+        programmes have been highlighted repeatedly in reviews of past failures.
+      key_elements:
+        - State laws defining which dams are regulated (usually by height, storage volume and hazard potential)
+        - Permitting of design, construction, modification and removal
+        - Periodic inspection and enforcement by the agency with jurisdiction
+        - Requirements for emergency action plans, especially for high hazard potential dams
+        - Federal guidelines that set common principles across agencies
+        - Training, research and public awareness under the National Dam Safety Program
+        - The National Inventory of Dams, maintained by USACE, as the shared national listing
+      common_pitfalls:
+        - Assuming every dam is regulated; many small dams fall below state thresholds
+        - Assuming a federal agency regulates a dam because federal money once paid for it
+        - Unclear ownership, especially for old dams, which leaves no one responsible for maintenance
+        - State programmes with too few engineers for the number of dams they oversee
+        - Treating regulatory compliance as the whole of an owner's safety responsibility
+      related_requirements:
+        - National Dam Safety Program Act (33 U.S.C. 467 et seq.)
+        - Federal Guidelines for Dam Safety (FEMA P-93)
+        - Federal Power Act and FERC regulations at 18 CFR Part 12
+        - State dam safety statutes and regulations
+        - Agency programmes of USACE, Reclamation and TVA
+    sources: [fema-dam-safety, asdso, ferc-dam-safety, usace-dam-safety, usbr-dam-safety, uscode-ndspa]
+    related: ["GUIDED_BY regulation:national-dam-safety-program-act", "GUIDED_BY regulation:federal-guidelines-for-dam-safety", "REGULATED_BY regulation:state-dam-safety-laws", "REGULATED_BY regulation:ferc-part-12", "org:fema", "org:asdso", "org:state-dam-safety-programs", "safety:owner-responsibilities"]
+    last_verified: 2026-12-19
+
+  - slug: owner-responsibilities
+    name: Dam owner responsibilities
+    category: Programme foundations
+    summary: The owner of a dam, whether a federal agency, a city, a utility, a company or a private landowner, is responsible for keeping it safe. Regulators set requirements and check them, but they do not take over the owner's duty.
+    details:
+      what_it_is: >-
+        The principle, reflected in state laws and the Federal Guidelines for Dam Safety, that safe design,
+        operation, maintenance, monitoring, emergency planning and eventual rehabilitation or removal are the
+        owner's obligations. A large share of U.S. dams are privately owned, and many owners are individuals or
+        small organisations with limited engineering resources.
+      why_it_matters: >-
+        Inspections by regulators happen only occasionally; the owner is the one who can notice changes, fund
+        repairs and act during a flood. Several historic failures involved owners who altered spillways, deferred
+        maintenance or did not understand the downstream hazard their dam created.
+      key_elements:
+        - Knowing the dam's hazard potential classification and what it requires
+        - Keeping design records, inspection reports and operating history
+        - Retaining qualified engineers for evaluation, design and modifications
+        - Regular owner inspections, maintenance and vegetation and animal-burrow control
+        - Preparing, exercising and updating an emergency action plan
+        - Budgeting for long-term repair, rehabilitation or removal
+        - Obtaining required permits before modifying the dam or its spillway
+        - Liability awareness and appropriate insurance
+      common_pitfalls:
+        - Buying property without realising it includes a regulated dam
+        - Unpermitted changes such as raising the crest, blocking a spillway or adding flashboards
+        - Deferring maintenance until a problem becomes an emergency
+        - Losing records when ownership changes
+        - Assuming that a dam that has stood for decades will continue to do so
+      related_requirements:
+        - State dam safety statutes (owner duties, permits and enforcement)
+        - FERC licence conditions and 18 CFR Part 12 for licensed hydropower
+        - Federal Guidelines for Dam Safety (FEMA P-93)
+        - ASDSO owner guidance and training materials
+    sources: [asdso, fema-dam-safety, fema-dam-safety-publications]
+    related: ["BELONGS_TO safety:dam-safety-programs", "safety:operations-and-maintenance", "safety:emergency-action-plans", "regulation:state-dam-safety-laws", "incident:ka-loko-2006", "category:private-owners", "course:dam-safety-programs-explained"]
+    last_verified: 2026-12-19
+
+  - slug: hazard-potential-classification
+    name: Hazard potential classification
+    category: Programme foundations
+    summary: A rating of what would happen downstream if a dam failed or was misoperated - high, significant or low. It describes consequences, not the dam's condition or its chance of failing.
+    details:
+      what_it_is: >-
+        The federal system published by FEMA (FEMA P-333) places a dam in one of three classes based on the
+        consequences of a hypothetical failure or misoperation. High hazard potential means loss of human life is
+        probable. Significant hazard potential means loss of life is not probable but economic loss, environmental
+        damage or disruption of lifeline facilities could occur. Low hazard potential means no probable loss of
+        life and low economic and environmental losses, mostly limited to the owner's property. Most states use the
+        same three classes or closely related ones, though definitions and names vary.
+      why_it_matters: >-
+        The classification drives how strictly a dam is regulated: how often it is inspected, which flood it must
+        safely pass, and whether an emergency action plan is required. It is often misunderstood; a high hazard
+        potential dam can be in excellent condition, and a low hazard potential dam can be in poor condition.
+      key_elements:
+        - Based on downstream consequences, usually informed by dam breach and inundation analysis
+        - Independent of the dam's age, condition, size or likelihood of failure
+        - Reviewed periodically because downstream development can raise the class over time
+        - Used together with separate condition assessments (for example satisfactory, fair, poor, unsatisfactory)
+        - Determines inspection frequency, design flood and EAP requirements under many programmes
+      common_pitfalls:
+        - Reading "high hazard" as "unsafe" or "about to fail"
+        - Not reclassifying a dam after homes, roads or businesses are built downstream ("hazard creep")
+        - Classifying on a quick judgement without inundation mapping
+        - Ignoring consequences of misoperation such as sudden gate releases
+      related_requirements:
+        - "Federal Guidelines for Dam Safety: Hazard Potential Classification System for Dams (FEMA P-333)"
+        - State hazard classification rules
+        - National Inventory of Dams hazard potential field definitions
+    sources: [fema-dam-safety-publications, fema-dam-safety, asdso, usace-nid]
+    related: ["concept:hazard-potential", "GUIDED_BY regulation:federal-guidelines-for-dam-safety", "safety:downstream-consequence-awareness", "safety:emergency-action-plans", "concept:dam-breach-analysis", "concept:inundation-map", "course:reading-dam-statistics"]
+    last_verified: 2026-12-19
+
+  - slug: independent-safety-reviews
+    name: Independent and periodic safety reviews
+    category: Programme foundations
+    summary: Formal reviews by engineers who are independent of a dam's day-to-day operation, used to take a fresh look at whether the dam still meets current standards and understanding.
+    details:
+      what_it_is: >-
+        Periodic, in-depth evaluations that go beyond routine inspection: re-examining design assumptions, records,
+        monitoring data, hydrology, seismic loading and potential failure modes. For non-federal hydropower, FERC's
+        Part 12D programme requires owners of high and significant hazard potential dams to engage independent
+        consultants approved by FERC; FERC amended these rules in 2022 to add comprehensive assessments that include
+        risk analysis alongside periodic inspections. Federal agencies run their own periodic and comprehensive
+        reviews, and boards of independent consultants are commonly convened for major projects, unusual
+        conditions or failures.
+      why_it_matters: >-
+        People who work with a dam every day can become used to slowly developing problems. Independent reviewers
+        bring new eyes, current engineering knowledge and the authority to ask difficult questions. Forensic reviews
+        of failures, such as the independent forensic team for the 2017 Oroville spillway incident, have stressed
+        the value of looking at the whole system and its history, not only visible defects.
+      key_elements:
+        - Review of design, construction and modification records
+        - Comparison against current guidelines for floods, earthquakes and internal erosion
+        - Evaluation of monitoring data trends
+        - Facilitated potential failure mode analysis
+        - Written findings with recommendations tracked to closure
+        - Real independence and qualifications of reviewers
+      common_pitfalls:
+        - Reviews that only repeat the conclusions of earlier reports
+        - Accepting original design documents without checking whether they match what was built
+        - Recommendations left open for years
+        - Narrow scopes that exclude appurtenant structures such as spillway chutes
+      related_requirements:
+        - 18 CFR Part 12, Subpart D (independent consultant reviews for FERC-licensed dams)
+        - FERC Engineering Guidelines for the Evaluation of Hydropower Projects
+        - USACE ER 1110-2-1156 periodic assessments
+        - Reclamation dam safety review programme
+    sources: [ecfr-18-12, ferc-dam-safety, ferc-engineering-guidelines, usace-dam-safety, usbr-dam-safety]
+    related: ["REGULATED_BY regulation:ferc-part-12", "GUIDED_BY regulation:ferc-engineering-guidelines", "GUIDED_BY regulation:usace-er-1110-2-1156", "safety:potential-failure-mode-analysis", "safety:routine-and-periodic-inspections", "incident:oroville-spillway-2017", "org:ferc"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- engineering evaluation
+  - slug: potential-failure-mode-analysis
+    name: Potential failure mode analysis (PFMA)
+    category: Engineering evaluation
+    summary: A structured team exercise that asks how this particular dam could fail, what would have to happen for that to occur, and what signs would show it beginning.
+    details:
+      what_it_is: >-
+        A facilitated review in which engineers, operators and inspectors who know the dam work through its
+        records, history and site conditions to identify credible failure modes - for example internal erosion
+        through the foundation, overtopping during an extreme flood or sliding of a concrete section during an
+        earthquake. Each mode is described as a sequence from initiation to breach, with factors that make it more
+        or less likely and the monitoring that would detect it. PFMA became a standard part of FERC dam safety
+        reviews and is used by federal agencies and many states.
+      why_it_matters: >-
+        Generic checklists can miss what makes a dam vulnerable. Focusing on site-specific failure modes directs
+        inspection, instrumentation and repair money to what matters most, and it gives operators a clear picture of
+        what to watch for during floods or unusual events.
+      key_elements:
+        - Thorough review of design, construction, performance and inspection records
+        - Site visit by the team
+        - Participation of operations and maintenance staff, not only engineers
+        - Description of each failure mode as a step-by-step sequence
+        - Lists of more-likely and less-likely factors for each mode
+        - Identification of monitoring and risk-reduction opportunities
+        - Periodic updates as new information emerges
+      common_pitfalls:
+        - Treating the PFMA as a one-time report rather than a living understanding
+        - Missing failure modes in appurtenant structures, gates or spillway chutes
+        - Dismissing a mode because it "has never happened here"
+        - Not linking identified modes to the instrumentation and inspection programme
+      related_requirements:
+        - FERC Engineering Guidelines (potential failure mode analysis chapter)
+        - Best Practices in Dam and Levee Safety Risk Analysis (Reclamation and USACE)
+        - Federal Guidelines for Dam Safety
+    sources: [ferc-engineering-guidelines, usbr-risk, ferc-dam-safety]
+    related: ["concept:potential-failure-mode", "GUIDED_BY regulation:ferc-engineering-guidelines", "GUIDED_BY regulation:best-practices-risk-analysis", "safety:risk-informed-decision-making", "safety:performance-monitoring", "safety:internal-erosion-and-seepage", "course:how-dams-work-and-fail"]
+    last_verified: 2026-12-19
+
+  - slug: risk-informed-decision-making
+    name: Risk-informed decision making
+    category: Engineering evaluation
+    summary: Using estimates of both the likelihood of failure and its consequences, along with engineering judgement and standards, to decide which dams and which problems to address first and how urgently.
+    details:
+      what_it_is: >-
+        An approach adopted by USACE and Reclamation for their portfolios, and increasingly by FERC and states,
+        that complements traditional standards-based design. Teams estimate how likely each potential failure mode
+        is, how many lives and how much property could be affected, and how confident they are in those estimates.
+        The results are compared with tolerable risk guidelines and combined with other considerations to set
+        priorities. USACE uses Dam Safety Action Classes to communicate urgency; Reclamation uses comparable risk
+        categories.
+      why_it_matters: >-
+        No owner can fix every deficiency at once. Risk-informed methods help direct limited funding to the dams
+        whose failure would be most harmful and most likely, justify interim risk reduction measures, and make the
+        reasoning behind decisions transparent.
+      key_elements:
+        - Potential failure mode analysis as the starting point
+        - Estimates of failure likelihood and life-loss and economic consequences
+        - Explicit treatment of uncertainty
+        - Comparison with tolerable risk guidelines
+        - Interim risk reduction measures while long-term fixes are designed
+        - Portfolio-level prioritisation and periodic reassessment
+      common_pitfalls:
+        - Treating numerical estimates as more precise than they are
+        - Using risk to justify inaction rather than to set priorities
+        - Poor communication of risk results to owners, communities and decision makers
+        - Ignoring consequences that are hard to quantify, such as environmental or cultural losses
+      related_requirements:
+        - Best Practices in Dam and Levee Safety Risk Analysis (Reclamation and USACE)
+        - USACE ER 1110-2-1156 (Safety of Dams - Policy and Procedures)
+        - FERC risk-informed decision making guidelines
+        - Federal Guidelines for Dam Safety
+    sources: [usbr-risk, usace-dam-safety, usace-publications, ferc-dam-safety]
+    related: ["concept:risk-informed-decision", "GUIDED_BY regulation:best-practices-risk-analysis", "GUIDED_BY regulation:usace-er-1110-2-1156", "safety:potential-failure-mode-analysis", "safety:downstream-consequence-awareness", "org:usace", "org:usbr"]
+    last_verified: 2026-12-19
+
+  - slug: hydrologic-adequacy
+    name: Hydrologic adequacy and inflow design floods
+    category: Engineering evaluation
+    summary: Making sure a dam can safely pass, store or release the largest flood it is expected to face - its inflow design flood - without overtopping or damaging the spillway.
+    details:
+      what_it_is: >-
+        The inflow design flood (IDF) is the flood used to size spillways and set freeboard. FEMA P-94 gives federal
+        guidance on selecting it: for high hazard potential dams the probable maximum flood is generally the
+        starting point, unless an analysis shows a smaller flood is appropriate because failure would not add
+        meaningfully to downstream consequences. States set their own criteria, often tied to hazard class and
+        dam size. Evaluations combine rainfall estimates, watershed runoff modelling, reservoir routing and spillway
+        hydraulics.
+      why_it_matters: >-
+        Overtopping is one of the most common causes of dam failure, especially for embankment dams that erode
+        quickly once water flows over the crest. Rainfall estimates, watershed land use and downstream development
+        change over time, so a spillway that was adequate when built may not be today.
+      key_elements:
+        - Current precipitation estimates for the watershed
+        - Rainfall-runoff and reservoir routing models
+        - Spillway and outlet capacity, including gate reliability and debris blockage
+        - Freeboard for wind and waves
+        - Consideration of upstream dams and cascading failures
+        - Periodic re-evaluation as data and methods improve
+      common_pitfalls:
+        - Relying on spillway ratings from original design without checking current conditions
+        - Assuming gates will open as designed during a flood, power outage or debris event
+        - Ignoring the condition and erosion resistance of auxiliary or emergency spillways
+        - Not considering upstream dam failures in the inflow
+      related_requirements:
+        - "Federal Guidelines for Dam Safety: Selecting and Accommodating Inflow Design Floods for Dams (FEMA P-94)"
+        - FERC Engineering Guidelines (hydrology chapter)
+        - State spillway capacity criteria
+    sources: [fema-dam-safety-publications, ferc-engineering-guidelines, noaa-nws, asdso]
+    related: ["GUIDED_BY regulation:fema-p94-inflow-design-floods", "concept:inflow-design-flood", "concept:probable-maximum-flood", "concept:reservoir-routing", "concept:spillway", "safety:overtopping-protection", "incident:edenville-sanford-2020", "topic:hydrology-and-floods"]
+    last_verified: 2026-12-19
+
+  - slug: overtopping-protection
+    name: Overtopping and spillway protection
+    category: Engineering evaluation
+    summary: Measures that keep water from flowing over a dam where it should not, and that protect spillways and embankments from erosion when large flows do occur.
+    details:
+      what_it_is: >-
+        The engineering options for dams found to have inadequate flood capacity or vulnerable spillways. They
+        include enlarging or adding spillways, labyrinth weirs that pass more water in the same width, raising
+        the crest or adding parapet walls, armouring embankments with roller-compacted concrete or engineered
+        overlays so they can tolerate some overtopping, fuse plugs that wash out in a controlled way, and repairing
+        spillway chutes, joints, drains and energy dissipators.
+      why_it_matters: >-
+        Many historic failures began with overtopping or with erosion of a spillway or its foundation. The 2017
+        Oroville incident showed that spillway chutes and emergency spillways need the same scrutiny as the main
+        dam.
+      key_elements:
+        - Hydraulic analysis of spillway capacity and flow conditions
+        - Inspection of chute slabs, joints, underdrains and foundation rock
+        - Erosion resistance of unlined or auxiliary spillways
+        - Energy dissipation at the spillway outlet (stilling basins, plunge pools)
+        - Debris management at spillway entrances
+        - Interim measures such as lowering normal pool while repairs are planned
+      common_pitfalls:
+        - Assuming an unlined emergency spillway will erode only slowly
+        - Overlooking deterioration under concrete slabs that cannot be seen from the surface
+        - Blocking or filling spillways to increase storage
+        - Adding flashboards or stoplogs that reduce flood capacity
+      related_requirements:
+        - FERC Engineering Guidelines
+        - Reclamation and USACE design standards for spillways
+        - State spillway and freeboard requirements
+    sources: [ferc-engineering-guidelines, usbr-design-standards, usace-publications, asdso-lessons]
+    related: ["concept:overtopping", "concept:auxiliary-spillway", "concept:labyrinth-weir", "concept:fuse-plug", "concept:stilling-basin", "safety:hydrologic-adequacy", "incident:oroville-spillway-2017", "incident:south-fork-dam-1889"]
+    last_verified: 2026-12-19
+
+  - slug: internal-erosion-and-seepage
+    name: Internal erosion and seepage control
+    category: Engineering evaluation
+    summary: Water always seeps through and under dams; the danger comes when seepage starts carrying soil particles with it, which can hollow out a dam from the inside. Filters, drains and monitoring keep seepage safe.
+    details:
+      what_it_is: >-
+        Internal erosion is the movement of soil particles by seeping water within an embankment, its foundation or
+        along conduits and walls. It includes backward erosion piping, concentrated leak erosion, suffusion and
+        contact erosion. It is one of the leading causes of embankment dam failures and incidents. Defences include
+        properly designed filters and drains that let water out while holding soil in place, cutoffs and grout
+        curtains, relief wells, and careful detailing where conduits pass through embankments.
+      why_it_matters: >-
+        Internal erosion can progress unseen for years and then accelerate rapidly, as at Teton Dam in 1976 during
+        first filling. Early detection - cloudy seepage, new wet areas, sinkholes, rising piezometer readings -
+        gives the time needed to act.
+      key_elements:
+        - Engineered filter and drain zones meeting filter criteria
+        - Seepage collection and measurement at weirs and toe drains
+        - Piezometers to track water pressure in the embankment and foundation
+        - Close attention to conduits, walls and foundation contacts
+        - Inspection for turbidity, boils, sinkholes and wet areas
+        - Rapid response plans when signs of erosion appear
+      common_pitfalls:
+        - Older dams built without filters around conduits or at the downstream toe
+        - Clogged or collapsed drains that hide rising pressure
+        - Tree roots and animal burrows creating seepage paths
+        - Treating clear, steady seepage and cloudy, increasing seepage as the same thing
+      related_requirements:
+        - Best Practices in Dam and Levee Safety Risk Analysis (internal erosion chapters)
+        - Reclamation design standards for embankment dams
+        - FEMA technical manuals on filters and on conduits through embankment dams
+    sources: [usbr-risk, usbr-design-standards, fema-dam-safety-publications, asdso-lessons]
+    related: ["concept:internal-erosion", "concept:seepage", "concept:filters-and-drains", "concept:piezometer", "concept:relief-wells", "incident:teton-dam-1976", "incident:lawn-lake-dam-1982", "topic:embankment-engineering"]
+    last_verified: 2026-12-19
+
+  - slug: seismic-safety
+    name: Seismic safety of dams
+    category: Engineering evaluation
+    summary: Evaluating whether a dam can withstand strong earthquake shaking without releasing its reservoir, and strengthening it if not.
+    details:
+      what_it_is: >-
+        Seismic evaluation estimates the ground motions a dam could experience from nearby faults, then analyses how
+        the dam and its foundation would respond. Key concerns are liquefaction of loose saturated sands in
+        embankments or foundations, cracking and sliding of concrete dams, fault movement through the foundation,
+        and damage to gates, intakes and outlet works needed to lower the reservoir after an earthquake. FEMA has
+        published federal guidance on earthquake analysis and design of dams.
+      why_it_matters: >-
+        Many U.S. dams were built before modern seismology and liquefaction science. Earthquakes give no warning,
+        so a dam must be able to survive the shaking and remain safe while it is inspected afterwards.
+      key_elements:
+        - Site-specific seismic hazard assessment
+        - Investigation of foundation and embankment materials for liquefaction potential
+        - Dynamic analysis of embankment and concrete structures
+        - Seismic capacity of spillway gates and outlet works
+        - Post-earthquake inspection procedures and reservoir drawdown capability
+        - Remediation such as buttresses, foundation improvement or reservoir restrictions
+      common_pitfalls:
+        - Relying on outdated seismic hazard estimates
+        - Overlooking appurtenant structures needed after an earthquake
+        - No plan for prompt inspection following a nearby earthquake
+      related_requirements:
+        - FEMA federal guidelines for earthquake analysis and design of dams
+        - FERC Engineering Guidelines
+        - USACE and Reclamation seismic design criteria
+        - State seismic requirements, especially in western states
+    sources: [fema-dam-safety-publications, ferc-engineering-guidelines, usbr-design-standards, usace-publications]
+    related: ["concept:liquefaction", "concept:uplift-pressure", "topic:geotechnics-and-foundations", "safety:potential-failure-mode-analysis", "guidance:post-event-inspection", "org:usgs"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- monitoring
+  - slug: routine-and-periodic-inspections
+    name: Routine and periodic inspections
+    category: Monitoring
+    summary: Regular visual inspection by owners and operators, supplemented by formal inspections by regulators and engineers, is the most basic and most important way to catch problems early.
+    details:
+      what_it_is: >-
+        A tiered inspection programme. Owners and operators carry out frequent routine walk-downs, looking at the
+        crest, slopes, abutments, toe, spillway and outlet works. Regulators or qualified engineers conduct formal
+        periodic inspections, with frequency usually tied to hazard potential. Special inspections follow floods,
+        earthquakes, unusual observations or changes in operation. FERC staff inspect licensed hydropower dams in
+        addition to the owner's independent consultant reviews.
+      why_it_matters: >-
+        Most developing problems - cracks, slumps, new seepage, erosion, deterioration of concrete, malfunctioning
+        gates - first appear as visual changes. Consistent inspection with good records allows those changes to be
+        noticed and compared over time.
+      key_elements:
+        - Written inspection checklists and schedules
+        - Photographs and records that allow comparison over time
+        - Clear criteria for when to call an engineer or the regulator
+        - Inspection of gates and mechanical and electrical equipment, including test operation
+        - Special inspections after floods, earthquakes and storms
+        - Follow-up tracking of deficiencies to repair
+      common_pitfalls:
+        - Dense vegetation that hides the embankment surface
+        - Inspecting only the parts that are easy to reach
+        - Records kept by one person and lost when that person leaves
+        - Formal inspections without action on recommendations
+      related_requirements:
+        - State inspection requirements by hazard class
+        - 18 CFR Part 12 (FERC inspections and owner reporting)
+        - Federal Guidelines for Dam Safety
+        - ASDSO and FEMA inspection training materials
+    sources: [asdso, fema-dam-safety-publications, ferc-dam-safety, ecfr-18-12]
+    related: ["safety:performance-monitoring", "safety:operations-and-maintenance", "safety:independent-safety-reviews", "REGULATED_BY regulation:state-dam-safety-laws", "REGULATED_BY regulation:ferc-part-12", "technology:drones-and-robotic-inspection"]
+    last_verified: 2026-12-19
+
+  - slug: performance-monitoring
+    name: Instrumentation and performance monitoring
+    category: Monitoring
+    summary: Measuring how a dam is behaving - water pressures, seepage flows, movement and settlement - so that slow changes are noticed long before they become dangerous.
+    details:
+      what_it_is: >-
+        A monitoring programme uses instruments such as piezometers (water pressure), weirs and flow meters
+        (seepage), survey monuments, inclinometers and GPS (movement and settlement), joint meters and strain gauges
+        (concrete), reservoir and tailwater level gauges and seismographs. Readings may be taken manually or by
+        automated data acquisition systems. Data are plotted against reservoir level, rainfall and time, compared
+        with expected behaviour and threshold values, and reviewed by an engineer.
+      why_it_matters: >-
+        Instruments can reveal changes that inspection cannot see, such as rising pressure within a foundation.
+        Monitoring is only useful when each instrument answers a question about a specific potential failure mode
+        and someone reviews the data promptly.
+      key_elements:
+        - Instruments selected to address identified potential failure modes
+        - Baseline readings and expected ranges
+        - Threshold or action levels with defined responses
+        - Timely data review and plotting by qualified staff
+        - Maintenance and calibration of instruments
+        - Integrity and backup of automated monitoring data
+        - Periodic evaluation of whether the programme is still the right one
+      common_pitfalls:
+        - Collecting data that no one reviews
+        - Abandoning failed instruments without replacement or explanation
+        - Automated systems trusted without manual cross-checks
+        - Too many instruments that do not relate to any failure mode
+      related_requirements:
+        - FERC Engineering Guidelines (instrumentation and monitoring)
+        - USACE and Reclamation instrumentation guidance
+        - State monitoring requirements in permits and orders
+    sources: [ferc-engineering-guidelines, usace-publications, usbr-design-standards, asdso]
+    related: ["technology:geotechnical-instrumentation", "technology:automated-dam-monitoring", "concept:piezometer", "concept:inclinometer", "concept:settlement-monument", "safety:potential-failure-mode-analysis", "topic:instrumentation-and-monitoring", "incident:taum-sauk-2005"]
+    last_verified: 2026-12-19
+
+  - slug: operations-and-maintenance
+    name: Operations and maintenance
+    category: Monitoring
+    summary: The everyday work of running a dam safely - operating gates and outlets correctly, maintaining equipment and the embankment, and following written procedures.
+    details:
+      what_it_is: >-
+        An operations and maintenance (O&M) programme documents how the dam and reservoir are operated in normal
+        conditions and in floods, who is authorised to operate gates and outlets, and how structures, mechanical
+        and electrical equipment, controls and vegetation are maintained. It includes regular exercising of gates
+        and valves, backup power, and procedures for communication with downstream operators and emergency managers.
+      why_it_matters: >-
+        Well-designed dams can still fail or cause harm through misoperation or neglect. Gates that cannot be opened
+        during a flood, clogged drains, or sudden releases without warning to downstream users have all caused
+        incidents.
+      key_elements:
+        - Written O&M manual and standing operating procedures
+        - Reservoir operating rules and flood operating procedures
+        - Regular test operation of gates, valves and backup power
+        - Vegetation, erosion and animal-burrow control on embankments
+        - Maintenance of drains, relief wells and instruments
+        - Control system reliability, manual operation capability and change control
+        - Training and qualification of operators
+      common_pitfalls:
+        - Procedures that are out of date or not available where they are needed
+        - Gates rarely exercised and found inoperable in an emergency
+        - Single points of failure in power or communications
+        - Changes to controls or equipment made without review
+      related_requirements:
+        - FERC licence and Part 12 requirements for licensed projects
+        - USACE and Reclamation O&M programmes for federal projects
+        - State O&M plan requirements
+    sources: [ferc-dam-safety, usace-dam-safety, usbr-dam-safety, asdso]
+    related: ["safety:owner-responsibilities", "safety:routine-and-periodic-inspections", "technology:gate-control-systems", "control:manual-operation-fallback", "concept:rule-curve", "incident:taum-sauk-2005", "topic:reservoir-operations"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- emergency planning
+  - slug: emergency-action-plans
+    name: Emergency action plans (EAPs)
+    category: Emergency planning
+    summary: A written plan, prepared by the dam owner with local emergency managers, that says how to detect a developing emergency at a dam, whom to notify and how to help people downstream get out of harm's way.
+    details:
+      what_it_is: >-
+        An EAP identifies potential emergency conditions at a dam and specifies actions to minimise loss of life
+        and property damage. FEMA P-64 describes the recommended contents: notification flowcharts, roles and
+        responsibilities, emergency detection, evaluation and classification, preparedness actions, inundation maps
+        and contact lists. EAPs are generally required for high hazard potential dams under federal agency
+        programmes, FERC regulations and many state laws, and are recommended for significant hazard dams.
+      why_it_matters: >-
+        Warning time is the most important factor in reducing loss of life when a dam fails. Several historic
+        disasters occurred where downstream residents had no warning; failures with timely warning and evacuation,
+        such as Baldwin Hills in 1963 and the 2020 Edenville and Sanford failures, had far fewer or no deaths.
+      key_elements:
+        - Emergency classification levels with clear triggers
+        - Notification flowchart with current contacts
+        - Inundation maps showing areas at risk
+        - Roles of the owner, emergency managers and the National Weather Service
+        - Coordination with local emergency operations plans
+        - Annual review and update of contacts
+        - Periodic exercises, from orientation seminars to functional and full-scale exercises
+      common_pitfalls:
+        - Plans written but never shared with or exercised by local responders
+        - Outdated phone numbers and contacts
+        - Inundation maps that do not reflect new development
+        - Unclear authority to declare an emergency
+        - No plan for "sunny day" failures that occur without a storm
+      related_requirements:
+        - "Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (FEMA P-64)"
+        - 18 CFR Part 12, Subpart C (emergency action plans for FERC-licensed projects)
+        - State EAP requirements
+    sources: [fema-dam-safety-publications, ecfr-18-12, fema-dam-safety, asdso]
+    related: ["concept:emergency-action-plan", "GUIDED_BY regulation:fema-p64-emergency-action-planning", "REGULATED_BY regulation:ferc-part-12", "guidance:eap-exercises", "guidance:warning-and-notification", "guidance:evacuation-coordination", "course:emergency-action-planning"]
+    last_verified: 2026-12-19
+
+  - slug: downstream-consequence-awareness
+    name: Downstream consequence awareness
+    category: Emergency planning
+    summary: Understanding who and what lies downstream of a dam, how fast a flood would arrive, and making sure communities, planners and responders know it too.
+    details:
+      what_it_is: >-
+        The use of dam breach analysis, inundation mapping and population-at-risk estimates to describe the
+        consequences of failure or large releases, and the sharing of that understanding with emergency managers,
+        land use planners and the public in an appropriate form. It also covers the effects of normal high releases
+        and of misoperation, not only failure.
+      why_it_matters: >-
+        Many people living below dams do not know a dam is upstream. Development in inundation zones increases
+        consequences over time and can change a dam's hazard classification. Informed communities can plan
+        evacuation routes, avoid building critical facilities in the highest-risk areas and respond faster.
+      key_elements:
+        - Breach and inundation analyses at appropriate detail
+        - Estimates of flood arrival time, depth and velocity
+        - Sharing inundation information with emergency managers through the EAP process
+        - Engagement with local land use planning
+        - Public awareness activities suited to the community
+        - Periodic re-evaluation as downstream development changes
+      common_pitfalls:
+        - Inundation studies kept within the owner organisation only
+        - Ignoring the consequences of large but non-failure releases
+        - Planning decisions that place new housing or critical facilities in inundation zones
+      related_requirements:
+        - FEMA guidance on inundation mapping and EAPs
+        - Hazard potential classification guidelines (FEMA P-333)
+        - State requirements for inundation mapping
+    sources: [fema-dam-safety, fema-dam-safety-publications, asdso]
+    related: ["concept:inundation-map", "concept:dam-breach-analysis", "safety:hazard-potential-classification", "safety:emergency-action-plans", "guidance:public-communication", "guidance:evacuation-coordination", "org:fema"]
+    last_verified: 2026-12-19
+
+  - slug: rehabilitation-and-removal
+    name: Rehabilitation and dam removal
+    category: Lifecycle decisions
+    summary: When a dam no longer meets safety standards, its owner must repair or upgrade it, restrict its use, or remove it. Removal is increasingly chosen for old dams that no longer serve a purpose.
+    details:
+      what_it_is: >-
+        Rehabilitation brings a deficient dam up to current safety standards, for example by enlarging spillways,
+        adding filters and drains, strengthening for earthquakes or replacing deteriorated outlet works. Interim
+        measures, such as lowering the reservoir, can reduce risk until work is complete. Removal eliminates the
+        dam's failure hazard and is often pursued for aging dams with little remaining function, sometimes with
+        river restoration goals. FEMA's Rehabilitation of High Hazard Potential Dams grant programme, created by the
+        WIIN Act of 2016, helps fund eligible non-federal projects, including removal.
+      why_it_matters: >-
+        A large share of U.S. dams are decades old, and many were designed with less knowledge of floods, earthquakes
+        and internal erosion than exists today. Each deficient dam eventually requires a decision; delaying it
+        leaves risk in place.
+      key_elements:
+        - Engineering evaluation of alternatives, including removal
+        - Interim risk reduction measures
+        - Permitting, environmental review and stakeholder engagement
+        - Sediment management for removals (the reservoir may hold large volumes)
+        - Funding sources such as state loan and grant programmes and the federal HHPD programme
+        - Monitoring after rehabilitation or removal
+      common_pitfalls:
+        - Indefinite reservoir restrictions instead of a permanent solution
+        - Underestimating sediment and environmental issues in removal
+        - Rehabilitation designs that address one failure mode while ignoring others
+        - Ownership disputes that block any action
+      related_requirements:
+        - FEMA Rehabilitation of High Hazard Potential Dams grant programme (WIIN Act of 2016)
+        - State permits for alteration and removal
+        - Clean Water Act Section 404/401 and NEPA reviews where they apply
+    sources: [fema-hhpd, usgs-dam-removal, asdso, fema-dam-safety]
+    related: ["GUIDED_BY regulation:hhpd-grant-program", "regulation:wiin-act-2016", "guidance:aging-infrastructure", "concept:reservoir-sedimentation", "segment:environmental-stewardship", "org:usgs"]
+    last_verified: 2026-12-19

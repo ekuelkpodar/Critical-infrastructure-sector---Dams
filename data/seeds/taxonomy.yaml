@@ -1,0 +1,112 @@
+# NAICS 2022 industries the Atlas uses to describe the economic footprint of the Dams Sector.
+# No single NAICS code covers the sector: dams are owned by governments, utilities, farms, mines and private
+# individuals across many industries. These codes are the ones official statistics can actually measure.
+# Codes and titles follow the official 2022 NAICS list at https://www.census.gov/naics/ (checked 2026-12-19).
+# Descriptions and examples are editorial summaries, not the official NAICS definitions.
+# `parent: null` on a non-root code means its parents are outside the scope of this Atlas.
+system: NAICS2022
+source: census-naics
+last_verified: 2026-12-19
+industries:
+  - code: "22"
+    title: Utilities
+    level: 2
+    parent: null
+    description: Establishments that provide electric power, natural gas, steam, water and sewage removal. Hydropower generation and water supply and irrigation systems - two of the largest uses of dams - are classified here.
+    examples: [Electric power generation, transmission and distribution, Natural gas distribution, Water supply and irrigation systems, Sewage treatment]
+  - code: "221"
+    title: Utilities
+    level: 3
+    parent: "22"
+    description: The single subsector of the Utilities sector.
+    examples: [Electric power, Natural gas distribution, Water, sewage and other systems]
+  - code: "2211"
+    title: Electric Power Generation, Transmission and Distribution
+    level: 4
+    parent: "221"
+    description: Establishments that generate, transmit or distribute electric power, whatever the energy source.
+    examples: [Hydroelectric, fossil fuel, nuclear, solar and wind generation, Transmission control, Distribution]
+  - code: "22111"
+    title: Electric Power Generation
+    level: 5
+    parent: "2211"
+    description: Establishments that operate generating facilities producing electric energy.
+    examples: [Hydroelectric power generation, Fossil fuel electric power generation, Nuclear electric power generation, Solar, wind, geothermal and biomass generation]
+  - code: "221111"
+    title: Hydroelectric Power Generation
+    level: 6
+    parent: "22111"
+    description: Establishments that operate hydroelectric generating facilities, using water power to drive turbines. It is the closest single industry code to the hydropower part of the Dams Sector, but many hydropower workers of large utilities and federal agencies are classified elsewhere.
+    examples: [Conventional hydroelectric plants, Pumped-storage hydroelectric plants, Run-of-river plants]
+  - code: "2213"
+    title: Water, Sewage and Other Systems
+    level: 4
+    parent: "221"
+    description: Establishments that operate water treatment and distribution systems, sewage systems and steam or air-conditioning supply.
+    examples: [Water supply and irrigation systems, Sewage treatment facilities, Steam and air-conditioning supply]
+  - code: "22131"
+    title: Water Supply and Irrigation Systems
+    level: 5
+    parent: "2213"
+    description: Establishments that operate water treatment plants and water supply systems, including irrigation systems.
+    examples: [Water supply systems, Irrigation systems, Water treatment and distribution]
+  - code: "221310"
+    title: Water Supply and Irrigation Systems
+    level: 6
+    parent: "22131"
+    description: Establishments operating water treatment, pumping and distribution systems, including irrigation districts that operate reservoirs, canals and diversion dams.
+    examples: [Municipal water systems, Irrigation districts, Canal companies]
+  - code: "237"
+    title: Heavy and Civil Engineering Construction
+    level: 3
+    parent: null
+    description: Establishments whose primary activity is the construction of entire engineering projects such as highways, dams, pipelines and utility systems.
+    examples: [Utility system construction, Highway, street and bridge construction, Other heavy and civil engineering construction]
+  - code: "2379"
+    title: Other Heavy and Civil Engineering Construction
+    level: 4
+    parent: "237"
+    description: Heavy and civil engineering construction not elsewhere classified.
+    examples: [Dam and levee construction, Marine and waterway construction, Outdoor recreation facility construction]
+  - code: "23799"
+    title: Other Heavy and Civil Engineering Construction
+    level: 5
+    parent: "2379"
+    description: Heavy and civil engineering construction not elsewhere classified.
+    examples: [Dam and levee construction, Channel and canal construction, Dredging, Breakwater and jetty construction]
+  - code: "237990"
+    title: Other Heavy and Civil Engineering Construction
+    level: 6
+    parent: "23799"
+    description: Establishments whose primary activity is heavy and civil engineering construction not classified elsewhere, which includes building dams, levees, locks and waterway projects. It is much broader than dams, so its statistics are context, not a measure of dam construction.
+    examples: [Dam construction, Levee construction, Lock and waterway construction, Dredging, Marine construction]
+  - code: "541330"
+    title: Engineering Services
+    level: 6
+    parent: null
+    description: Establishments applying physical laws and engineering principles to the design, development and use of structures and systems. Dam safety engineering, hydraulic design and inspection are part of this very broad industry.
+    examples: [Civil and geotechnical engineering, Hydraulic and hydrologic engineering, Dam safety inspections, Construction management]
+  - code: "333611"
+    title: Turbine and Turbine Generator Set Units Manufacturing
+    level: 6
+    parent: null
+    description: Establishments that manufacture turbines (including hydraulic turbines) and turbine generator set units.
+    examples: [Hydraulic turbines, Steam and gas turbines, Wind turbines, Turbine generator sets]
+  - code: "335312"
+    title: Motor and Generator Manufacturing
+    level: 6
+    parent: null
+    description: Establishments that manufacture electric motors, generators and motor-generator sets (other than turbine generator sets).
+    examples: [Electric generators, Motor generator sets, Electric motors]
+  - code: "334513"
+    title: Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial Process Variables
+    level: 6
+    parent: null
+    description: Establishments that manufacture instruments and controllers for industrial process variables - the family that includes many water-level, flow and pressure sensors used at dams.
+    examples: [Level and flow sensors, Pressure transmitters, Process controllers, Data loggers]
+  - code: "924110"
+    title: Administration of Air and Water Resource and Solid Waste Management Programs
+    level: 6
+    parent: null
+    description: Government establishments that administer and regulate air and water resource programmes - the classification of many state water resource and dam safety agencies.
+    examples: [State water resource agencies, Environmental protection programmes, Dam safety regulation offices]

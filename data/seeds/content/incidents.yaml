@@ -1,0 +1,454 @@
+table: incidents
+# Historical dam, levee, tailings and coal ash impoundment failures and one documented cyber intrusion, summarised
+# from public reporting for lessons learned. Only widely documented facts are stated; figures that sources report
+# differently are phrased cautiously or omitted. Geography is given at city/county and state level only.
+# No causes are stated beyond what investigators published, and no attack techniques are described.
+sources:
+  - {slug: nps-johnstown, name: Johnstown Flood National Memorial, publisher: National Park Service, url: "https://www.nps.gov/jofl/index.htm", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: global-tailings-review, name: Global Industry Standard on Tailings Management (Global Tailings Review), publisher: "Global Tailings Review (ICMM, UNEP and PRI)", url: "https://globaltailingsreview.org/", license: Public website (summarised only), access_method: manual}
+items:
+  - slug: south-fork-dam-1889
+    name: South Fork Dam failure and the Johnstown Flood (1889)
+    category: Historic dam failures
+    summary: An earthen dam above Johnstown, Pennsylvania overtopped and failed after heavy rain, sending a flood down the Little Conemaugh River valley that killed more than 2,200 people. It remains one of the deadliest dam failures in U.S. history.
+    date: "1889-05-31"
+    incident_category: Dam failure
+    investigation_status: Historical; examined by contemporary engineers and in later historical and engineering studies
+    official_url: "https://www.nps.gov/jofl/index.htm"
+    details:
+      documented_facts:
+        - The South Fork Dam was an earthfill embankment dam impounding Lake Conemaugh, upstream of Johnstown, Pennsylvania.
+        - At the time of failure the dam and lake were owned by the South Fork Fishing and Hunting Club, a private resort club.
+        - The dam overtopped during heavy rainfall on 31 May 1889 and breached.
+        - The flood killed more than 2,200 people in Johnstown and neighbouring communities.
+        - Historical accounts report that the spillway's capacity had been reduced and the original discharge pipes were no longer available to lower the lake.
+      consequences: Catastrophic loss of life and destruction of much of Johnstown and nearby towns.
+      findings:
+        - Engineering reviews have attributed the failure to overtopping caused by insufficient spillway capacity during an extreme storm.
+        - Modifications made after the original construction, including changes to the crest and spillway and loss of the outlet works, are widely cited as having reduced the dam's ability to pass floods.
+      unknowns:
+        - Accounts differ on the exact effect of each modification on the timing of failure.
+      remediation: The disaster became a lasting reference case for owner responsibility and spillway adequacy; the site is preserved as the Johnstown Flood National Memorial.
+    lessons:
+      - {lesson: "Spillways must be able to pass large floods; reducing spillway capacity, for example to retain fish or raise the pool, can turn a storm into a disaster.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "A dam needs working outlet works so the reservoir can be lowered when problems appear.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Owners must understand and accept responsibility for the downstream hazard their dam creates.", kind: safety_lesson, evidence_status: verified}
+    sources: [nps-johnstown, asdso-lessons]
+    related: ["safety:hydrologic-adequacy", "safety:overtopping-protection", "safety:owner-responsibilities", "concept:overtopping", "concept:outlet-works", "facility:earthfill-embankment-dam"]
+    last_verified: 2026-12-19
+
+  - slug: st-francis-dam-1928
+    name: St. Francis Dam failure (1928)
+    category: Historic dam failures
+    summary: A curved concrete gravity dam built by the City of Los Angeles in San Francisquito Canyon, California failed suddenly near midnight shortly after its reservoir first filled. At least 431 people died, and the failure led California to create a state dam safety programme.
+    date: "1928-03-12"
+    incident_category: Dam failure
+    investigation_status: Historical; investigated by several commissions in 1928 and studied extensively since
+    details:
+      documented_facts:
+        - The St. Francis Dam was a curved concrete gravity dam in San Francisquito Canyon, Los Angeles County, California.
+        - It was built by the Los Angeles Bureau of Water Works and Supply, whose chief engineer was William Mulholland.
+        - The dam failed shortly before midnight on 12 March 1928, soon after the reservoir had filled for the first time.
+        - At least 431 people died; estimates vary because many victims were never identified.
+        - In 1929 California enacted legislation creating state supervision of non-federal dams.
+      consequences: Large loss of life in the Santa Clara River valley and lasting changes to dam engineering practice and regulation.
+      findings:
+        - Investigations at the time pointed to weak and unstable foundation rock at the abutments as central to the failure.
+        - Later studies identified an ancient landslide in the eastern abutment and the effects of uplift pressure as important factors.
+        - The dam was designed and built without independent geological review.
+      unknowns:
+        - The exact sequence of failure continues to be debated among engineering geologists.
+      remediation: California's dam safety law placed non-federal dams under state supervision, and the failure helped establish engineering geology and independent review as standard practice.
+    lessons:
+      - {lesson: "Foundation and abutment geology must be investigated by qualified specialists before a dam is designed and built.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Independent review of design and construction protects against the blind spots of even highly respected engineers.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "First filling is a critical test period that warrants close monitoring and readiness to act.", kind: safety_lesson, evidence_status: verified}
+    sources: [asdso-lessons, npdp]
+    related: ["facility:concrete-gravity-dam", "concept:uplift-pressure", "concept:abutment", "safety:independent-safety-reviews", "regulation:state-dam-safety-laws", "topic:geotechnics-and-foundations"]
+    last_verified: 2026-12-19
+
+  - slug: baldwin-hills-1963
+    name: Baldwin Hills Reservoir failure (1963)
+    category: Historic dam failures
+    summary: An off-stream water storage reservoir in the Baldwin Hills of Los Angeles, California failed after its foundation moved along faults beneath it. Warning and evacuation in the hours before the breach limited loss of life to five people, though many homes were damaged or destroyed.
+    date: "1963-12-14"
+    incident_category: Dam failure
+    investigation_status: Historical; investigated by state and independent reviewers
+    details:
+      documented_facts:
+        - The Baldwin Hills Reservoir was a water storage reservoir operated by the Los Angeles Department of Water and Power.
+        - Operators noticed abnormal leakage hours before the breach, and an evacuation of downstream neighbourhoods was carried out.
+        - The reservoir embankment breached on 14 December 1963.
+        - Five people died, and many homes were damaged or destroyed.
+      consequences: Loss of life, extensive property damage in residential neighbourhoods and the permanent abandonment of the reservoir.
+      findings:
+        - Investigations attributed the failure to displacement along faults in the reservoir foundation, which damaged the lining and drainage system and allowed erosion.
+        - Ground subsidence and fault movement in the area, and the possible influence of nearby oil field operations, were examined in later studies.
+      unknowns:
+        - The relative contribution of oil field activity to foundation movement has been debated.
+      remediation: The reservoir was not rebuilt. The case is widely taught for its foundation lessons and for showing the value of early detection and evacuation.
+    lessons:
+      - {lesson: "Monitoring and prompt reporting of abnormal leakage provide the warning time that saves lives.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Foundation conditions, including faults and ground subsidence, can change after construction and must be reassessed.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Rapid coordination between operators and emergency services allows evacuation before a breach.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [asdso-lessons, npdp]
+    related: ["safety:performance-monitoring", "safety:emergency-action-plans", "guidance:evacuation-coordination", "safety:internal-erosion-and-seepage", "facility:water-supply-reservoir"]
+    last_verified: 2026-12-19
+
+  - slug: buffalo-creek-1972
+    name: Buffalo Creek coal waste impoundment failure (1972)
+    category: Impoundment failures
+    summary: A coal mine refuse dam on Buffalo Creek in Logan County, West Virginia failed after heavy rain, releasing a flood of water and coal waste through the valley. 125 people died and thousands were left homeless.
+    date: "1972-02-26"
+    incident_category: Coal waste impoundment failure
+    investigation_status: Historical; investigated by federal and state commissions
+    details:
+      documented_facts:
+        - The failed structure was a coal refuse impoundment dam owned by the Pittston Coal Company's subsidiary, built from mine waste.
+        - It failed on 26 February 1972 following heavy rain.
+        - The flood killed 125 people and left thousands of residents homeless along Buffalo Creek.
+        - Together with other failures that year, it contributed to passage of the National Dam Inspection Act of 1972.
+      consequences: Large loss of life, destruction of communities along the creek and lasting changes to the regulation of mine impoundments.
+      findings:
+        - Investigators found that the refuse dam had not been engineered to safely hold back water or pass floods.
+        - Oversight of coal waste impoundments at the time was inadequate.
+      unknowns: []
+      remediation: Federal standards for coal mine impoundments and refuse piles were strengthened and are administered by the Mine Safety and Health Administration; the National Dam Inspection Act led to a national inventory and federal inspection of non-federal dams.
+    lessons:
+      - {lesson: "Structures that impound water or slurry must be engineered and regulated as dams, whatever their industrial purpose.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Waste impoundments need spillways or other means to pass floods safely.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Communities below industrial impoundments need warning and evacuation planning.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [asdso-lessons, msha]
+    related: ["regulation:msha-impoundment-standards", "facility:mine-tailings-dam", "safety:hydrologic-adequacy", "safety:dam-safety-programs", "org:msha", "segment:mine-tailings-and-industrial-impoundments"]
+    last_verified: 2026-12-19
+
+  - slug: teton-dam-1976
+    name: Teton Dam failure (1976)
+    category: Historic dam failures
+    summary: A newly completed Bureau of Reclamation earthfill dam in eastern Idaho failed by internal erosion during its first filling. Eleven people died, and the failure reshaped federal dam safety practice.
+    date: "1976-06-05"
+    incident_category: Dam failure
+    investigation_status: Historical; reviewed by an independent panel and a Department of the Interior review group
+    details:
+      documented_facts:
+        - Teton Dam was a zoned earthfill dam on the Teton River in Idaho, built by the Bureau of Reclamation.
+        - It failed on 5 June 1976 while the reservoir was being filled for the first time.
+        - Seepage and erosion were observed on the downstream face near the right abutment on the morning of the failure before the breach developed.
+        - Eleven people died, and towns and farmland downstream suffered heavy flood damage.
+      consequences: Loss of life, extensive property and agricultural damage and a major reassessment of federal dam safety.
+      findings:
+        - Independent reviewers concluded the failure was caused by internal erosion (piping) of the core material into open joints in the foundation rock near the right abutment.
+        - Reviewers highlighted the lack of adequate protection against erosion of the core, such as filters, given the highly jointed foundation rock.
+      unknowns: []
+      remediation: Reclamation strengthened its dam safety programme, and the failure contributed to the federal dam safety reforms of the late 1970s, including the Federal Guidelines for Dam Safety (1979) and the Reclamation Safety of Dams Act of 1978.
+    lessons:
+      - {lesson: "Embankment dams on jointed or erodible foundations need multiple lines of defence against internal erosion, including filters and foundation treatment.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "First filling should be controlled and closely monitored, with plans to lower the reservoir if problems appear.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Independent review of design is essential even within experienced agencies.", kind: safety_lesson, evidence_status: verified}
+    sources: [usbr-dam-safety, asdso-lessons, npdp]
+    related: ["safety:internal-erosion-and-seepage", "concept:internal-erosion", "concept:filters-and-drains", "regulation:reclamation-safety-of-dams-act", "regulation:federal-guidelines-for-dam-safety", "org:usbr", "facility:earthfill-embankment-dam"]
+    last_verified: 2026-12-19
+
+  - slug: kelly-barnes-dam-1977
+    name: Kelly Barnes Dam failure (1977)
+    category: Historic dam failures
+    summary: A privately owned earthen dam above Toccoa Falls College in Georgia failed after heavy rain, killing 39 people, many of them students and staff. It prompted federal inspection of non-federal dams and Georgia's dam safety law.
+    date: "1977-11-06"
+    incident_category: Dam failure
+    investigation_status: Historical; investigated by a federal investigative board
+    details:
+      documented_facts:
+        - Kelly Barnes Dam was an earthen embankment dam near Toccoa, Georgia, upstream of Toccoa Falls College.
+        - The dam had been raised in stages over its history.
+        - It failed during heavy rainfall in the early hours of 6 November 1977.
+        - The flood killed 39 people.
+      consequences: Large loss of life at a college community and national attention on unregulated private dams.
+      findings:
+        - Investigators found that the embankment's downstream slope had become saturated and unstable, and the failure began with a slope slide.
+        - The dam had not been subject to state regulation or engineering oversight.
+      unknowns: []
+      remediation: The federal government directed USACE to inspect thousands of non-federal high hazard dams in a national programme, and Georgia enacted its Safe Dams Act in 1978.
+    lessons:
+      - {lesson: "Dams with people downstream need regulatory oversight, regardless of ownership or size.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Raising a dam without engineering review can create instability.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "States need programmes and staff to identify and regulate high hazard potential dams.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [asdso-lessons, npdp]
+    related: ["regulation:state-dam-safety-laws", "safety:dam-safety-programs", "safety:hazard-potential-classification", "safety:owner-responsibilities", "category:private-owners"]
+    last_verified: 2026-12-19
+
+  - slug: lawn-lake-dam-1982
+    name: Lawn Lake Dam failure (1982)
+    category: Historic dam failures
+    summary: An old earthen dam in Rocky Mountain National Park, Colorado failed by internal erosion along its outlet pipe. The flood killed three people, caused the failure of Cascade Lake Dam downstream and damaged the town of Estes Park.
+    date: "1982-07-15"
+    incident_category: Dam failure
+    investigation_status: Historical; investigated by state and federal agencies
+    details:
+      documented_facts:
+        - Lawn Lake Dam was an earthen irrigation storage dam located within Rocky Mountain National Park, Colorado.
+        - It failed on 15 July 1982 in clear weather.
+        - The flood caused the failure of Cascade Lake Dam, a small concrete dam downstream.
+        - Three people died, and floodwaters damaged downtown Estes Park.
+      consequences: Loss of life, damage to the national park and the town of Estes Park.
+      findings:
+        - Investigators concluded the failure was caused by internal erosion along the outlet pipe, associated with deterioration at a joint between the pipe and its valve.
+      unknowns: []
+      remediation: The dam was not rebuilt. The case is widely used to teach the hazards of conduits through embankments and of "sunny day" failures.
+    lessons:
+      - {lesson: "Conduits through embankment dams are a common location for internal erosion and need filters and regular inspection.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Dams can fail without a storm; emergency plans must cover sunny-day failures.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Failure of one dam can cause failure of dams downstream; cascading effects belong in consequence analyses.", kind: safety_lesson, evidence_status: verified}
+    sources: [asdso-lessons, npdp]
+    related: ["safety:internal-erosion-and-seepage", "concept:outlet-works", "concept:internal-erosion", "safety:emergency-action-plans", "safety:downstream-consequence-awareness"]
+    last_verified: 2026-12-19
+
+  - slug: hurricane-katrina-levees-2005
+    name: Hurricane Katrina levee and floodwall failures (2005)
+    category: Levee failures
+    summary: Levees and floodwalls protecting New Orleans, Louisiana failed or were overtopped at many locations during Hurricane Katrina, flooding most of the city. Investigations found the system had not performed as a system, leading to national levee safety reforms.
+    date: "2005-08-29"
+    incident_category: Levee failure
+    investigation_status: Complete; USACE Interagency Performance Evaluation Task Force (IPET) and independent reviews published
+    details:
+      documented_facts:
+        - Hurricane Katrina made landfall on 29 August 2005.
+        - Floodwalls and levees in the New Orleans hurricane protection system breached or were overtopped at multiple locations, including along drainage canals.
+        - Much of the city was flooded, in some areas for weeks.
+        - The hurricane and flooding caused large loss of life and displaced hundreds of thousands of residents.
+      consequences: Large loss of life, the displacement of much of the population and extensive long-term economic and social damage.
+      findings:
+        - The USACE-led IPET concluded that the hurricane protection system did not perform as a system and was incomplete and inconsistent.
+        - Several floodwall breaches along drainage canals occurred before water reached the top of the walls, related to foundation and design weaknesses.
+        - Independent reviewers, including an ASCE review panel, emphasised organisational and governance failures as well as engineering ones.
+      unknowns:
+        - Death toll figures differ between sources depending on how direct and indirect deaths are counted.
+      remediation: USACE built the Greater New Orleans Hurricane and Storm Damage Risk Reduction System; the National Levee Safety Act of 2007 (part of the Water Resources Development Act of 2007) set up national levee safety efforts, including the National Levee Database.
+    lessons:
+      - {lesson: "Flood protection must be designed, built and maintained as an integrated system; its weakest component determines performance.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Floodwall foundations need explicit evaluation for failure modes that can occur below the design water level.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Residual risk behind levees must be communicated, and evacuation planning should not assume levees will hold.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [usace-levee-safety, usace-nld, asdso-lessons]
+    related: ["facility:levee-system", "facility:hurricane-and-storm-surge-barrier", "segment:levees-and-coastal-barriers", "org:usace", "guidance:evacuation-coordination", "safety:risk-informed-decision-making"]
+    last_verified: 2026-12-19
+
+  - slug: taum-sauk-2005
+    name: Taum Sauk upper reservoir failure (2005)
+    category: Hydropower incidents
+    summary: The upper reservoir of a pumped-storage hydropower plant in Missouri was overfilled during pumping and overtopped, breaching its embankment. The flood swept through a state park; no one was killed.
+    date: "2005-12-14"
+    incident_category: Dam failure
+    investigation_status: Complete; investigated by FERC with an independent panel of consultants
+    details:
+      documented_facts:
+        - The Taum Sauk Pumped Storage Plant, owned by AmerenUE, is located in Reynolds County, Missouri, and is licensed by FERC.
+        - On 14 December 2005 the upper reservoir was overfilled during pumping, overtopped and breached.
+        - The flood passed through Johnson's Shut-Ins State Park, causing extensive damage.
+        - No one was killed; members of the park superintendent's family were swept away and survived with injuries.
+      consequences: Destruction of the upper reservoir, major damage to a state park and regulatory penalties for the owner.
+      findings:
+        - Investigators found that the reservoir level instrumentation and controls did not stop pumping at the intended level, and backup protections were not effective.
+        - Warning signs of instrumentation problems and of embankment issues had existed before the failure.
+        - Overtopping eroded the rockfill embankment, leading to the breach.
+      unknowns: []
+      remediation: The upper reservoir was rebuilt as a roller-compacted concrete structure and the plant returned to service.
+    lessons:
+      - {lesson: "Automated level controls need independent, tested backup protections; a single sensor or control path should not be able to cause overtopping.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Instrument problems and anomalies must be investigated and corrected promptly, not worked around.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Changes to control systems and instrumentation should go through formal change management and testing.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [ferc-dam-safety, asdso-lessons]
+    related: ["facility:pumped-storage-project", "safety:performance-monitoring", "safety:operations-and-maintenance", "control:configuration-and-change-management", "technology:automated-dam-monitoring", "regulation:ferc-part-12"]
+    last_verified: 2026-12-19
+
+  - slug: ka-loko-2006
+    name: Ka Loko Dam failure (2006)
+    category: Historic dam failures
+    summary: An old earthen irrigation dam on Kauai, Hawaii overtopped and failed after weeks of heavy rain, killing seven people. Investigators found its spillway had been filled in, and the failure led to Hawaii's modern dam safety law.
+    date: "2006-03-14"
+    incident_category: Dam failure
+    investigation_status: Complete; independent investigation commissioned by the state; criminal proceedings concluded
+    details:
+      documented_facts:
+        - Ka Loko Dam was an earthen embankment irrigation dam on the island of Kauai, Hawaii.
+        - It failed on 14 March 2006 after prolonged heavy rainfall.
+        - Seven people died downstream.
+        - An investigation reported that the dam's spillway had been filled in and graded over.
+        - Hawaii enacted a new dam and reservoir safety law in 2007.
+      consequences: Loss of seven lives and destruction downstream, followed by criminal and civil proceedings and regulatory reform.
+      findings:
+        - The dam overtopped because its spillway had been eliminated, leaving no safe path for flood water.
+        - The dam had not been inspected effectively by the state before the failure.
+      unknowns: []
+      remediation: Hawaii's 2007 dam safety law strengthened state oversight, inspection and owner responsibilities.
+    lessons:
+      - {lesson: "Spillways must never be blocked, filled or reduced without engineering review and regulatory approval.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "State programmes need authority and resources to inspect and enforce.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Owners are accountable for modifications that affect the safety of people downstream.", kind: safety_lesson, evidence_status: verified}
+    sources: [asdso-lessons, asdso]
+    related: ["safety:owner-responsibilities", "safety:overtopping-protection", "concept:spillway", "regulation:state-dam-safety-laws", "facility:earthfill-embankment-dam"]
+    last_verified: 2026-12-19
+
+  - slug: kingston-coal-ash-2008
+    name: TVA Kingston coal ash spill (2008)
+    category: Impoundment failures
+    summary: A dike containing coal ash at TVA's Kingston Fossil Plant in Roane County, Tennessee failed, releasing about 5.4 million cubic yards of ash slurry across land and into nearby rivers. It led to federal rules for coal combustion residual impoundments.
+    date: "2008-12-22"
+    incident_category: Coal ash impoundment failure
+    investigation_status: Complete; root cause analysis commissioned by TVA; EPA-overseen cleanup completed
+    details:
+      documented_facts:
+        - The failure occurred on 22 December 2008 at a coal ash dredge cell at the Kingston Fossil Plant, operated by the Tennessee Valley Authority.
+        - About 5.4 million cubic yards of coal ash were released, covering land and entering the Emory River.
+        - Homes were damaged and the river channel was blocked by ash.
+        - The cleanup was carried out by TVA under EPA oversight.
+      consequences: Large environmental release, property damage, a multi-year cleanup and national attention on coal ash impoundments.
+      findings:
+        - TVA's root cause analysis attributed the failure to a weak layer of ash and silt beneath the dike, combined with the loading from stacked ash above it.
+      unknowns:
+        - Long-term health effects on cleanup workers have been the subject of litigation.
+      remediation: EPA issued its Coal Combustion Residuals rule in 2015, setting national standards for CCR surface impoundments and landfills, including structural integrity requirements.
+    lessons:
+      - {lesson: "Industrial impoundments need the same geotechnical investigation and safety evaluation as water-retaining dams.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Raising impoundments over weak materials must be evaluated for foundation stability.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Environmental consequences belong in hazard classification and emergency planning.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [epa-ccr, tva, asdso-lessons]
+    related: ["facility:coal-combustion-residual-impoundment", "regulation:epa-ccr-rule", "org:tva", "org:epa", "segment:mine-tailings-and-industrial-impoundments", "topic:geotechnics-and-foundations"]
+    last_verified: 2026-12-19
+
+  - slug: oroville-spillway-2017
+    name: Oroville Dam spillway incident (2017)
+    category: Spillway incidents
+    summary: During high flows, the main spillway chute at Oroville Dam in California broke up, and later use of the emergency spillway caused erosion that led to the evacuation of nearly 190,000 people. The dam itself did not fail.
+    date: "2017-02-07"
+    incident_category: Spillway incident
+    investigation_status: Complete; Independent Forensic Team final report released January 2018
+    details:
+      documented_facts:
+        - Oroville Dam on the Feather River in Butte County, California, is owned by the California Department of Water Resources and is the tallest dam in the United States.
+        - On 7 February 2017 a large section of the concrete service spillway chute failed during releases.
+        - The emergency spillway was used for the first time on 11 February 2017.
+        - Erosion below the emergency spillway prompted the evacuation of nearly 190,000 people downstream on 12 February 2017.
+        - The project is licensed by FERC.
+      consequences: Mass evacuation, a major reconstruction of both spillways and national re-examination of spillway safety.
+      findings:
+        - The Independent Forensic Team found that the chute failure resulted from design and construction weaknesses and poor foundation conditions that had not been adequately addressed over decades.
+        - The team concluded that the incident reflected long-term systemic failures by the owner, regulators and the broader dam industry to recognise and address these issues.
+        - The emergency spillway's erodibility had not been adequately evaluated.
+      unknowns: []
+      remediation: Both spillways were rebuilt, and FERC and other agencies directed reviews of spillways at other dams.
+    lessons:
+      - {lesson: "Spillways and their foundations need the same rigorous evaluation as the dam itself, including features hidden beneath concrete.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Safety reviews should question original design assumptions and look at the whole system, not only visible defects.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Organisational culture and regulatory practice matter as much as engineering in preventing incidents.", kind: safety_lesson, evidence_status: verified}
+    sources: [ferc-dam-safety, asdso-lessons, ussd]
+    related: ["safety:overtopping-protection", "safety:independent-safety-reviews", "concept:spillway", "concept:auxiliary-spillway", "guidance:evacuation-coordination", "regulation:ferc-part-12", "org:ferc"]
+    last_verified: 2026-12-19
+
+  - slug: edenville-sanford-2020
+    name: Edenville and Sanford dam failures (2020)
+    category: Hydropower incidents
+    summary: After heavy rain, Edenville Dam in Midland County, Michigan failed, and the flood overtopped and breached Sanford Dam downstream. About 10,000 people were evacuated and no one died. Edenville's federal hydropower licence had been revoked in 2018 over inadequate spillway capacity.
+    date: "2020-05-19"
+    incident_category: Dam failure
+    investigation_status: Complete; FERC-convened Independent Forensic Team reports published
+    details:
+      documented_facts:
+        - Edenville Dam on the Tittabawassee River in Michigan failed on 19 May 2020 after heavy rainfall.
+        - The flood overtopped and breached Sanford Dam downstream and affected other dams on the river system.
+        - About 10,000 residents were evacuated; no deaths were reported.
+        - FERC revoked Edenville Dam's hydropower licence in 2018, citing the owner's failure to address inadequate spillway capacity; the dam then came under state jurisdiction.
+      consequences: Widespread flooding and property damage in Midland County and neighbouring areas and the loss of several reservoirs.
+      findings:
+        - The Independent Forensic Team concluded that Edenville Dam failed due to static liquefaction of embankment sands, not by overtopping.
+        - The team identified long-standing deficiencies and regulatory and owner shortcomings over the dam's history.
+      unknowns: []
+      remediation: Michigan reviewed and strengthened its dam safety programme; a local task force pursued restoration of the lakes and dams.
+    lessons:
+      - {lesson: "Transfers of regulatory jurisdiction must not leave known deficiencies unaddressed.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Older embankments built of loose sands need evaluation for liquefaction under ordinary loading, not only earthquakes.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Effective warning and evacuation can prevent loss of life even when dams fail.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [ferc-dam-safety, asdso-lessons]
+    related: ["safety:hydrologic-adequacy", "concept:liquefaction", "safety:emergency-action-plans", "regulation:ferc-part-12", "regulation:state-dam-safety-laws", "guidance:evacuation-coordination", "facility:run-of-river-hydropower"]
+    last_verified: 2026-12-19
+
+  - slug: bowman-avenue-dam-intrusion-2013
+    name: Bowman Avenue Dam SCADA intrusion (2013)
+    category: Cyber incidents
+    summary: According to a 2016 Department of Justice indictment, a hacker associated with an Iranian group gained unauthorised access to the control system of a small flood-control dam in Rye Brook, New York in 2013. The case raised awareness of internet-connected control systems at small infrastructure.
+    date: "2013"
+    incident_category: Cyber intrusion
+    investigation_status: Charges announced by DOJ in March 2016; defendants not in U.S. custody
+    official_url: "https://www.justice.gov/opa/pr/seven-iranians-working-islamic-revolutionary-guard-corps-affiliated-entities-charged"
+    details:
+      documented_facts:
+        - On 24 March 2016 DOJ announced an indictment of seven Iranian individuals working for entities affiliated with the Islamic Revolutionary Guard Corps.
+        - DOJ stated that one defendant obtained unauthorised access to the supervisory control and data acquisition (SCADA) system of the Bowman Avenue Dam in Rye Brook, New York, in 2013.
+        - DOJ stated the access allowed the defendant to obtain information about the status and operation of the dam, including water levels and the status of the sluice gate.
+        - DOJ stated the sluice gate had been manually disconnected for maintenance at the time.
+        - The dam is a small flood-control structure.
+      consequences: No physical damage was reported. The case became a widely cited example of risk to small, internet-connected control systems.
+      findings:
+        - DOJ's public statements describe the access as unauthorised and as giving information about the dam's operation; they do not describe any change to its operation.
+      unknowns:
+        - Technical details of how access was obtained were not described publicly and are not discussed here.
+      remediation: The case reinforced federal guidance encouraging owners to inventory and reduce internet exposure of control systems and to report incidents.
+    lessons:
+      - {lesson: "Even small dams with simple control systems can be targeted; owners should know whether any control system is reachable from the internet.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Secure, monitored remote access and segmentation reduce the risk of unauthorised access.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "The ability to operate gates manually and to isolate control systems provides a safety backstop.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [doj-2016-iran-indictment, cisa-ics]
+    related: ["threat:internet-exposed-ot", "threat:nation-state-ot-targeting", "threat:remote-access-compromise", "control:secure-remote-access", "control:network-segmentation", "control:manual-operation-fallback", "technology:scada-systems", "facility:flood-detention-dam"]
+    last_verified: 2026-12-19
+
+  - slug: brumadinho-tailings-2019
+    name: Brumadinho tailings dam collapse (2019)
+    category: Impoundment failures
+    summary: A mine tailings dam at the Córrego do Feijão iron ore mine near Brumadinho, Minas Gerais, Brazil collapsed suddenly, killing about 270 people. It helped drive the creation of a global tailings management standard.
+    date: "2019-01-25"
+    incident_category: Tailings dam failure
+    investigation_status: Complete; expert panel report published; legal proceedings in Brazil
+    details:
+      documented_facts:
+        - The failed structure was Dam I at the Córrego do Feijão mine, operated by Vale, in the state of Minas Gerais, Brazil.
+        - It was an upstream-raised tailings dam.
+        - It collapsed suddenly on 25 January 2019.
+        - About 270 people died, many of them mine workers.
+        - The Global Industry Standard on Tailings Management was published in 2020 following an independent review launched after the disaster.
+      consequences: Large loss of life, environmental damage to the Paraopeba River and major legal and regulatory consequences in Brazil and for the global mining industry.
+      findings:
+        - An independent expert panel concluded the failure resulted from flow liquefaction of the tailings within the dam.
+      unknowns: []
+      remediation: Brazil restricted upstream-raised tailings dams, and the global standard set requirements for tailings facility design, oversight and emergency preparedness.
+    lessons:
+      - {lesson: "Upstream-raised tailings dams built on loose saturated tailings can fail suddenly by liquefaction and need conservative design and oversight.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Occupied facilities should not be located in the path of a potential failure.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Independent review and accountable leadership are needed for tailings facilities across their life.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [global-tailings-review, icold]
+    related: ["facility:mine-tailings-dam", "concept:liquefaction", "segment:mine-tailings-and-industrial-impoundments", "safety:independent-safety-reviews", "org:icold"]
+    last_verified: 2026-12-19
+
+  - slug: mount-polley-tailings-2014
+    name: Mount Polley tailings dam breach (2014)
+    category: Impoundment failures
+    summary: The tailings storage facility embankment at the Mount Polley copper and gold mine in British Columbia, Canada breached, releasing about 25 million cubic metres of water and tailings into nearby creeks and lakes. No one was killed.
+    date: "2014-08-04"
+    incident_category: Tailings dam failure
+    investigation_status: Complete; independent expert engineering investigation and review panel report published January 2015
+    details:
+      documented_facts:
+        - The breach occurred on 4 August 2014 at the Mount Polley mine, operated by a subsidiary of Imperial Metals, in British Columbia, Canada.
+        - About 25 million cubic metres of water and tailings were released.
+        - The release flowed into Polley Lake, Hazeltine Creek and Quesnel Lake.
+        - No deaths or injuries were reported.
+      consequences: Significant environmental damage and long-term remediation, and changes to tailings regulation in British Columbia.
+      findings:
+        - The independent panel concluded the failure was caused by the foundation, where a weak glacial lake clay layer was not adequately identified, together with a steep embankment slope.
+        - The panel recommended best available technologies, including reducing water in tailings facilities.
+      unknowns: []
+      remediation: British Columbia revised its mining code requirements for tailings facilities, and the case informed international practice.
+    lessons:
+      - {lesson: "Thorough foundation investigation is essential; a single weak layer can control the stability of an impoundment.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Reducing stored water in tailings facilities reduces failure consequences.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Independent review of tailings facility design and operation helps catch hidden weaknesses.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [global-tailings-review, icold]
+    related: ["facility:mine-tailings-dam", "segment:mine-tailings-and-industrial-impoundments", "topic:geotechnics-and-foundations", "safety:independent-safety-reviews", "incident:brumadinho-tailings-2019"]
+    last_verified: 2026-12-19

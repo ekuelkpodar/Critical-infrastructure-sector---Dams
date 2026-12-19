@@ -1,0 +1,896 @@
+table: facility_types
+items:
+  - slug: earthfill-embankment-dam
+    name: Earthfill embankment dam
+    category: Embankment dams
+    summary: A dam built mainly of compacted soil. It is the most common dam type in the United States, ranging from small farm ponds to very large multipurpose dams.
+    details:
+      purpose: Impound water for flood risk reduction, water supply, irrigation, recreation, hydropower or other uses, using locally available soil.
+      how_it_works: Compacted soil zones resist the reservoir through their weight and shear strength. Low-permeability zones (a core or the whole section in homogeneous dams) limit seepage; filters and drains safely collect what seeps through; riprap protects the upstream slope; spillways pass floods around or through the dam.
+      typical_services:
+        - Flood risk reduction
+        - Water supply and irrigation storage
+        - Recreation and fish and wildlife habitat
+        - Hydropower at some sites
+      key_components:
+        - Impervious core or homogeneous fill
+        - Filters and drains
+        - Upstream slope protection
+        - Spillway and outlet works
+        - Crest, abutments and foundation treatment
+        - Instrumentation (piezometers, weirs, survey monuments)
+      workforce_roles:
+        - Dam owners and operators
+        - Geotechnical and civil engineers
+        - Dam safety inspectors
+        - Maintenance staff
+        - Emergency managers
+      engineering_considerations:
+        - Seepage control and filter compatibility
+        - Slope stability under steady seepage, rapid drawdown and earthquake loading
+        - Spillway capacity and freeboard against overtopping
+        - Conduit details to prevent internal erosion along pipes
+        - Settlement and cracking
+      environmental_considerations: Reservoirs change river flows, temperature and sediment transport; small embankment dams can block fish passage. Construction disturbs borrow areas, and maintenance must manage vegetation and animal burrows without harming protected species.
+      safety_practices:
+        - Routine visual inspection and periodic engineering inspection
+        - Seepage and instrumentation monitoring
+        - Vegetation and burrowing animal control
+        - Spillway debris removal and gate exercise
+        - Emergency action plan for high and significant hazard dams
+      cybersecurity_requirements:
+        - Inventory any remote monitoring or gate control equipment
+        - Protect remote access to data loggers and telemetry
+        - Maintain manual operation and local reading capability
+        - Review data integrity of automated alarms
+      regulations:
+        - state-dam-safety-laws
+        - national-dam-safety-program-act
+        - federal-guidelines-for-dam-safety
+        - fema-p64-emergency-action-planning
+        - fema-p94-inflow-design-floods
+        - ferc-part-12
+      sustainability_opportunities:
+        - Rehabilitation that extends service life instead of replacement
+        - Adding small hydropower where economically and environmentally appropriate
+        - Habitat improvements and fish passage
+        - Removal of obsolete dams where appropriate
+    sources: [fema-dam-safety-publications, usbr-design-standards, asdso, usace-nid]
+    related: ["concept:impervious-core", "concept:filters-and-drains", "concept:internal-erosion", "material:earthfill", "safety:internal-erosion-and-seepage", "topic:embankment-engineering"]
+    last_verified: 2026-12-19
+  - slug: rockfill-dam
+    name: Rockfill dam
+    category: Embankment dams
+    summary: An embankment dam whose bulk is compacted rock, with a watertight core of clay or an upstream membrane of concrete or asphalt.
+    details:
+      purpose: Impound large reservoirs at sites with abundant rock and often steep valleys, providing water storage, hydropower and flood control.
+      how_it_works: Rockfill shells provide strength and free drainage. Watertightness comes from a central or inclined earth core with filters, or from an upstream concrete face (concrete-face rockfill dam) or asphalt core or facing.
+      typical_services:
+        - Hydropower storage
+        - Water supply
+        - Flood risk reduction
+      key_components:
+        - Rockfill shells
+        - Earth core and filters, or upstream face slab and plinth
+        - Transition zones
+        - Spillway and outlet works
+        - Instrumentation
+      workforce_roles:
+        - Geotechnical and civil engineers
+        - Heavy civil contractors
+        - Dam operators and inspectors
+      engineering_considerations:
+        - Compatibility between core, filters and rockfill
+        - Face slab joints and plinth treatment for concrete-face dams
+        - Settlement of rockfill over time
+        - Seismic performance
+        - Spillway capacity
+      environmental_considerations: Large reservoirs affect river ecology and sediment transport; quarrying creates landscape impacts that need restoration.
+      safety_practices:
+        - Monitoring of face slab or core seepage
+        - Settlement and deformation surveys
+        - Periodic engineering inspections
+        - Emergency action planning
+      cybersecurity_requirements:
+        - Secure automated monitoring systems and telemetry
+        - Separate monitoring networks from business systems
+        - Maintain manual data collection as a fallback
+      regulations:
+        - state-dam-safety-laws
+        - federal-guidelines-for-dam-safety
+        - ferc-part-12
+        - ferc-engineering-guidelines
+        - fema-p64-emergency-action-planning
+      sustainability_opportunities:
+        - Use of excavated rock from project works to reduce quarrying
+        - Pumped storage use of existing reservoirs
+        - Environmental flow improvements
+    sources: [usbr-design-standards, icold, ussd]
+    related: ["material:rockfill-material", "concept:impervious-core", "topic:embankment-engineering", "facility:storage-hydropower"]
+    last_verified: 2026-12-19
+  - slug: concrete-gravity-dam
+    name: Concrete gravity dam
+    category: Concrete dams
+    summary: A massive concrete dam that holds back water primarily through its own weight, with a roughly triangular cross-section.
+    details:
+      purpose: Impound water and often house spillways and powerhouses in a single structure at sites with competent rock foundations.
+      how_it_works: The dam's weight resists sliding and overturning from reservoir pressure. Grout curtains and foundation drains limit seepage and uplift. Contraction joints with waterstops divide the dam into monoliths; galleries provide access for drainage and instruments. Spillways are often built into the dam as an overflow section.
+      typical_services:
+        - Hydropower
+        - Flood risk reduction
+        - Water supply
+        - Navigation at river dams
+      key_components:
+        - Concrete monoliths and contraction joints
+        - Overflow or gated spillway section
+        - Galleries, foundation drains and grout curtain
+        - Intakes and penstocks
+        - Stilling basin
+      workforce_roles:
+        - Structural and geotechnical engineers
+        - Powerhouse operators
+        - Instrumentation technicians
+        - Dam safety engineers
+      engineering_considerations:
+        - Sliding stability on foundation discontinuities
+        - Uplift pressure and drain effectiveness
+        - Concrete deterioration such as alkali-aggregate reaction
+        - Seismic loading
+        - Spillway and stilling basin performance
+      environmental_considerations: Large concrete dams interrupt fish migration and sediment transport and alter downstream temperature regimes; selective withdrawal and fish passage are common mitigations.
+      safety_practices:
+        - Uplift and drain monitoring
+        - Structural deformation monitoring (plumblines, surveys)
+        - Gate testing and maintenance
+        - Periodic comprehensive reviews
+      cybersecurity_requirements:
+        - Segment gate control and generation control networks
+        - Strong authentication for remote access
+        - Manual gate operation capability
+        - Monitoring and logging of control system activity
+      regulations:
+        - ferc-part-12
+        - ferc-engineering-guidelines
+        - federal-guidelines-for-dam-safety
+        - state-dam-safety-laws
+        - nist-sp-800-82r3
+        - isa-iec-62443
+      sustainability_opportunities:
+        - Turbine upgrades for efficiency and fish survival
+        - Aeration to improve dissolved oxygen in releases
+        - Life extension instead of replacement
+    sources: [usbr-design-standards, ferc-engineering-guidelines, usace-publications]
+    related: ["concept:uplift-pressure", "concept:gallery", "concept:grout-curtain", "material:conventional-concrete", "topic:concrete-dam-engineering", "concept:alkali-aggregate-reaction"]
+    last_verified: 2026-12-19
+  - slug: arch-dam
+    name: Arch dam
+    category: Concrete dams
+    summary: A curved concrete dam that transfers much of the water load sideways into the valley walls, allowing a thinner structure than a gravity dam.
+    details:
+      purpose: Impound water in narrow canyons with strong rock abutments using less concrete than a gravity dam.
+      how_it_works: The dam curves upstream in plan so that water pressure compresses the concrete and is carried by arch action into the abutments, with some load carried vertically by cantilever action to the foundation. Double-curvature arches curve in both plan and section.
+      typical_services:
+        - Hydropower
+        - Water storage
+        - Flood risk reduction
+      key_components:
+        - Curved concrete arch
+        - Abutment thrust blocks and foundation treatment
+        - Spillway (often over the crest or in a tunnel)
+        - Galleries and drains
+      workforce_roles:
+        - Structural and rock mechanics engineers
+        - Dam safety engineers
+        - Operators and instrumentation technicians
+      engineering_considerations:
+        - Abutment rock strength and stability
+        - Temperature and seasonal stresses
+        - Seismic response
+        - Uplift in abutments
+      environmental_considerations: Canyons where arch dams are built often have high-value river habitat; reservoirs alter flow and temperature.
+      safety_practices:
+        - Abutment monitoring and drainage
+        - Deformation surveys and plumblines
+        - Periodic engineering reviews
+        - Emergency action plans
+      cybersecurity_requirements:
+        - Protect automated monitoring and generation controls
+        - Restrict and log remote access
+        - Maintain manual operation of outlets and gates
+      regulations:
+        - ferc-part-12
+        - ferc-engineering-guidelines
+        - federal-guidelines-for-dam-safety
+        - reclamation-safety-of-dams-act
+        - state-dam-safety-laws
+      sustainability_opportunities:
+        - Efficiency upgrades at associated hydropower
+        - Environmental flow and temperature management
+    sources: [usbr-design-standards, icold, ferc-engineering-guidelines]
+    related: ["concept:abutment", "concept:gallery", "topic:concrete-dam-engineering", "incident:st-francis-dam-1928", "material:conventional-concrete"]
+    last_verified: 2026-12-19
+  - slug: buttress-dam
+    name: Buttress dam
+    category: Concrete dams
+    summary: A dam with a sloping upstream face supported by a series of buttresses on the downstream side, using less concrete than a solid gravity dam.
+    details:
+      purpose: Impound water economically where concrete or materials were costly, especially common in the early twentieth century.
+      how_it_works: The water load on the inclined upstream deck (flat slabs or multiple arches) is partly directed downward, helping stability, and is carried by the buttresses into the foundation.
+      typical_services:
+        - Water supply
+        - Hydropower
+        - Irrigation
+      key_components:
+        - Upstream deck slabs or arches
+        - Buttresses and bracing struts
+        - Spillway
+        - Foundation
+      workforce_roles:
+        - Structural engineers
+        - Inspectors
+        - Operators
+      engineering_considerations:
+        - Thin members vulnerable to concrete deterioration and freeze-thaw
+        - Lateral (cross-valley) seismic stability
+        - Reinforcement corrosion in older structures
+      environmental_considerations: Similar to other storage dams; many older buttress dams are candidates for rehabilitation or removal reviews.
+      safety_practices:
+        - Detailed concrete condition inspections
+        - Seismic evaluations
+        - Monitoring of cracking and leakage
+      cybersecurity_requirements:
+        - Secure any remote monitoring or gate control
+        - Maintain manual operation procedures
+      regulations:
+        - state-dam-safety-laws
+        - federal-guidelines-for-dam-safety
+        - ferc-part-12
+      sustainability_opportunities:
+        - Rehabilitation to extend life
+        - Removal where the dam no longer serves its purpose
+    sources: [usbr-design-standards, icold, asdso]
+    related: ["material:reinforcing-steel", "material:conventional-concrete", "topic:concrete-dam-engineering", "guidance:aging-infrastructure"]
+    last_verified: 2026-12-19
+  - slug: roller-compacted-concrete-dam
+    name: Roller-compacted concrete dam
+    category: Concrete dams
+    summary: A gravity dam built from roller-compacted concrete placed in thin layers with earthmoving equipment, combining concrete durability with rapid construction.
+    details:
+      purpose: Provide a gravity dam at lower cost and faster construction than conventional mass concrete, and to rehabilitate or armour existing dams.
+      how_it_works: Stiff, dry concrete is delivered by conveyor or truck, spread by dozers and compacted with vibratory rollers in lifts. A conventional concrete or precast upstream facing provides watertightness and appearance. Spillways are often stepped.
+      typical_services:
+        - Water supply and flood control
+        - Hydropower
+        - Spillway and overtopping protection retrofits
+      key_components:
+        - RCC body in horizontal lifts
+        - Upstream facing and waterstops
+        - Stepped spillway
+        - Galleries and drains
+      workforce_roles:
+        - Concrete and structural engineers
+        - Heavy civil contractors
+        - Quality control technicians
+      engineering_considerations:
+        - Lift joint treatment and bond
+        - Seepage control through upstream face
+        - Thermal cracking
+      environmental_considerations: Faster construction can reduce disturbance duration; aggregate production impacts are similar to other concrete dams.
+      safety_practices:
+        - Construction quality control
+        - Seepage monitoring through lift joints
+        - Routine inspection
+      cybersecurity_requirements:
+        - Secure gate and monitoring controls where present
+        - Maintain offline backups of control configurations
+      regulations:
+        - state-dam-safety-laws
+        - federal-guidelines-for-dam-safety
+        - ferc-part-12
+      sustainability_opportunities:
+        - Use of fly ash and other supplementary materials
+        - Efficient construction with lower material use
+    sources: [usbr-design-standards, usace-publications, ussd]
+    related: ["material:roller-compacted-concrete-material", "safety:overtopping-protection", "concept:uplift-pressure", "topic:concrete-dam-engineering"]
+    last_verified: 2026-12-19
+  - slug: masonry-and-stone-dam
+    name: Masonry and stone dam
+    category: Concrete dams
+    summary: An older type of gravity or arch dam built of cut stone or rubble set in mortar, common among historic dams in the eastern United States.
+    details:
+      purpose: Historically used for mill power, water supply and canals before mass concrete became common.
+      how_it_works: Like a gravity dam, masonry dams resist water load through weight. Mortar joints bind the stones; some have a concrete core or facing.
+      typical_services:
+        - Water supply
+        - Historic mill and canal functions
+        - Recreation and small hydropower
+      key_components:
+        - Stone masonry body
+        - Mortar joints
+        - Spillway crest
+        - Outlet gates
+      workforce_roles:
+        - Structural engineers with historic structures experience
+        - Masons
+        - Owners and inspectors
+      engineering_considerations:
+        - Mortar deterioration and leakage
+        - Uncertain foundation conditions and records
+        - Uplift and stability
+        - Spillway capacity at older dams
+      environmental_considerations: Many old masonry dams block fish passage on small rivers and are evaluated for removal or fishways; historic preservation reviews may apply.
+      safety_practices:
+        - Inspections of joints and leakage
+        - Stability evaluations
+        - Emergency action planning where hazard warrants
+      cybersecurity_requirements:
+        - Generally limited automation; secure any added monitoring
+      regulations:
+        - state-dam-safety-laws
+        - national-dam-safety-program-act
+        - federal-guidelines-for-dam-safety
+      sustainability_opportunities:
+        - Removal or fish passage for river restoration
+        - Historic preservation with safety upgrades
+    sources: [asdso, fema-dam-safety-publications, usgs-dam-removal]
+    related: ["guidance:aging-infrastructure", "safety:rehabilitation-and-removal", "topic:concrete-dam-engineering", "segment:environmental-stewardship"]
+    last_verified: 2026-12-19
+  - slug: timber-crib-dam
+    name: Timber crib dam
+    category: Historic and small dams
+    summary: An older dam made of timber cribs filled with rock and soil, historically built for mills and logging. Few remain in service.
+    details:
+      purpose: Historically provided head for mills and storage for log drives; some remain as small water level control structures.
+      how_it_works: Interlocking timber cribs filled with rock provide weight; planking on the upstream face limits leakage.
+      typical_services:
+        - Small water level control
+        - Historic mill ponds
+      key_components:
+        - Timber cribs
+        - Rock fill
+        - Plank facing
+      workforce_roles:
+        - Owners
+        - State dam safety inspectors
+      engineering_considerations:
+        - Timber decay above the waterline
+        - Undermining and leakage
+        - Limited spillway capacity
+      environmental_considerations: Timber crib dams often block fish movement; removal is a common restoration option.
+      safety_practices:
+        - Inspection of timber condition
+        - Rehabilitation or removal planning
+      cybersecurity_requirements:
+        - Typically none; secure any added sensors
+      regulations:
+        - state-dam-safety-laws
+      sustainability_opportunities:
+        - Dam removal and river restoration
+    sources: [asdso, usgs-dam-removal]
+    related: ["safety:rehabilitation-and-removal", "guidance:aging-infrastructure", "segment:environmental-stewardship"]
+    last_verified: 2026-12-19
+  - slug: run-of-river-hydropower
+    name: Run-of-river hydropower project
+    category: Hydropower projects
+    summary: A hydropower plant that uses the river's natural flow with little or no storage, so generation rises and falls with the river.
+    details:
+      purpose: Generate electricity from river flow with limited reservoir storage and modest changes to the river's flow regime.
+      how_it_works: A low dam or weir raises the water and diverts it through turbines, often low-head Kaplan or bulb units, returning it to the river. Outflow approximately equals inflow over short periods.
+      typical_services:
+        - Renewable electricity generation
+        - Navigation pools at some river dams
+      key_components:
+        - Low dam or weir
+        - Intake with trash racks
+        - Powerhouse and turbines
+        - Tailrace
+        - Fish passage facilities
+      workforce_roles:
+        - Plant operators
+        - Mechanical and electrical technicians
+        - Environmental compliance specialists
+      engineering_considerations:
+        - Debris and ice management
+        - Low-head turbine selection
+        - Flood passage around the plant
+      environmental_considerations: Smaller reservoirs reduce some impacts, but fish passage, entrainment and minimum bypass flows remain key licence issues.
+      safety_practices:
+        - Public safety signage and boater warnings
+        - Gate and spillway testing
+        - EAP where hazard warrants
+      cybersecurity_requirements:
+        - Secure plant control and remote dispatch links
+        - Apply NERC CIP where applicable to bulk electric system assets
+        - Protect engineering workstations and vendor remote access
+      regulations:
+        - federal-power-act
+        - ferc-part-12
+        - clean-water-act-section-401
+        - endangered-species-act
+        - national-environmental-policy-act
+        - nerc-cip
+      sustainability_opportunities:
+        - Fish-friendly turbines
+        - Upgrades for efficiency
+        - Improved fish passage
+    sources: [eia-hydropower-explained, doe-wpto, ferc-hydropower]
+    related: ["concept:kaplan-turbine", "segment:hydropower", "technology:fish-friendly-turbines", "concept:minimum-flow", "technology:low-head-and-conduit-hydropower"]
+    last_verified: 2026-12-19
+  - slug: storage-hydropower
+    name: Storage hydropower project
+    category: Hydropower projects
+    summary: A hydropower plant at a dam with a reservoir large enough to store water and generate when electricity is most needed.
+    details:
+      purpose: Provide dispatchable renewable electricity and grid services, often alongside flood control, water supply and recreation.
+      how_it_works: The reservoir stores inflows; water is released through penstocks to turbines on demand. Operators schedule generation around grid needs within limits set by licences, water rights and environmental requirements.
+      typical_services:
+        - Peaking and load-following generation
+        - Grid services such as frequency regulation and black start
+        - Flood risk reduction and water supply at multipurpose projects
+      key_components:
+        - Dam and reservoir
+        - Intakes and penstocks
+        - Powerhouse with turbines and generators
+        - Switchyard
+        - Spillway and outlet works
+      workforce_roles:
+        - Plant operators and dispatchers
+        - Electrical and mechanical engineers
+        - Dam safety engineers
+        - Environmental staff
+        - OT and cybersecurity staff
+      engineering_considerations:
+        - Unit maintenance and life extension
+        - Coordination of dam safety and generation operations
+        - Transient pressures in waterways
+        - Reservoir sedimentation
+      environmental_considerations: Altered flow, temperature and dissolved oxygen downstream; fish passage; reservoir fluctuation effects on shoreline habitat.
+      safety_practices:
+        - Dam safety programme under FERC or federal owner
+        - Electrical safety and lockout/tagout
+        - Public safety around tailraces and spillways
+      cybersecurity_requirements:
+        - Network segmentation of generation and gate control systems
+        - NERC CIP compliance for applicable assets
+        - Secure remote access with multi-factor authentication
+        - OT monitoring and incident response plans
+      regulations:
+        - federal-power-act
+        - ferc-part-12
+        - ferc-engineering-guidelines
+        - clean-water-act-section-401
+        - endangered-species-act
+        - nerc-cip
+        - nist-sp-800-82r3
+      sustainability_opportunities:
+        - Efficiency upgrades
+        - Hybrid operation with solar or batteries
+        - Environmental flow optimisation
+    sources: [eia-hydropower-explained, doe-wpto, ferc-hydropower, ornl-hydrosource]
+    related: ["concept:penstock", "concept:francis-turbine", "segment:hydropower", "technology:scada-systems", "regulation:nerc-cip", "technology:hybrid-hydro-storage"]
+    last_verified: 2026-12-19
+  - slug: pumped-storage-project
+    name: Pumped storage hydropower project
+    category: Hydropower projects
+    summary: A project with an upper and lower reservoir that pumps water uphill when electricity is plentiful and releases it through turbines when it is needed - a large-scale energy storage system.
+    details:
+      purpose: Store energy and provide flexible capacity and grid services.
+      how_it_works: Reversible pump-turbines pump water to the upper reservoir and later generate as water flows back down. Open-loop projects connect to a natural waterway; closed-loop projects use reservoirs not continuously connected to a river.
+      typical_services:
+        - Energy shifting
+        - Capacity during peak demand
+        - Frequency and voltage support
+        - Integration of variable renewables
+      key_components:
+        - Upper and lower reservoirs and dams
+        - Penstocks or tunnels and surge tanks
+        - Pump-turbines and motor-generators
+        - Underground or surface powerhouse
+      workforce_roles:
+        - Plant operators
+        - Electrical engineers
+        - Dam safety engineers
+        - Grid operators
+      engineering_considerations:
+        - Frequent reservoir level cycling and slope stability
+        - Upper reservoir overfill protection
+        - Transient hydraulics
+      environmental_considerations: Closed-loop designs can reduce effects on rivers; open-loop projects must address fish entrainment and flow fluctuation. The Taum Sauk upper reservoir breach (2005) shows why overfill protection and instrumentation matter.
+      safety_practices:
+        - Redundant reservoir level instrumentation and overfill protection
+        - Dam safety programme and EAP
+        - Electrical safety
+      cybersecurity_requirements:
+        - Protect pump and generation control systems
+        - Validate integrity of level sensors feeding automated control
+        - NERC CIP where applicable
+        - Independent safety trips not dependent on networks
+      regulations:
+        - federal-power-act
+        - ferc-part-12
+        - ferc-engineering-guidelines
+        - nerc-cip
+        - clean-water-act-section-401
+        - hydropower-regulatory-efficiency-act-2013
+      sustainability_opportunities:
+        - Closed-loop siting at former mines or brownfields
+        - Supporting renewable energy integration
+    sources: [doe-wpto, eia-hydropower-explained, ferc-hydropower, ornl-hydrosource]
+    related: ["segment:pumped-storage", "incident:taum-sauk-2005", "technology:closed-loop-pumped-storage", "threat:sensor-data-integrity", "concept:francis-turbine"]
+    last_verified: 2026-12-19
+  - slug: navigation-lock-and-dam
+    name: Navigation lock and dam
+    category: Navigation and flood structures
+    summary: A dam that holds river levels deep enough for commercial barge traffic, paired with locks that lift and lower vessels between pools.
+    details:
+      purpose: Maintain navigable depths on inland waterways for commercial shipping and recreation, sometimes with hydropower.
+      how_it_works: Gated dams (often with radial or roller gates) maintain pool levels. Lock chambers with gates and filling and emptying culverts raise or lower vessels. USACE operates the federal inland navigation system.
+      typical_services:
+        - Inland freight navigation
+        - Recreation
+        - Hydropower at some projects
+        - Water supply pools
+      key_components:
+        - Lock chambers and miter or sector gates
+        - Gated spillway dam
+        - Control houses
+        - Guide walls
+      workforce_roles:
+        - Lock operators
+        - Maintenance crews
+        - USACE engineers
+      engineering_considerations:
+        - Aging gates and machinery
+        - Scour and sedimentation
+        - Lock availability and maintenance closures
+      environmental_considerations: Navigation dams fragment rivers; fish passage and habitat restoration are addressed through federal programmes.
+      safety_practices:
+        - Lock operating procedures and vessel safety
+        - Dam safety inspections
+        - Public safety around gated dams
+      cybersecurity_requirements:
+        - Secure lock and gate control systems
+        - Separate operational and corporate networks
+        - Manual operation procedures
+      regulations:
+        - federal-guidelines-for-dam-safety
+        - usace-er-1110-2-1156
+        - national-environmental-policy-act
+        - nist-sp-800-82r3
+      sustainability_opportunities:
+        - Hydropower at existing non-powered dams
+        - Fish passage improvements
+    sources: [usace-navigation, usace-dam-safety, usace-publications]
+    related: ["segment:navigation", "org:usace", "concept:radial-gate", "sector:transportation-systems", "technology:gate-control-systems"]
+    last_verified: 2026-12-19
+  - slug: levee-system
+    name: Levee system
+    category: Navigation and flood structures
+    summary: Embankments and floodwalls along rivers or coasts that reduce flooding risk to the land behind them. Levees are closely related to dams but hold water only during floods.
+    details:
+      purpose: Reduce the risk of flooding to communities, farmland and infrastructure.
+      how_it_works: Earthen embankments, floodwalls, closure structures and pump stations work together as a system. During high water they hold back rivers or storm surge; drainage systems remove interior water.
+      typical_services:
+        - Flood risk reduction for communities and agriculture
+        - Protection of critical infrastructure
+      key_components:
+        - Earthen levees and floodwalls
+        - Closure structures and gates
+        - Pump stations
+        - Relief wells and seepage berms
+      workforce_roles:
+        - Levee sponsors and districts
+        - USACE levee safety staff
+        - Emergency managers
+      engineering_considerations:
+        - Underseepage and backward erosion piping
+        - Overtopping resilience
+        - Through-seepage and slope stability
+        - Encroachments and penetrations
+      environmental_considerations: Levees separate rivers from floodplains, affecting habitat; setback levees can restore floodplain function.
+      safety_practices:
+        - Flood fighting and patrols during high water
+        - Periodic inspections
+        - Levee screening and risk assessment
+      cybersecurity_requirements:
+        - Secure pump station and gate controls
+        - Maintain manual operation and backup power
+      regulations:
+        - wiin-act-2016
+        - americas-water-infrastructure-act-2018
+        - national-environmental-policy-act
+      sustainability_opportunities:
+        - Setback levees and floodplain reconnection
+        - Nature-based features
+    sources: [usace-levee-safety, usace-nld, fema-dam-safety]
+    related: ["segment:levees-and-coastal-barriers", "concept:relief-wells", "incident:hurricane-katrina-levees-2005", "org:usace"]
+    last_verified: 2026-12-19
+  - slug: hurricane-and-storm-surge-barrier
+    name: Hurricane and storm surge barrier
+    category: Navigation and flood structures
+    summary: Large gates, walls and closure structures that protect coastal areas and harbours from storm surge.
+    details:
+      purpose: Reduce coastal flooding from hurricanes and storms while allowing navigation and tidal flow in normal conditions.
+      how_it_works: Movable gates (sector, lift or barge gates) close ahead of a storm; adjoining floodwalls and levees complete the system; pump stations remove rainfall.
+      typical_services:
+        - Storm surge risk reduction
+        - Navigation access in normal conditions
+      key_components:
+        - Navigable gates
+        - Floodwalls
+        - Pump stations
+        - Control and communication systems
+      workforce_roles:
+        - System operators
+        - Coastal engineers
+        - Emergency managers
+      engineering_considerations:
+        - Reliable gate closure under storm conditions
+        - Sea level rise and design life
+        - Corrosion in marine environments
+      environmental_considerations: Barriers can alter tidal exchange and estuary habitat; designs aim to stay open most of the time.
+      safety_practices:
+        - Closure drills and procedures
+        - Backup power and redundant communications
+        - Coordination with emergency management
+      cybersecurity_requirements:
+        - Secure gate control systems
+        - Maintain manual operation and communications fallbacks
+        - Exercise response with partners
+      regulations:
+        - wiin-act-2016
+        - national-environmental-policy-act
+        - nist-sp-800-82r3
+      sustainability_opportunities:
+        - Combining structural barriers with wetlands and natural defences
+    sources: [usace-levee-safety, usace-publications]
+    related: ["segment:levees-and-coastal-barriers", "incident:hurricane-katrina-levees-2005", "guidance:climate-adaptation", "technology:gate-control-systems"]
+    last_verified: 2026-12-19
+  - slug: mine-tailings-dam
+    name: Mine tailings dam
+    category: Industrial impoundments
+    summary: An embankment that stores tailings - the finely ground waste left after ore processing - usually raised in stages over the life of a mine.
+    details:
+      purpose: Contain mine tailings and process water safely during operations and after closure.
+      how_it_works: A starter dam is raised over time by upstream, centreline or downstream methods, often using tailings or mine waste. Water management and drainage control the phreatic surface within the stored tailings.
+      typical_services:
+        - Tailings and process water containment
+      key_components:
+        - Starter dam and raises
+        - Tailings deposit and pond
+        - Decant and drainage systems
+        - Spillways and diversion channels
+        - Instrumentation
+      workforce_roles:
+        - Geotechnical engineers of record
+        - Mine operators
+        - Regulators (MSHA and states)
+      engineering_considerations:
+        - Liquefaction susceptibility of saturated tailings
+        - Raise method and stability
+        - Water balance and freeboard
+        - Long-term closure
+      environmental_considerations: Failures can release large volumes of tailings with severe environmental and human consequences, as at Mount Polley (2014) and Brumadinho (2019). Seepage can affect groundwater.
+      safety_practices:
+        - Independent review and engineer of record
+        - Instrumentation and monitoring
+        - Emergency preparedness
+        - Global industry standards for tailings management
+      cybersecurity_requirements:
+        - Secure monitoring systems and alarms
+        - Protect data integrity of automated readings
+      regulations:
+        - msha-impoundment-standards
+        - state-dam-safety-laws
+      sustainability_opportunities:
+        - Filtered (dry-stack) tailings to reduce water storage
+        - Tailings reprocessing
+        - Progressive reclamation
+    sources: [msha, icold, usbr-design-standards]
+    related: ["segment:mine-tailings-and-industrial-impoundments", "incident:brumadinho-tailings-2019", "incident:mount-polley-tailings-2014", "concept:liquefaction", "org:msha"]
+    last_verified: 2026-12-19
+  - slug: coal-combustion-residual-impoundment
+    name: Coal combustion residual impoundment
+    category: Industrial impoundments
+    summary: A surface impoundment that stores coal ash and other residuals from coal-fired power plants, regulated under EPA's CCR rule.
+    details:
+      purpose: Store or dispose of coal combustion residuals such as fly ash and bottom ash, historically mixed with water.
+      how_it_works: Earthen dikes contain ash slurry; water is decanted. Many units are closing under federal rules, either by closure in place with a cover system or by removing the ash.
+      typical_services:
+        - Coal ash containment and closure
+      key_components:
+        - Perimeter dikes
+        - Decant and outlet structures
+        - Liners (in newer units)
+        - Groundwater monitoring wells
+      workforce_roles:
+        - Utility environmental engineers
+        - Geotechnical engineers
+        - Regulators
+      engineering_considerations:
+        - Structural stability of dikes
+        - Hydrologic capacity
+        - Liner and groundwater protection
+        - Closure design
+      environmental_considerations: Releases can contaminate rivers and groundwater, as the 2008 Kingston coal ash spill demonstrated. EPA's CCR rule requires structural integrity assessments, groundwater monitoring and public posting of information.
+      safety_practices:
+        - Periodic structural stability and hazard assessments
+        - Weekly and annual inspections required by rule
+        - Emergency action plans for high and significant hazard units
+      cybersecurity_requirements:
+        - Secure monitoring and pump controls where present
+      regulations:
+        - epa-ccr-rule
+        - state-dam-safety-laws
+        - clean-water-act-section-401
+      sustainability_opportunities:
+        - Beneficial use of ash in concrete
+        - Closure by removal and site restoration
+    sources: [epa-ccr, fema-dam-safety-publications]
+    related: ["incident:kingston-coal-ash-2008", "regulation:epa-ccr-rule", "segment:mine-tailings-and-industrial-impoundments", "material:geosynthetics", "org:epa"]
+    last_verified: 2026-12-19
+  - slug: flood-detention-dam
+    name: Flood detention dam
+    category: Flood control dams
+    summary: A dam whose main job is to temporarily store floodwater and release it slowly. Many are dry or hold only a small pool most of the time.
+    details:
+      purpose: Reduce downstream flood peaks by temporarily storing storm runoff.
+      how_it_works: A principal spillway (often a riser and conduit) releases limited flow; excess runoff is stored behind the dam; an auxiliary spillway passes rare large floods. Many small watershed dams of this type were built with USDA assistance.
+      typical_services:
+        - Flood risk reduction for communities and farmland
+        - Sediment retention
+        - Recreation and habitat where a permanent pool exists
+      key_components:
+        - Earthen embankment
+        - Principal spillway riser and conduit
+        - Auxiliary spillway
+      workforce_roles:
+        - Local sponsors (conservation districts, counties)
+        - Engineers
+        - Inspectors
+      engineering_considerations:
+        - Aging conduits and risers
+        - Downstream development raising hazard potential
+        - Sediment accumulation
+        - Auxiliary spillway erosion
+      environmental_considerations: These dams trap sediment and can create wetland habitat; they also change flow regimes in small streams.
+      safety_practices:
+        - Regular inspection and maintenance by local sponsors
+        - EAPs where downstream development has increased hazard
+        - Rehabilitation planning
+      cybersecurity_requirements:
+        - Usually limited automation; secure any remote monitoring
+      regulations:
+        - state-dam-safety-laws
+        - national-dam-safety-program-act
+        - fema-p94-inflow-design-floods
+        - hhpd-grant-program
+      sustainability_opportunities:
+        - Rehabilitation to extend service life
+        - Habitat enhancement of permanent pools
+    sources: [fema-dam-safety-publications, asdso, usace-publications]
+    related: ["concept:flood-control-pool", "concept:auxiliary-spillway", "segment:flood-risk-reduction", "org:usda-nrcs", "regulation:hhpd-grant-program"]
+    last_verified: 2026-12-19
+  - slug: diversion-dam
+    name: Diversion dam
+    category: Water supply and diversion
+    summary: A low dam or weir that raises a river's water level so that water can be diverted into a canal, pipeline or intake.
+    details:
+      purpose: Divert water for irrigation, municipal supply or hydropower, rather than store it.
+      how_it_works: The structure raises the water surface just enough to direct flow into a headworks and canal; excess water passes over the weir or through gates.
+      typical_services:
+        - Irrigation canal supply
+        - Municipal water intakes
+        - Hydropower diversions
+      key_components:
+        - Weir or gated dam
+        - Headworks and canal gates
+        - Sediment sluices
+        - Fish screens and ladders
+      workforce_roles:
+        - Irrigation district staff
+        - Water operators
+        - Engineers
+      engineering_considerations:
+        - Sediment management at headworks
+        - Scour downstream
+        - Low-head public safety hazards
+      environmental_considerations: Diversions reduce downstream flow and can entrain fish; screens and fish passage are common requirements.
+      safety_practices:
+        - Public warnings about hazardous currents
+        - Gate maintenance
+        - Inspections
+      cybersecurity_requirements:
+        - Secure canal and gate automation
+        - Protect telemetry used for water accounting
+      regulations:
+        - state-dam-safety-laws
+        - endangered-species-act
+        - clean-water-act-section-401
+      sustainability_opportunities:
+        - Fish screens and passage
+        - Canal and conduit hydropower
+    sources: [usbr-design-standards, usfws-fish-passage, noaa-fisheries]
+    related: ["concept:weir", "segment:water-supply-and-irrigation", "concept:fish-ladder", "technology:low-head-and-conduit-hydropower"]
+    last_verified: 2026-12-19
+  - slug: water-supply-reservoir
+    name: Water supply reservoir
+    category: Water supply and diversion
+    summary: A dam and reservoir that store water for drinking water systems or industry, often owned by a municipal utility.
+    details:
+      purpose: Provide reliable raw water supply through droughts and seasonal variation.
+      how_it_works: The reservoir stores runoff; multilevel intakes draw water of the best available quality to treatment plants. Releases also maintain downstream flows.
+      typical_services:
+        - Municipal drinking water supply
+        - Industrial water supply
+        - Recreation where permitted
+      key_components:
+        - Dam (embankment or concrete)
+        - Selective withdrawal intake
+        - Outlet works
+        - Spillway
+      workforce_roles:
+        - Water utility operators
+        - Engineers
+        - Water quality staff
+      engineering_considerations:
+        - Water quality and watershed protection
+        - Drought storage
+        - Dam safety of older structures
+      environmental_considerations: Watershed management protects water quality; reservoirs alter downstream flows and habitat.
+      safety_practices:
+        - Dam safety inspections
+        - Emergency action planning
+        - Physical security of intakes
+      cybersecurity_requirements:
+        - Secure SCADA used across dam and water system
+        - Follow cross-sector guidance for water systems
+        - Maintain manual control capability
+      regulations:
+        - state-dam-safety-laws
+        - national-dam-safety-program-act
+        - americas-water-infrastructure-act-2018
+        - cisa-cpg
+      sustainability_opportunities:
+        - In-conduit hydropower
+        - Watershed protection and restoration
+    sources: [usgs-water, fema-dam-safety-publications, asdso]
+    related: ["sector:water-and-wastewater", "segment:water-supply-and-irrigation", "concept:intake-structure", "material:water-resource"]
+    last_verified: 2026-12-19
+  - slug: farm-pond-dam
+    name: Farm pond and small private dam
+    category: Historic and small dams
+    summary: A small earthen dam on private land creating a pond for livestock, irrigation, fishing or recreation. Small dams make up a large share of dams nationwide.
+    details:
+      purpose: Provide water for agriculture, wildlife, recreation and fire protection on private property.
+      how_it_works: A small homogeneous earthfill embankment with a pipe spillway and a vegetated auxiliary spillway.
+      typical_services:
+        - Livestock water
+        - Irrigation
+        - Recreation and fishing
+      key_components:
+        - Earth embankment
+        - Pipe spillway
+        - Auxiliary spillway
+      workforce_roles:
+        - Private owners
+        - Conservation district advisers
+        - State inspectors (where regulated)
+      engineering_considerations:
+        - Trees and burrowing animals on embankments
+        - Corroded pipe spillways
+        - Downstream development changing hazard potential
+      environmental_considerations: Ponds can provide habitat but may affect stream flow and temperature.
+      safety_practices:
+        - Owner inspections and maintenance
+        - Keeping spillways clear
+        - Seeking engineering advice for changes
+      cybersecurity_requirements:
+        - Generally not applicable
+      regulations:
+        - state-dam-safety-laws
+      sustainability_opportunities:
+        - Habitat and water conservation practices
+    sources: [asdso, fema-dam-safety-publications]
+    related: ["facility:earthfill-embankment-dam", "safety:owner-responsibilities", "org:usda-nrcs", "category:private-owners"]
+    last_verified: 2026-12-19
