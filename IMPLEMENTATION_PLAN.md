@@ -1,147 +1,133 @@
 # Implementation plan and status
 
-Source of truth for what is **done and tested**, **done but not fully tested**, **pending** and **blocked**. Last updated 2026-12-15.
+This is the source of truth for what is **done and tested**, **done but not fully tested**, **pending** and **blocked**. Last updated 2026-12-19.
 
-Legend: ✅ implemented and covered by automated tests · 🟡 implemented, checked by hand or only partly tested · ⬜ not implemented · ⛔ blocked on something external.
+Legend:
 
-## Verification performed (2026-12-15)
+- ✅ implemented and covered by automated tests
+- 🟡 implemented, but checked by hand or only partly tested
+- ⬜ not implemented
+- ⛔ blocked on something external
+
+## Origin and brief
+
+The Dams Intelligence Atlas (Sector 05) was built from the code, architecture and design system of the Chemical Intelligence Atlas (Sector 01). The request named a specification file, `Dams-Atlas-Claude-Code.md`, but it was **not present** in the repository or in the working environment. The scope was therefore taken from:
+
+- the request itself: ecosystem, national statistics, geographic visualizations, engineering encyclopedia, hydropower, environmental stewardship, knowledge graph, defensive cybersecurity, simulation laboratory, learning academy, and unified-platform compatibility;
+- the Chemical Atlas's module structure.
+
+If the specification turns up, compare it against this file and record the differences here.
+
+## Verification performed (2026-12-19)
 
 | Check | Result |
 |---|---|
-| `uv run pytest tests/api` on SQLite | 68 passed |
-| Same suite on PostgreSQL 14 (`ATLAS_TEST_DATABASE_URL`) | 68 passed. This run found and fixed a column-width bug that SQLite does not enforce |
+| `uv run pytest tests/api` on SQLite | 93 passed |
+| Same suite on PostgreSQL | **Not run** for the Dams build (no PostgreSQL server in the authoring environment) |
 | `pnpm test:web` (Vitest) | 12 passed |
-| `pnpm test:e2e` (Playwright, system Chrome) | 84 passed: 50 routes render without errors; 9 user flows; axe WCAG 2.2 AA scan of 8 pages in light and dark themes with no serious or critical violations; 8 mobile-viewport layout checks and the mobile navigation drawer |
+| `pnpm test:e2e` (Playwright, Chromium, against the production build) | 93 passed. This covers every route rendering without errors, the user flows (including the inventory and simulation flows), an axe WCAG 2.2 AA scan in light and dark themes with no serious or critical violations, mobile layout checks and the navigation drawer |
 | `pnpm typecheck`, `uv run ruff check .` | clean |
-| `next build` with the API unreachable | succeeds |
-| `atlas seed` | 0 warnings (no dangling references) |
-| GitHub Actions CI on a clean Ubuntu runner | All jobs pass (API on SQLite and PostgreSQL 17, web, end-to-end with Chromium). The first run exposed a fresh-clone build failure, since fixed |
-| Manual browser review | Desktop, light and dark themes, most modules |
-| Chart palette validator (dataviz) | Passes for both themes; light theme has a contrast warning for four hues, mitigated by labels and a table view on every chart |
+| `next build` | succeeds |
+| `atlas seed` on a fresh database | 0 warnings; graph of 458 nodes and 3,148 edges with no dangling references |
+| `scripts/check_content.py` | 17 files, 448 keys, 2,047 references, 0 errors |
+| `scripts/check_sources.py` (every cited URL) | 110 URLs: 96 answered; 12 refused an automated client with 403 (FERC ×4, of which 2 were confirmed through a search index, congress.gov ×3, ISO ×2, NOAA, TVA, GitHub); 2 could not be reached from the sandbox (globaltailingsreview.org, levees.sec.usace.army.mil). See `docs/SOURCE_VERIFICATION.md` |
+| Data spot checks | NID national total 92,675 dams. The 2024 drop in the QCEW federal series was checked against the raw BLS file and is genuine as published |
+| Manual browser review (screenshots) | Overview, inventory, atlas, hydropower, graph, simulation, dam safety and other pages in both themes |
+| GitHub Actions CI | **Not yet run** for this repository |
 
-Not verified: Docker images and `docker compose up` (no Docker daemon in the authoring environment); Firefox and Safari; screen-reader testing with real assistive technology; the generative assistant path (no API key was configured — only the retrieval path is tested); load or performance testing.
+Not verified:
 
-## Phase 1 — Foundation
+- Docker images and `docker compose up`;
+- Firefox and Safari;
+- screen-reader testing;
+- the generative assistant path (no API key was configured);
+- load testing.
+
+## Phase 1: Foundation (inherited from the Chemical Atlas and adapted)
 
 | Item | Status |
 |---|---|
-| Monorepo (uv + pnpm workspaces), settings, CLI | ✅ |
-| Schema: 49 tables + 4 views, Alembic migration, SQLite and PostgreSQL | ✅ |
-| Publication workflow, classifications, roles | ✅ |
-| Disclosure layer (geography limit, entity allow-list, minimum cell size, field deny-list) | ✅ |
-| Source registry (76 sources, 10 datasets) and seed loader | ✅ |
-| Design system, app shell, 7 groups / 36 modules, breadcrumbs, command palette, light/dark, guided tour | ✅ (tour: 🟡 manual only) |
-| CI workflow (GitHub Actions: lint, API tests on SQLite and PostgreSQL 17, typecheck, unit tests, build, end-to-end) | ✅ passing on pull request #1 |
+| Monorepo, settings, CLI, schema (51 tables + 4 views; migration `0002_encyclopedia` adds sector-neutral encyclopedia tables), SQLite and PostgreSQL | ✅ |
+| Publication workflow, classifications, roles, disclosure layer | ✅ |
+| Sector registry: `dams` is sector 05, SRMA CISA | ✅ |
+| Source registry (100 sources, 7 datasets of which 5 have snapshots, 11 metrics) | ✅ |
+| Applied Insight design system, app shell, 7 groups / 36 modules, command palette, light/dark, guided tour | ✅ (tour 🟡 manual only) |
 | Docker Compose, Dockerfiles | 🟡 written, **not run** |
 
-## Phase 2 — Core intelligence
+## Phase 2: Core intelligence
 
 | Item | Status |
 |---|---|
-| National overview: 18 KPIs with definition, value, unit, period, scope, source, verification date, methodology, limitations; 5 indicators shown as unavailable | ✅ |
-| Industry taxonomy (55 NAICS categories) with statistics and state data; 11 ecosystem categories with NAICS crosswalk | ✅ |
-| Chemical encyclopedia: 54 chemicals, 21 families, identifiers; PubChem properties and 3D/2D structures for 49 | ✅ (3D viewer 🟡 manual) |
-| Fertilizer module (FAOSTAT 1961–2024 by nutrient) and five other segment pages | ✅ |
-| Facility types (14, generic), organisations (69), raw materials (16) | ✅ |
-| Statistics / trade / economy explorers, CSV export with provenance | ✅ |
-| Environmental intelligence (EPA TRI state and national aggregates, 2019–2023) | ✅ |
-| Geographic atlas: state choropleth, change layer, ranking, region panel, accessible table | ✅ |
-| **Trade values (Census international trade)** | ⛔ adapter written and unit-parsed, **not run**: needs `ATLAS_CENSUS_API_KEY`. Trade page currently shows FAOSTAT fertilizer trade only and says so |
-| Firms, value added, capital expenditure (Economic Census / ASM tables) | ⬜ shown as "not available" |
-| CDR production volumes | ⬜ only cycle-level counts of chemicals reported are loaded |
-| BEA input-output tables, USGS minerals, USDA, EIA, SEC, UN Comtrade, OECD | ⬜ registered as sources where cited in content; no ingestion |
-| Atlas layers: research ecosystems, transport and trade, agricultural demand, sustainability | ⬜ listed in the UI as planned |
+| National overview: 19 KPIs in three groups (infrastructure, hydropower, economy), each with definition, period, scope, source, verification date and limitations; 6 indicators shown as not available, each with its reason | ✅ |
+| National Inventory of Dams: aggregate counts by purpose, owner, type, height and decade, nationally and per state (`/inventory`) | ✅ |
+| Engineering encyclopedia: 59 entries in 10 topics, with synonyms and topic search | ✅ |
+| Hydropower module (EIA generation, capacity, pumped storage, derived hydro share, state rankings) and 8 further segments | ✅ |
+| Industry ecosystem (17 categories), industry classification (17 industries), dam and project types (20), organisations (32), materials (15) | ✅ |
+| Statistics and economy explorers (EIA, QCEW by ownership, CBP), CSV export with provenance | ✅ |
+| Environmental stewardship: content, concepts and environmental law; statistical layers listed as not loaded | ✅ |
+| Geographic atlas: state choropleth for dam counts, generation, capacity, derived hydro share and employment; ranking; region panel; accessible table | ✅ |
+| Levee statistics (USACE National Levee Database) | ⬜ registered as a dataset with no snapshot; the NLD host did not answer from the authoring sandbox |
+| FERC licensed and exempt projects, reservoir storage, incidents and failures per year, state dam safety program resources | ⬜ shown as "not available" with reasons |
+| Hazard potential and condition counts | **Excluded by policy**: not a gap to fill (see `DISCLOSURE_POLICY.md`) |
+| Environmental statistics (fish passage, water quality, dam removals counts) | ⬜ |
 
-## Phase 3 — Relationships
-
-| Item | Status |
-|---|---|
-| Knowledge graph (546 nodes, 2,625 edges) with per-edge source, evidence, confidence, review date; filters, search, neighbourhoods, guided paths, list view, JSON export | ✅ |
-| Supply chain: 32 categories, 63 links with evidence status, 8 resilience strategies, Sankey | ✅ |
-| Cross-sector explorer for all 16 sectors | ✅ |
-| Quantified flows (link widths from input-output data) | ⬜ widths are uniform and labelled as such |
-
-## Phase 4 — Security, safety and resilience
+## Phase 3: Relationships
 
 | Item | Status |
 |---|---|
-| Industrial technology (29 technologies, IT/OT/safety layers), cyber threat categories (13), control library (49 controls across the six CSF 2.0 functions) | ✅ |
-| Physical security, emergency preparedness, resilience guidance (38 topics) | ✅ |
-| Process safety (15 topics; Swiss-cheese, bow-tie, protection-layer and hierarchy-of-controls diagrams) | ✅ |
-| Incident library (12 case studies, 36 lessons with evidence status) | ✅ |
-| Regulatory library (20 documents, 52 version entries, legal status + verification date; CFATS recorded as lapsed) | ✅ |
-| Private maturity self-assessment (13 domains, 52 practices, radar, roadmap, print, guest and saved modes) | ✅ |
-| PDF generation on the server | ⬜ reports use the browser's print-to-PDF with a print stylesheet |
+| Knowledge graph (458 nodes, 3,148 edges) with per-edge source, evidence, confidence and review date; five guided paths | ✅ |
+| Supply chain: 29 category nodes, 42 links with evidence status, 8 resilience strategies | ✅ |
+| Cross-sector explorer: 31 dependencies between the Dams Sector and other sectors, in both directions | ✅ |
+| Unified-platform interop: `/api/v1/interop/manifest` and `/api/v1/interop/dependencies` (schema `ci-sector-atlas/1.0`, `weight: null`) | ✅ |
+| Quantified dependency weights for the Network Dynamics Engine | ⬜ no flow data; weights deliberately null |
 
-Content in this phase is original educational summary text citing public sources. It has **not** been reviewed by subject-matter experts or counsel; that review is a prerequisite for relying on it.
-
-## Phase 5 — Research, simulation and learning
+## Phase 4: Security, safety and resilience
 
 | Item | Status |
 |---|---|
-| Simulation lab: Monte Carlo supply interruption, system-dynamics inventory, network redundancy, discrete-event recovery; seeds, uncertainty bands, playback, scenario comparison, sensitivity, CSV/JSON export | ✅ |
-| Agent-based modelling, forecasting, optimisation | ⬜ listed as planned in the UI |
-| Research index (106 OpenAlex records in 8 themes) | ✅; 🟡 relevance — queries are topical and citation-ranked, so some results are only loosely related |
-| Learning academy: 24 courses, 57 lessons, 116 quiz questions, server-checked quizzes, browser-stored progress | ✅ |
-| Server-side sync of bookmarks and progress for signed-in users | ⬜ (tables exist, unused) |
-| Assistant: retrieval mode with citations and request screening | ✅ |
-| Assistant: generated answers via the Anthropic API | 🟡 implemented, **never exercised** (no key) |
-| Semantic (embedding) search | ⬜ TF-IDF only |
+| Industrial technology (28, IT/OT/safety layers), cyber threat categories (12), defensive control library (20 controls across the six NIST CSF 2.0 functions) | ✅ |
+| Physical security, emergency preparedness, resilience guidance (22 topics plus 8 supply-chain strategies) | ✅ |
+| Dam safety (16 topics; Swiss-cheese, bow-tie, defence-in-depth and risk-reduction hierarchy diagrams) | ✅ |
+| Incident library (16 case studies with 48 lessons; documented facts kept separate from unknowns) | ✅ |
+| Regulatory library (26 documents, 33 version entries; each status carries a verification date, enforced by a test) | ✅ |
+| Private maturity self-assessment for dam OT security (12 domains, 48 practices, radar, roadmap) | ✅ |
 
-## Phase 6 — Sharing, administration and hardening
+The content in this phase is original educational summary text that cites public sources. It has **not** been reviewed by dam safety engineers, OT security specialists or counsel, and that review is a prerequisite for relying on it.
+
+## Phase 5: Research, simulation and learning
 
 | Item | Status |
 |---|---|
-| Accounts, sessions, CSRF, roles, rate limiting, audit log, account deletion | ✅ |
-| Review queue and publication (CLI and `/admin`), user role management | ✅ |
-| Share links with URL state, citations, print briefs, chart SVG/PNG/CSV, public collections restricted to public routes | ✅ (chart image export 🟡 manual) |
-| Project page on GitHub Pages (`docs/index.html`): static overview and screenshots | 🟡 static page only — the application itself needs the API and a database, so there is **no hosted live demo** |
-| Open Graph metadata | 🟡 title and description only; no generated preview images |
-| Password reset, e-mail verification, MFA | ⬜ |
-| Shared rate-limit store, background job runner | ⬜ |
-| OpenAPI → TypeScript generation | ⛔ `openapi.json` is exported, but `openapi-typescript` does not run under TypeScript 7; hand-written types in `packages/types` are used |
+| Simulation lab: reservoir flood operations (Monte Carlo), sedimentation and maintenance (system dynamics), basin service network redundancy (network), post-flood inspection backlog (discrete-event); sensitivity over defensive levers only | ✅ |
+| Research index (175 OpenAlex works) | ✅; 🟡 relevance is topical and citation-ranked |
+| Learning academy: 8 courses, 32 lessons, 53 quiz questions | ✅ |
+| Assistant: retrieval mode with citations and dam-specific request screening (harm, offensive, targeting, weapons, prompt injection) | ✅ |
+| Assistant: generated answers via the Anthropic API | 🟡 implemented, **never exercised** |
 
-## Acceptance criteria
+## Phase 6: Sharing, administration and hardening
 
-Grouped and paraphrased from the 22 criteria in the project brief; check the brief for exact wording.
+The parts inherited from the Chemical Atlas are unchanged and covered by its tests: accounts, CSRF, roles, rate limiting, audit log, review queue, collections and share links. Also unchanged:
 
-| # | Criterion | Status |
-|---|---|---|
-| 1 | Runs locally from documented commands | ✅ |
-| 2 | Real frontend connected to a real API and database | ✅ |
-| 3 | Navigation covers all modules; no dead links or buttons | ✅ (unit test checks every nav entry has a route; e2e renders each) |
-| 4 | KPIs show source, period and limitations | ✅ |
-| 5 | No fabricated statistics; missing data shown as missing | ✅ |
-| 6 | Taxonomy, encyclopedia, atlas, graph, supply chain work on real or clearly synthetic data | ✅ |
-| 7 | Security and safety content is defensive and educational | ✅ by design and screening tests; expert review pending |
-| 8 | Private assessment is private | ✅ (isolation test across users, search, graph, exports, assistant, audit log) |
-| 9 | Simulations are synthetic, seeded and labelled | ✅ |
-| 10 | Assistant optional, cited, guarded | ✅ retrieval path; 🟡 generative path |
-| 11 | Disclosure controls enforced on the server | ✅ |
-| 12 | Publication workflow enforced | ✅ |
-| 13 | Accessibility (WCAG 2.2 AA) | 🟡 automated axe scan clean on 8 representative pages in both themes, keyboard-operable controls, table alternatives for charts and map; no manual assistive-technology audit |
-| 14 | Responsive | 🟡 no horizontal overflow on 8 pages at phone width and the drawer works (automated); not reviewed visually on devices |
-| 15 | Tests exist and pass | ✅ 164 automated tests |
-| 16 | Documentation set present | ✅ |
-| 17 | Docker / CI | ✅ CI passing; 🟡 Docker written, not run |
-| 18 | Extensible to other sectors | 🟡 architecture supports it; only the chemical sector exists |
+- ⬜ password reset, e-mail verification and MFA;
+- ⛔ OpenAPI → TypeScript generation, which does not run under TypeScript 7.
+
+The GitHub Pages project page (`docs/index.html`) has been rewritten for the Dams Atlas. It is a static overview, not a live demo.
 
 ## Known limitations
 
-- Statistical coverage is narrow: eight datasets. Shipments exist only for 2017 and 2022 from a published article; there is no annual production series.
-- CBP state data covers 2017, 2022 and 2023 only; other years were not ingested.
-- TRI aggregation uses each facility's primary NAICS code and a single small-cell rule; no complementary suppression.
-- Unused schema tables: `hazard_categories`, `organization_categories`, `products`, `reports`, `bookmarks`.
-- The search index is rebuilt in memory at start-up and after a review decision in that process only.
-- The data snapshots are dated 2026-12-14; nothing refreshes them automatically.
-- Regulatory statuses were verified on 2026-12-14 and will go stale; each page shows its verification date.
+- The NID snapshot is a single point in time (retrieved 2026-12-19). The NID changes continuously, so its counts are not a time series.
+- CBP covers only private establishments and only 2022–2023. QCEW covers 2019–2024. The federal QCEW series has a break in 2024.
+- EIA data are by state and producer type; individual plants are deliberately not used.
+- The search index is rebuilt in memory; nothing refreshes snapshots automatically.
+- The `chemicals`, `chemical_families` and related tables and `MoleculeViewer` are kept for unified-platform compatibility and are empty or unused here.
+- Regulatory statuses were verified on 2026-12-19 and will go stale.
 
 ## Next steps, in priority order
 
-1. Run `docker compose up --build` on a machine with Docker; fix whatever it reveals.
-2. Obtain a Census API key, run `atlas ingest trade`, review and publish; then ingest Economic Census / ASM tables for value added, capital expenditure and firms.
-3. Subject-matter and legal review of safety, security and regulatory content.
-4. Exercise and evaluate the generative assistant path with an API key, including adversarial prompts.
-5. Manual accessibility audit (screen reader, zoom, high contrast) and device testing.
-6. BEA input-output data to quantify supply-chain links; additional atlas layers.
-7. Password reset and e-mail verification; shared rate-limit store; nonce-based CSP.
+1. Expert review of the dam safety, OT security and regulatory content.
+2. Run the API tests on PostgreSQL and the CI workflow on GitHub Actions; run `docker compose up --build`.
+3. Ingest USACE National Levee Database summaries (aggregate only) from a network that can reach it.
+4. Add FERC project counts by state (aggregate) and a dam-removal count series, after confirming licensing and disclosure suitability.
+5. Exercise the generative assistant with an API key, including adversarial prompts.
+6. Add dependency weights for the Network Dynamics Engine once a defensible quantitative source exists.
+7. Do a manual accessibility audit and device testing.

@@ -8,23 +8,25 @@ const SHOTS = [
   ["overview", "/overview", "dark"],
   ["overview-light", "/overview", "light"],
   ["atlas", "/atlas", "light"],
-  ["chemical", "/chemicals/ammonia", "dark"],
-  ["graph", "/graph?path=from-gas-to-food", "dark", async (page) => { await page.waitForTimeout(4000); }],
+  ["inventory", "/inventory", "dark"],
+  ["hydropower", "/hydropower", "light"],
+  ["encyclopedia", "/encyclopedia/spillway", "dark"],
+  ["graph", "/graph?path=from-rain-to-grid", "dark", async (page) => { await page.waitForTimeout(4000); }],
   ["supply-chain", "/supply-chain", "dark"],
   ["cyber-defense", "/cyber-defense", "light"],
-  ["process-safety", "/process-safety", "dark"],
-  ["simulation", "/simulation?model=supply-disruption&seed=42", "dark", async (page) => { await page.getByRole("button", { name: "Run simulation" }).click(); await page.getByText("Average service level").waitFor(); }],
+  ["dam-safety", "/dam-safety", "dark"],
+  ["simulation", "/simulation?model=reservoir-flood-operations&seed=42", "dark", async (page) => { await page.getByRole("button", { name: "Run simulation" }).click(); await page.getByText("Runs in which releases stayed within downstream channel capacity").waitFor(); }],
   ["assessment", "/assessment", "light", async (page) => {
     await page.getByRole("button", { name: /^Governance/ }).click();
     const levels = [3, 2, 4, 1];
     for (let i = 0; i < 4; i++) await page.getByRole("radio", { name: new RegExp(`^${levels[i]} `) }).nth(i).click();
-    await page.getByText(/4 of 52 practices rated/).waitFor();
+    await page.getByText(/4 of 48 practices rated/).waitFor();
   }, false],
   ["academy", "/academy", "light"],
   ["regulations", "/regulations", "dark"],
 ];
 
-const browser = await chromium.launch({ channel: "chrome" });
+const browser = await chromium.launch(process.env.ATLAS_E2E_CHROMIUM ? { executablePath: process.env.ATLAS_E2E_CHROMIUM } : { channel: "chrome" });
 for (const [name, path, theme, act, top = true] of SHOTS) {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, colorScheme: theme });
   await ctx.addInitScript((t) => { localStorage.setItem("atlas.theme", t); localStorage.setItem("atlas.tour", "done"); }, theme);

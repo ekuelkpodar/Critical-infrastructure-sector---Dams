@@ -23,3 +23,7 @@ export function nidGroup(rows: ObservationRow[], group: string, region = "US"): 
   if (order) return sel.sort((a, b) => order.indexOf(a.entity_key.slice(pre.length)) - order.indexOf(b.entity_key.slice(pre.length)));
   return sel.sort((a, b) => (b.value ?? -1) - (a.value ?? -1));
 }
+
+/** Compact axis label for decade and height buckets, used on chart axes only; tables keep the source label. */
+export const nidAxisLabel = (r: { entity_label?: string | null; entity_key: string }) =>
+  nidLabel(r).replace(/^Before 1900$/, "<1900").replace(/^2000 or later$/, "2000+").replace(/^Undetermined$/, "Unknown");

@@ -5,7 +5,7 @@ import { Badge, Callout, Card, CardTitle, StatCard, formatValue } from "@atlas/u
 import { BarChart } from "@/components/charts";
 import { PageHeader, crumbsFor } from "@/components/PageHeader";
 import { api, apiOrNull } from "@/lib/api";
-import { NID_GROUPS, nidGroup, nidLabel } from "@/lib/nid";
+import { NID_GROUPS, nidAxisLabel, nidGroup, nidLabel } from "@/lib/nid";
 import { getObs, sourceLine } from "@/lib/series";
 
 export const metadata: Metadata = { title: "Dam Inventory", description: "National and state summaries of the National Inventory of Dams: purpose, ownership, type, height and age. Counts only; no individual dams, locations, hazard classes or condition ratings." };
@@ -81,7 +81,7 @@ export default async function Inventory({ searchParams }: { searchParams: Promis
             <Card key={g.id}>
               <CardTitle sub={g.sub}>{g.title}, {regionName}</CardTitle>
               <BarChart title={`Dams by ${g.title.toLowerCase()}, ${regionName}`} unit="dams" horizontal={!chrono} labels={!chrono} height={chrono ? 300 : Math.max(220, rows.length * 26)}
-                categories={rows.map(nidLabel)} series={[{ name: "Dams", data: rows.map((r) => r.value) }]} source={src} />
+                categories={rows.map(chrono ? nidAxisLabel : nidLabel)} series={[{ name: "Dams", data: rows.map((r) => r.value) }]} source={src} />
             </Card>
           );
         })}

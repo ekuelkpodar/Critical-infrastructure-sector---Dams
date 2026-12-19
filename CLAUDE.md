@@ -1,18 +1,20 @@
 # Working in this repository
 
-Chemical Intelligence Atlas: FastAPI + SQLAlchemy backend (uv workspace), Next.js frontend (pnpm workspace). Read `ARCHITECTURE.md` for the design and `IMPLEMENTATION_PLAN.md` for what is done, pending and blocked — keep that file current when you change scope.
+Dams Intelligence Atlas (Applied Insight, Sector 05 of the 16 U.S. critical infrastructure sectors; built on the Chemical Intelligence Atlas architecture): FastAPI + SQLAlchemy backend (uv workspace), Next.js frontend (pnpm workspace). Read `ARCHITECTURE.md` for the design and `IMPLEMENTATION_PLAN.md` for what is done, pending and blocked — keep that file current when you change scope.
 
 ## Commands
 
 ```bash
 pnpm setup                      # install everything, migrate, seed
 pnpm dev:api / pnpm dev:web     # run locally (8000 / 3000)
-uv run atlas --help             # migrate, seed, ingest, review, set-role, serve
+uv run atlas --help             # migrate, seed, ingest {nid,eia,qcew,cbp,openalex}, review, set-role, serve
 pnpm test:api                   # pytest (add ATLAS_TEST_DATABASE_URL=postgresql://... for PostgreSQL)
 pnpm test:web                   # vitest
 pnpm test:e2e                   # playwright (reuses running servers; uses system Chrome locally)
 pnpm typecheck; uv run ruff check .
 uv run python scripts/generate_data_docs.py    # regenerate DATA_SOURCES.md / DATA_DICTIONARY.md
+uv run python scripts/check_content.py         # content cross-references and forbidden-content scan (must report 0 errors)
+uv run python scripts/check_sources.py         # check every cited URL; writes docs/SOURCE_VERIFICATION.md (needs network)
 ```
 
 ## Rules that are not negotiable
@@ -21,11 +23,11 @@ These come from the product's purpose and are enforced in code and tests. Do not
 
 1. **Never invent a statistic.** Numbers enter only through an ingestion adapter or a manually transcribed, cited snapshot. If data is missing, the UI says so (`not_available`, an em dash) — never 0, never an estimate. No placeholder data to make a page look complete.
 2. **Every observation keeps its own period, source and dataset version.** New data is a new version; never update observations in place. Do not merge different programs (for example Economic Census and CBP) into one series.
-3. **State is the finest geography.** No facility-level rows, coordinates, addresses, inventories, layouts, network details or security posture of real sites or organisations — not in the database, API, graph, search index, exports or assistant. The loader and `sector_core.disclosure` enforce this; extend the tests in `tests/api` if you add a data path.
+3. **State is the finest geography.** No dam-level or facility-level rows, coordinates, addresses, inventories, layouts, network details or security posture of real dams, sites or organisations — not in the database, API, graph, search index, exports or assistant. The loader and `sector_core.disclosure` enforce this; extend the tests in `tests/api` if you add a data path. From the National Inventory of Dams only aggregate context counts (purpose, owner type, dam type, height class, decade completed) are read; hazard potential, condition assessments and emergency action plan fields are never ingested, and the loader rejects such category keys (`FORBIDDEN_CATEGORY`).
 4. **Public output = `status == "published"` and a public classification.** Use `public_filter(...)` on every public query. Fresh ingests are `validated` and wait in the review queue; only an administrator publishes.
 5. **Private assessments stay private.** Owner-only access, never in search, graph, exports, collections, assistant context, analytics or the audit log detail.
-6. **Safety and security content is defensive and educational.** No synthesis routes, hazardous combinations, exploit or bypass methods, incident-causing procedures, or anything that ranks or targets real facilities. Simulations run on fictional systems and sensitivity analysis varies defensive levers only.
-7. **Regulatory claims carry a status and a verification date.** CFATS is recorded as lapsed (authority expired 28 July 2023); re-verify before changing any legal-status text. Summarise standards; do not reproduce them.
+6. **Safety and security content is defensive and educational.** No exploit or bypass methods, ways to defeat spillway, gate or control-system protections, failure-causing procedures, or anything that ranks or targets real dams or facilities. Simulations run on fictional systems and sensitivity analysis varies defensive levers only.
+7. **Regulatory claims carry a status and a verification date.** Every regulatory entry's `legal_status` states when it was verified (a test enforces this); re-verify before changing any legal-status text. Summarise standards; do not reproduce them.
 8. **No dead controls.** A button either works or is not rendered. Planned features are listed as planned.
 9. Secrets live in `.env` (git-ignored). The app must stay fully usable with no API keys.
 

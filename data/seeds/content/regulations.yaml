@@ -8,7 +8,7 @@ sources:
   - {slug: congress-hrea-2013, name: "H.R.267 - Hydropower Regulatory Efficiency Act of 2013 (113th Congress)", publisher: Library of Congress (Congress.gov), url: "https://www.congress.gov/bill/113th-congress/house-bill/267", license: U.S. Government work (public domain), access_method: manual}
   - {slug: congress-awia-2018, name: "S.3021 - America's Water Infrastructure Act of 2018 (115th Congress)", publisher: Library of Congress (Congress.gov), url: "https://www.congress.gov/bill/115th-congress/senate-bill/3021", license: U.S. Government work (public domain), access_method: manual}
   - {slug: congress-wiin-2016, name: "S.612 - Water Infrastructure Improvements for the Nation (WIIN) Act (114th Congress)", publisher: Library of Congress (Congress.gov), url: "https://www.congress.gov/bill/114th-congress/senate-bill/612", license: U.S. Government work (public domain), access_method: manual}
-  - {slug: uscode-reclamation-sod, name: "Reclamation Safety of Dams Act (43 U.S.C. 506 et seq.)", publisher: Office of the Law Revision Counsel, url: "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title43-section506&num=0&edition=prelim", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: uscode-reclamation-sod, name: "Reclamation Safety of Dams Act (43 U.S.C. 506 et seq.)", publisher: "Legal Information Institute, Cornell Law School (text of the U.S. Code from the Office of the Law Revision Counsel)", url: "https://www.law.cornell.edu/uscode/text/43/506", license: U.S. Government work (public domain), access_method: manual}
   - {slug: ecfr-40-257, name: "40 CFR Part 257 - Criteria for Classification of Solid Waste Disposal Facilities and Practices (Subpart D, coal combustion residuals)", publisher: Office of the Federal Register (eCFR), url: "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-257", license: U.S. Government work (public domain), access_method: manual}
 items:
   - slug: federal-power-act
@@ -22,7 +22,7 @@ items:
     revision_date: "2005"
     effective_date: null
     legal_status: "In force (16 U.S.C. chapter 12). Amended many times; status as last verified 2026-12-19."
-    official_url: "https://uscode.house.gov/view.xhtml?path=/prelim@title16/chapter12&edition=prelim"
+    official_url: "https://www.law.cornell.edu/uscode/text/16/chapter-12"
     versions:
       - {label: Federal Water Power Act, date: "1920", change_summary: "Created the federal licensing system for non-federal hydropower on navigable waters, public lands and other waters under federal jurisdiction, administered by the Federal Power Commission."}
       - {label: Federal Power Act, date: "1935", change_summary: "The 1920 act became Part I of the Federal Power Act; Parts II and III added federal regulation of interstate electricity transmission and wholesale sales."}
@@ -83,7 +83,7 @@ items:
     revision_date: null
     effective_date: null
     legal_status: "Active guidance. Chapters are issued and revised individually; status as last verified 2026-12-19."
-    official_url: "https://www.ferc.gov/industries-data/hydropower/dam-safety-and-inspections/eng-guidelines"
+    official_url: "https://www.ferc.gov/dam-safety-and-inspections/regulations-guidelines-manuals"
     versions: []
     details:
       scope: "Engineering evaluation of hydropower project works: hydrology and spillway adequacy, stability of gravity, arch and embankment dams, foundations, seismic analysis, instrumentation and performance monitoring, emergency action planning and failure mode analysis. FERC has also published risk-informed decision-making guidelines alongside the traditional chapters."
@@ -109,7 +109,7 @@ items:
     revision_date: "2016"
     effective_date: null
     legal_status: "In force (33 U.S.C. 467 et seq.). Status as last verified 2026-12-19; programme funding depends on annual appropriations."
-    official_url: "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title33-section467&num=0&edition=prelim"
+    official_url: "https://www.law.cornell.edu/uscode/text/33/467"
     versions:
       - {label: National Dam Inspection Act, date: "1972", change_summary: "Authorised the U.S. Army Corps of Engineers to inventory and inspect non-federal dams; the origin of the National Inventory of Dams."}
       - {label: National Dam Safety Program Act (within WRDA 1996), date: "1996", change_summary: "Enacted as part of the Water Resources Development Act of 1996. Established the National Dam Safety Program under FEMA with grants to states, training, research, and the National Dam Safety Review Board."}
@@ -271,7 +271,7 @@ items:
     revision_date: "1984"
     effective_date: null
     legal_status: "In force (43 U.S.C. 506 et seq.), as amended. Status as last verified 2026-12-19."
-    official_url: "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title43-section506&num=0&edition=prelim"
+    official_url: "https://www.law.cornell.edu/uscode/text/43/506"
     versions:
       - {label: Original act, date: "1978", change_summary: "Authorised the Secretary of the Interior to construct, restore, operate and maintain new or modified features at Reclamation dams for safety purposes."}
       - {label: 1984 amendments, date: "1984", change_summary: "Amended the act, including provisions under which project beneficiaries repay a share of safety-of-dams modification costs."}

@@ -1,5 +1,42 @@
 # Changelog
 
+## 0.2.0: 2026-12-19 (unreleased): Dams Intelligence Atlas, Sector 05
+
+Re-targeted the Chemical Intelligence Atlas code base to the U.S. Dams Sector, keeping its architecture, the Applied Insight design system and unified-platform compatibility.
+
+### Added
+- **Sector:** `dams` (05, SRMA CISA) set as the primary sector.
+- **Interoperability:** `/api/v1/interop/manifest` and `/api/v1/interop/dependencies` (schema `ci-sector-atlas/1.0`) for the unified 16-sector platform and Network Dynamics Engine.
+- **Ingestion adapters, all keyless:**
+  - USACE National Inventory of Dams: national and state summary counts only;
+  - EIA state hydroelectric generation and capacity;
+  - BLS QCEW hydroelectric power generation by ownership;
+  - Census CBP for dam-related industries;
+  - OpenAlex.
+  - Snapshots dated 2026-12-19: 23,377 observations and 175 works.
+- **Disclosure:** the loader rejects hazard, condition, EAP, inundation and incident category keys (`FORBIDDEN_CATEGORY`); the NID adapter never reads those breakdowns.
+- **Schema:** sector-neutral `encyclopedia_topics` and `encyclopedia_entries` tables (migration `0002_encyclopedia`).
+- **Content:**
+  - 59 engineering concepts in 10 topics, 20 dam and project types, 9 segments, 17 ecosystem categories, 32 organisations, 15 materials;
+  - 28 technologies, 12 threat categories, 20 controls, 16 dam safety topics, 22 guidance topics, 16 incident case studies, 26 regulatory documents;
+  - an OT security maturity template (12 domains, 48 practices) and 8 courses;
+  - 31 cross-sector dependencies and a category-level supply chain.
+- **Pages:** National Inventory of Dams (`/inventory`), engineering encyclopedia (`/encyclopedia`), hydropower (`/hydropower`) and dam safety (`/dam-safety`); overview, atlas, ecosystem, environment, industries and cross-sector pages rewritten for dams.
+- **Simulations:** four synthetic models: reservoir flood operations, sedimentation and maintenance, basin service network redundancy, post-flood inspection backlog.
+- **Assistant:** screening rules for dam harm, control-system attacks, targeting and weapons.
+- **Scripts:** `scripts/check_content.py` (cross-references and forbidden-content scan) and `scripts/check_sources.py` (checks every cited URL, writes `docs/SOURCE_VERIFICATION.md`).
+- **Tests:** 93 API tests, 12 unit tests, 93 end-to-end tests.
+
+### Removed
+- Chemical-specific pages (chemical encyclopedia, fertilizer, trade) and data (CBP NAICS 325, TRI, FAOSTAT, BLS PPI, PubChem). The chemical tables remain in the schema, empty, for unified-platform compatibility.
+
+### Fixed during verification
+- The search index cache could keep serving a record after it was unpublished; the cache stamp now includes public record counts.
+- The assistant rate limiter leaked state between tests.
+- Decade labels overlapped on inventory charts.
+- The knowledge-graph legend did not map engineering concepts, materials or threat categories to a family.
+- Several cited URLs had moved (CISA Dams SSP, DOE Hydropower Vision, USGS DRIP, FERC guidelines, U.S. Code links).
+
 ## 0.1.0 — 2026-12-15 (unreleased)
 
 First working version.

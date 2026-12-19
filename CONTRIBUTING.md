@@ -13,7 +13,7 @@ All five must pass before a change is merged. Add tests with behaviour changes; 
 
 ## Adding or correcting content
 
-Edit the YAML in `data/seeds/content/`, cite sources by their registry slug (`data/seeds/sources.yaml`), set `last_verified`, then run `uv run atlas seed` — it must report zero warnings. Write original summaries; do not paste copyrighted text or reproduce standards. Do not add anything about a specific real facility, or operational detail that would help someone cause harm.
+Edit the YAML in `data/seeds/content/`, cite sources by their registry slug (`data/seeds/sources.yaml`), set `last_verified`, then run `uv run python scripts/check_content.py` (zero errors) and `uv run atlas seed` — it must report zero warnings. When you add or change a URL, run `uv run python scripts/check_sources.py`. Write original summaries; do not paste copyrighted text or reproduce standards. Do not add anything about a specific real facility, or operational detail that would help someone cause harm.
 
 ## Adding a dataset
 

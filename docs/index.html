@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chemical Intelligence Atlas — Applied Insight</title>
-<meta name="description" content="An open, educational web application for understanding, visualizing and protecting America's chemical critical infrastructure. State-level public data, defensive security and safety content, synthetic simulations.">
-<meta property="og:title" content="Chemical Intelligence Atlas">
-<meta property="og:description" content="Understanding, visualizing and protecting America's chemical critical infrastructure.">
-<meta property="og:image" content="https://ekuelkpodar.github.io/Critical-infrastructure-sector---Chemical/screenshots/overview.png">
+<title>Dams Intelligence Atlas — Applied Insight</title>
+<meta name="description" content="An open, educational web application for understanding, visualizing and protecting America's dams critical infrastructure. State-level public data, dam safety and defensive security content, synthetic simulations.">
+<meta property="og:title" content="Dams Intelligence Atlas">
+<meta property="og:description" content="Understanding, visualizing and protecting America's dams critical infrastructure.">
+<meta property="og:image" content="https://ekuelkpodar.github.io/Critical-infrastructure-sector---Dams/screenshots/overview.png">
 <meta property="og:type" content="website">
 <style>
   :root {
@@ -84,15 +84,15 @@
 
 <header class="hero">
   <div class="wrap">
-    <div class="brand"><span class="logo" aria-hidden="true">Ci</span><div>Chemical Intelligence Atlas<small>Applied Insight · Sector 01 of 16</small></div></div>
-    <h1>Understanding, visualizing and protecting America's chemical critical infrastructure</h1>
-    <p class="lede">An open, educational web application about the U.S. Chemical Sector: what it makes, where the industry is concentrated, how it connects to the other fifteen critical infrastructure sectors, and how organisations keep it safe, secure and resilient.</p>
+    <div class="brand"><span class="logo" aria-hidden="true">Ci</span><div>Dams Intelligence Atlas<small>Applied Insight · Sector 05 of 16</small></div></div>
+    <h1>Understanding, visualizing and protecting America's dams critical infrastructure</h1>
+    <p class="lede">An open, educational web application about the U.S. Dams Sector: how dams, locks, levees and hydropower projects work, where dams, hydropower and the dams workforce are concentrated, how the sector connects to the other fifteen critical infrastructure sectors, and how owners, regulators and engineers keep dams safe, secure and resilient.</p>
     <div class="actions">
-      <a class="btn primary" href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical">View the source on GitHub</a>
+      <a class="btn primary" href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams">View the source on GitHub</a>
       <a class="btn ghost" href="#run">Run it locally</a>
       <a class="btn ghost" href="#tour">Screenshot tour</a>
     </div>
-    <figure><img src="screenshots/overview.png" width="1440" height="900" alt="The national overview page: indicator cards for establishments, change in establishments and value of shipments, each showing its year, geography, source and verification date."></figure>
+    <figure><img src="screenshots/overview.png" width="1440" height="900" alt="The national overview page: indicator cards for dams in the National Inventory of Dams, average age and dams by owner type, each showing its date, geography, source and verification date."></figure>
   </div>
 </header>
 
@@ -100,16 +100,16 @@
 <section>
   <div class="wrap">
     <h2>What it is</h2>
-    <p class="sub">A full-stack application — a FastAPI service over PostgreSQL or SQLite, and a Next.js front end — with 36 connected modules, real public statistics and original educational content. It is built for students, engineers, defenders, researchers and policymakers.</p>
+    <p class="sub">A full-stack application, with a FastAPI service over PostgreSQL or SQLite and a Next.js front end, offering 36 connected modules, real public statistics and original educational content. It is built for students, engineers, defenders, researchers and policymakers, and on the same architecture as the <a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical">Chemical Intelligence Atlas</a> (Sector 01), ready for a unified 16-sector platform.</p>
     <ul class="facts">
       <li><b>36</b><span>modules in 7 groups</span></li>
-      <li><b>9,352</b><span>dated observations from 8 public datasets</span></li>
-      <li><b>54</b><span>chemicals profiled</span></li>
-      <li><b>49</b><span>defensive controls (NIST CSF 2.0)</span></li>
-      <li><b>24</b><span>courses with quizzes</span></li>
-      <li><b>164</b><span>automated tests</span></li>
+      <li><b>23,377</b><span>dated observations from 4 public datasets</span></li>
+      <li><b>92,675</b><span>dams in the National Inventory of Dams (Dec 2026)</span></li>
+      <li><b>59</b><span>engineering concepts explained</span></li>
+      <li><b>20</b><span>defensive controls (NIST CSF 2.0)</span></li>
+      <li><b>198</b><span>automated tests</span></li>
     </ul>
-    <p class="notice"><strong>This page is a project overview, not a live demo.</strong> The Atlas needs its API and database, which GitHub Pages cannot host. Everything shown below is a screenshot of the real application running locally with the data committed in the repository; <a href="#run">three commands</a> start it on your machine.</p>
+    <p class="notice"><strong>This page is a project overview, not a live demo.</strong> The Atlas needs its API and database, which GitHub Pages cannot host. Everything shown below is a screenshot of the real application running locally with the data committed in the repository.</p>
   </div>
 </section>
 
@@ -118,16 +118,16 @@
     <h2>Screenshot tour</h2>
     <p class="sub">Select any image to open it at full size.</p>
     <div class="shots">
-      <figure><a href="screenshots/atlas.png"><img loading="lazy" src="screenshots/atlas.png" width="1440" height="900" alt="Geographic atlas: a choropleth map of the United States shaded by number of chemical manufacturing establishments per state, beside a top-ten ranking."></a><figcaption><b>Geographic atlas.</b> State-level statistics on a map, with a ranking and a full data table. State is the finest geography anywhere in the system.</figcaption></figure>
-      <figure><a href="screenshots/chemical.png"><img loading="lazy" src="screenshots/chemical.png" width="1440" height="900" alt="Encyclopedia page for ammonia with classification, applications, general hazard communication and a rotating 3D ball-and-stick model."></a><figcaption><b>Chemical encyclopedia.</b> Identifiers, uses and general hazard communication for 54 chemicals, with 3D structures from PubChem.</figcaption></figure>
-      <figure><a href="screenshots/graph.png"><img loading="lazy" src="screenshots/graph.png" width="1440" height="900" alt="Knowledge graph page with the guided path 'From natural gas to the dinner table' selected, listing natural gas, ammonia, urea, fertilizer and the food and agriculture sector."></a><figcaption><b>Knowledge graph.</b> 546 nodes and 2,625 relationships between categories and published records; each relationship records its source, evidence and confidence.</figcaption></figure>
-      <figure><a href="screenshots/supply-chain.png"><img loading="lazy" src="screenshots/supply-chain.png" width="1440" height="900" alt="Supply chain page: a flow diagram from resources such as natural gas and electricity through chemical manufacturing to end uses such as agriculture, water treatment and healthcare."></a><figcaption><b>Supply chain.</b> Industry categories only. Link widths are uniform because no flow quantities are loaded, and the page says so.</figcaption></figure>
-      <figure><a href="screenshots/cyber-defense.png"><img loading="lazy" src="screenshots/cyber-defense.png" width="1440" height="900" alt="Cyber defense library listing defensive controls grouped by NIST Cybersecurity Framework function."></a><figcaption><b>Cyber defense library.</b> Defensive controls for IT and operational technology, organised by the six NIST CSF 2.0 functions.</figcaption></figure>
-      <figure><a href="screenshots/process-safety.png"><img loading="lazy" src="screenshots/process-safety.png" width="1440" height="900" alt="Process safety page with diagrams explaining barrier thinking."></a><figcaption><b>Process safety.</b> Barrier models, bow-tie analysis and layers of protection, explained visually and without operational detail.</figcaption></figure>
-      <figure><a href="screenshots/simulation.png"><img loading="lazy" src="screenshots/simulation.png" width="1440" height="900" alt="Simulation laboratory: a Monte Carlo supply interruption model with assumption sliders, a result summary showing average service level and its percentile range, and a synthetic-data label."></a><figcaption><b>Simulation laboratory.</b> Four seeded models of fictional systems, with uncertainty bands, scenario comparison and sensitivity analysis of defensive levers.</figcaption></figure>
-      <figure><a href="screenshots/assessment.png"><img loading="lazy" src="screenshots/assessment.png" width="1440" height="900" alt="Security maturity self-assessment: practices rated from zero to five, a radar chart of thirteen domains and an improvement roadmap."></a><figcaption><b>Maturity self-assessment.</b> Private by design: thirteen domains, a radar profile and a roadmap. An educational tool, not a NIST certification.</figcaption></figure>
-      <figure><a href="screenshots/regulations.png"><img loading="lazy" src="screenshots/regulations.png" width="1440" height="900" alt="Regulatory library listing laws, regulations and standards with their legal status."></a><figcaption><b>Regulatory library.</b> Every entry carries a legal status and the date it was last verified.</figcaption></figure>
-      <figure><a href="screenshots/academy.png"><img loading="lazy" src="screenshots/academy.png" width="1440" height="900" alt="Learning academy showing a grid of courses with levels and durations."></a><figcaption><b>Learning academy.</b> 24 courses with lessons, quizzes and progress tracking; no account needed.</figcaption></figure>
+      <figure><a href="screenshots/atlas.png"><img loading="lazy" src="screenshots/atlas.png" width="1440" height="900" alt="Geographic atlas: a choropleth map of the United States shaded by the number of dams in the National Inventory of Dams per state, beside a ranking of the top ten states."></a><figcaption><b>Geographic atlas.</b> State-level choropleth, ranking and accessible table. No dam locations, hazard classes or condition ratings.</figcaption></figure>
+      <figure><a href="screenshots/inventory.png"><img loading="lazy" src="screenshots/inventory.png" width="1440" height="900" alt="National Inventory of Dams page: indicator cards and charts of dams by primary purpose, owner type, dam type, height class and decade completed."></a><figcaption><b>National Inventory of Dams.</b> Aggregate counts for the nation or one state; a count says nothing about the safety of any dam.</figcaption></figure>
+      <figure><a href="screenshots/hydropower.png"><img loading="lazy" src="screenshots/hydropower.png" width="1440" height="900" alt="Hydropower page: charts of conventional hydroelectric generation, hydro's share of U.S. electricity, installed capacity and pumped-storage net generation."></a><figcaption><b>Hydropower.</b> EIA generation and capacity, pumped storage (shown as the net consumer it is) and hydro's share by state.</figcaption></figure>
+      <figure><a href="screenshots/encyclopedia.png"><img loading="lazy" src="screenshots/encyclopedia.png" width="1440" height="900" alt="Engineering encyclopedia entry for spillways with its topic, synonyms, sources and related concepts."></a><figcaption><b>Engineering encyclopedia.</b> 59 concepts in 10 topics, from spillways and outlet works to fish passage.</figcaption></figure>
+      <figure><a href="screenshots/graph.png"><img loading="lazy" src="screenshots/graph.png" width="1440" height="900" alt="Knowledge graph page with the guided path 'From rain to the grid' selected: water, storage hydropower project, penstock, Francis turbine, hydroelectric power generation and the Energy Sector."></a><figcaption><b>Knowledge graph.</b> Guided paths through categories; every relationship carries its source and evidence status.</figcaption></figure>
+      <figure><a href="screenshots/dam-safety.png"><img loading="lazy" src="screenshots/dam-safety.png" width="1440" height="900" alt="Dam safety page with diagrams explaining layered barriers, a bow-tie for loss of water control and defence in depth at a dam."></a><figcaption><b>Dam safety.</b> Barrier models, the bow-tie and defence in depth, explained visually.</figcaption></figure>
+      <figure><a href="screenshots/simulation.png"><img loading="lazy" src="screenshots/simulation.png" width="1440" height="900" alt="Simulation laboratory: a reservoir flood operations Monte Carlo model with assumption sliders and a result showing the share of runs that stayed within downstream channel capacity."></a><figcaption><b>Simulation laboratory.</b> Four seeded synthetic models on fictional systems; sensitivity analysis varies defensive levers only.</figcaption></figure>
+      <figure><a href="screenshots/assessment.png"><img loading="lazy" src="screenshots/assessment.png" width="1440" height="900" alt="Security maturity self-assessment: practices rated from zero to five, a radar chart of twelve domains and an improvement roadmap."></a><figcaption><b>Maturity self-assessment.</b> Private: 12 domains and 48 practices for dam and hydropower OT security.</figcaption></figure>
+      <figure><a href="screenshots/regulations.png"><img loading="lazy" src="screenshots/regulations.png" width="1440" height="900" alt="Regulatory library listing laws, regulations and guidelines for dams with their legal status and verification date."></a><figcaption><b>Regulatory library.</b> 26 documents, each with a legal status and the date it was verified.</figcaption></figure>
+      <figure><a href="screenshots/academy.png"><img loading="lazy" src="screenshots/academy.png" width="1440" height="900" alt="Learning academy showing a grid of courses with levels and durations."></a><figcaption><b>Learning academy.</b> 8 courses with lessons, quizzes and progress tracking.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -138,9 +138,9 @@
     <p class="sub">Seven groups of modules, all served from the same database and linked through the knowledge graph.</p>
     <div class="grid">
       <div class="card"><h3>Explore</h3><p>National overview, industry ecosystem, geographic atlas, knowledge graph, cross-sector dependencies.</p></div>
-      <div class="card"><h3>Industry</h3><p>NAICS 325 taxonomy, chemical encyclopedia, fertilizer and five other segments, generic facility types, organisations.</p></div>
-      <div class="card"><h3>Intelligence</h3><p>Supply chain, raw materials, production statistics, trade, economy, environmental reporting.</p></div>
-      <div class="card"><h3>Security and safety</h3><p>Industrial technology, cyber threat categories, defensive controls, physical security, process safety, incident case studies, regulations, emergency preparedness, resilience, self-assessment.</p></div>
+      <div class="card"><h3>Sector</h3><p>National Inventory of Dams, engineering encyclopedia, hydropower, pumped storage, navigation and locks, flood risk reduction, water supply and irrigation, levees and barriers, dam and project types, organisations.</p></div>
+      <div class="card"><h3>Intelligence</h3><p>Supply chain, materials, generation statistics, economy, environmental stewardship.</p></div>
+      <div class="card"><h3>Safety and security</h3><p>Industrial technology, cyber threat categories, defensive controls, physical security, dam safety, incident case studies, regulations, emergency preparedness, resilience, self-assessment.</p></div>
       <div class="card"><h3>Research and simulation</h3><p>Simulation laboratory, research index, emerging technologies.</p></div>
       <div class="card"><h3>Learn</h3><p>Courses and quizzes, reports and shareable collections, a cited assistant that works without an API key.</p></div>
       <div class="card"><h3>Data and administration</h3><p>Source registry, datasets, ingestion pipeline, review queue, roles, audit log.</p></div>
@@ -151,14 +151,14 @@
 <section>
   <div class="wrap">
     <h2>Rules the system enforces</h2>
-    <p class="sub">The Atlas is a tool for education, industrial safety, defensive cybersecurity and resilience. These constraints are implemented on the server and covered by tests.</p>
+    <p class="sub">The Atlas is a tool for education, dam safety, defensive cybersecurity and resilience. These constraints are implemented on the server and covered by tests.</p>
     <ol class="rules">
       <li><b>No invented statistics</b><span>Every number is a dated observation from a named source. Missing data is shown as missing, never as zero or an estimate.</span></li>
-      <li><b>State is the finest geography</b><span>No facility locations, inventories, layouts, network details or security assessments of real sites.</span></li>
+      <li><b>State is the finest geography</b><span>No dam locations, hazard classifications, condition ratings, emergency action plans, inundation maps or security assessments of real sites.</span></li>
       <li><b>Nothing is published automatically</b><span>New data waits in a review queue; only an administrator publishes it.</span></li>
       <li><b>Private assessments stay private</b><span>Owner-only, and excluded from search, the graph, exports, sharing and the assistant.</span></li>
-      <li><b>Defensive and educational content only</b><span>No synthesis routes, exploit methods or procedures for causing harm.</span></li>
-      <li><b>Regulatory claims carry a status and a date</b><span>For example, CFATS is recorded as lapsed since 28 July 2023, with its verification date.</span></li>
+      <li><b>Defensive and educational content only</b><span>No exploit methods, ways to defeat dam protections or procedures for causing a failure; simulations run on fictional systems.</span></li>
+      <li><b>Regulatory claims carry a status and a date</b><span>Every regulatory entry records its legal status and the date it was last verified.</span></li>
     </ol>
   </div>
 </section>
@@ -166,21 +166,25 @@
 <section>
   <div class="wrap">
     <h2>Data loaded today</h2>
-    <p class="sub">Snapshots are committed in the repository, so a fresh clone works offline. Indicators without verified data are labelled "not available" in the application.</p>
+    <p class="sub">Snapshots, retrieved on 2026-12-19 from keyless public downloads, are committed in the repository, so a fresh clone works offline. Indicators without verified data are labelled "not available" in the application.</p>
     <div class="tablewrap"><table>
       <thead><tr><th scope="col">Source</th><th scope="col">What is used</th><th scope="col">Observations</th></tr></thead>
       <tbody>
-        <tr><td>U.S. Census Bureau — County Business Patterns</td><td>Establishments, employment and payroll by state and industry</td><td class="num">5,148</td></tr>
-        <tr><td>U.S. EPA — Toxics Release Inventory</td><td>State and national totals only; small cells suppressed</td><td class="num">2,360</td></tr>
-        <tr><td>U.S. Bureau of Labor Statistics</td><td>Producer price indexes and monthly employment</td><td class="num">1,063</td></tr>
-        <tr><td>FAO — FAOSTAT</td><td>Fertilizer production, trade and use by nutrient</td><td class="num">768</td></tr>
-        <tr><td>U.S. Census Bureau — Economic Census highlights</td><td>Establishments and value of shipments, 2017 and 2022</td><td class="num">11</td></tr>
-        <tr><td>U.S. EPA — Chemical Data Reporting</td><td>Number of chemicals reported per cycle</td><td class="num">2</td></tr>
-        <tr><td>NIH — PubChem</td><td>Identifiers, computed properties and structures</td><td>49 structures</td></tr>
-        <tr><td>OpenAlex</td><td>Research publications in eight themes</td><td>106 records</td></tr>
+        <tr><td>U.S. EIA: state electricity data</td><td>Hydroelectric and pumped-storage generation and capacity, 1990–2025</td><td class="num">17,190</td></tr>
+        <tr><td>USACE: National Inventory of Dams</td><td>National and state summary counts by purpose, owner, type, height and decade; average age</td><td class="num">2,907</td></tr>
+        <tr><td>U.S. BLS: QCEW</td><td>Hydroelectric power generation establishments, employment and wages by ownership, 2019–2024</td><td class="num">1,720</td></tr>
+        <tr><td>U.S. Census Bureau: County Business Patterns</td><td>Dam-related industries (private establishments), 2022–2023</td><td class="num">1,560</td></tr>
+        <tr><td>OpenAlex</td><td>Research works on dam engineering, safety, hydropower and environment</td><td>175 records</td></tr>
       </tbody>
     </table></div>
-    <p class="sub" style="margin:16px 0 0">Not yet loaded: Census international trade values (needs a free API key), value added, capital expenditure, firm counts and production volumes.</p>
+    <p class="sub" style="margin:16px 0 0">Not loaded:</p>
+    <ul class="sub">
+      <li>levee statistics;</li>
+      <li>FERC licence counts;</li>
+      <li>incident and failure counts per year;</li>
+      <li>reservoir storage;</li>
+      <li>hazard-potential and condition counts, which are excluded by policy.</li>
+    </ul>
   </div>
 </section>
 
@@ -188,8 +192,8 @@
   <div class="wrap">
     <h2>Run it locally</h2>
     <p class="sub">Requirements: <a href="https://docs.astral.sh/uv/">uv</a>, Node 22 and pnpm. No configuration or API keys are needed.</p>
-<pre><code>git clone https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical.git
-cd Critical-infrastructure-sector---Chemical
+<pre><code>git clone https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams.git
+cd Critical-infrastructure-sector---Dams
 pnpm setup      <span class="c"># install, create the database, load seeds and data snapshots</span>
 pnpm dev:api    <span class="c"># terminal 1 — API on http://127.0.0.1:8000</span>
 pnpm dev:web    <span class="c"># terminal 2 — web app on http://localhost:3000</span></code></pre>
@@ -197,15 +201,15 @@ pnpm dev:web    <span class="c"># terminal 2 — web app on http://localhost:300
     <div class="tablewrap"><table>
       <thead><tr><th scope="col">Check</th><th scope="col">Result</th></tr></thead>
       <tbody>
-        <tr><td>API tests on SQLite and on PostgreSQL 14</td><td>68 passed on each</td></tr>
+        <tr><td>API tests (SQLite)</td><td>93 passed</td></tr>
         <tr><td>Front-end unit tests</td><td>12 passed</td></tr>
-        <tr><td>End-to-end tests: every route, key flows, accessibility scan in both themes, mobile layout</td><td>84 passed</td></tr>
-        <tr><td>Continuous integration on GitHub Actions (clean runner, PostgreSQL 17)</td><td>Passing</td></tr>
-        <tr><td>Docker Compose stack</td><td>Written, not yet run</td></tr>
-        <tr><td>Expert review of safety, security and regulatory content</td><td>Not yet done</td></tr>
+        <tr><td>End-to-end tests: every route, key flows, accessibility scan in both themes, mobile layout</td><td>93 passed</td></tr>
+        <tr><td>Cited URLs checked</td><td>110: 96 answered, 12 refused an automated client, 2 unreachable from the test environment</td></tr>
+        <tr><td>Docker Compose stack and CI for this repository</td><td>Not yet run</td></tr>
+        <tr><td>Expert review of dam safety, security and regulatory content</td><td>Not yet done</td></tr>
       </tbody>
     </table></div>
-    <p class="sub" style="margin:16px 0 0">The full list of what is finished, unfinished and untested is in the <a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical/blob/main/IMPLEMENTATION_PLAN.md">implementation plan</a>.</p>
+    <p class="sub" style="margin:16px 0 0">The full list of what is finished, unfinished and untested is in the <a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams/blob/main/IMPLEMENTATION_PLAN.md">implementation plan</a>.</p>
   </div>
 </section>
 
@@ -214,22 +218,23 @@ pnpm dev:web    <span class="c"># terminal 2 — web app on http://localhost:300
     <h2>Documentation</h2>
     <p class="sub">All documents live in the repository.</p>
     <ul class="docs">
-      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical#readme">README</a></li>
-      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical/blob/main/ARCHITECTURE.md">Architecture</a></li>
-      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical/blob/main/METHODOLOGY.md">Methodology</a></li>
-      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical/blob/main/DISCLOSURE_POLICY.md">Disclosure policy</a></li>
-      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical/blob/main/DATA_SOURCES.md">Data sources</a></li>
-      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical/blob/main/DATA_DICTIONARY.md">Data dictionary</a></li>
-      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical/blob/main/SECURITY.md">Security</a></li>
-      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical/blob/main/PRIVACY.md">Privacy</a></li>
-      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Chemical/blob/main/docs/DESIGN_SYSTEM.md">Design system</a></li>
+      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams#readme">README</a></li>
+      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams/blob/main/ARCHITECTURE.md">Architecture</a></li>
+      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams/blob/main/METHODOLOGY.md">Methodology</a></li>
+      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams/blob/main/DISCLOSURE_POLICY.md">Disclosure policy</a></li>
+      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams/blob/main/DATA_SOURCES.md">Data sources</a></li>
+      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams/blob/main/DATA_DICTIONARY.md">Data dictionary</a></li>
+      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams/blob/main/docs/SOURCE_VERIFICATION.md">Source verification</a></li>
+      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams/blob/main/SECURITY.md">Security</a></li>
+      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams/blob/main/PRIVACY.md">Privacy</a></li>
+      <li><a href="https://github.com/ekuelkpodar/Critical-infrastructure-sector---Dams/blob/main/docs/DESIGN_SYSTEM.md">Design system</a></li>
     </ul>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap">Chemical Intelligence Atlas · Applied Insight. Educational and research use; not legal, safety, security or compliance advice. Statistics are dated observations from the cited public sources — verify against the source before relying on a figure.</div>
+  <div class="wrap">Dams Intelligence Atlas · Applied Insight. Educational and research use; not legal, engineering, safety, security or compliance advice. Statistics are dated observations from the cited public sources — verify against the source before relying on them. A count of dams says nothing about the safety of any dam.</div>
 </footer>
 </body>
 </html>

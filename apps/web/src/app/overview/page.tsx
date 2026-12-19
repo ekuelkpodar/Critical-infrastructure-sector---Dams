@@ -6,7 +6,7 @@ import { BarChart, LineChart, TreemapChart } from "@/components/charts";
 import { PageHeader, crumbsFor } from "@/components/PageHeader";
 import { Tour } from "@/components/Tour";
 import { api } from "@/lib/api";
-import { nidGroup, nidLabel } from "@/lib/nid";
+import { nidAxisLabel, nidGroup, nidLabel } from "@/lib/nid";
 import { getObs, sourceLine, toSeries } from "@/lib/series";
 
 export const metadata: Metadata = { title: "National Overview", description: "Executive dashboard for the U.S. dams sector: the National Inventory of Dams, hydroelectric generation and capacity, and hydropower employment, each with its source." };
@@ -75,7 +75,7 @@ export default async function Overview() {
         </Card>
         <Card>
           <CardTitle sub="Dams in the National Inventory by decade of completion">Most dams were built between 1950 and 1980</CardTitle>
-          <BarChart title="Dams by decade completed" unit="dams" categories={decades.map(nidLabel)} series={[{ name: "Dams", data: decades.map((r) => r.value) }]} source={nidSrc} />
+          <BarChart title="Dams by decade completed" unit="dams" categories={decades.map(nidAxisLabel)} series={[{ name: "Dams", data: decades.map((r) => r.value) }]} source={nidSrc} />
         </Card>
         <Card>
           <CardTitle sub="Annual net generation, all U.S. electric power industry (EIA). Year-to-year swings follow rain and snowpack." action={<Link className="link text-sm" href="/hydropower">Hydropower</Link>}>Conventional hydroelectric generation since 1990</CardTitle>
@@ -90,7 +90,7 @@ export default async function Overview() {
           <BarChart title="Dams by owner category" unit="dams" horizontal labels categories={owners.map(nidLabel)} series={[{ name: "Dams", data: owners.map((r) => r.value) }]} source={nidSrc} />
         </Card>
         <Card>
-          <CardTitle sub="Annual average employment, NAICS 221111, by ownership (BLS QCEW). Ownership series are shown side by side and never summed." action={<Link className="link text-sm" href="/economy">Economy</Link>}>Hydroelectric generation employment</CardTitle>
+          <CardTitle sub="Annual average employment, NAICS 221111, by ownership (BLS QCEW). Ownership series are shown side by side and never summed. The 2024 federal drop is in the published BLS data (fewer establishments coded to this industry); the source does not explain it, so treat it as a series break, not a measured change in jobs." action={<Link className="link text-sm" href="/economy">Economy</Link>}>Hydroelectric generation employment</CardTitle>
           <LineChart title="Hydroelectric power generation employment by ownership" unit="employees" zeroBased series={qcewSeries} source={sourceLine(qcew.provenance["bls-qcew-hydro"])} />
         </Card>
       </div>

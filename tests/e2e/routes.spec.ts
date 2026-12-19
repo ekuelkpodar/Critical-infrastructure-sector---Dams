@@ -2,11 +2,13 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
 // Every navigation entry plus representative detail pages: each must render a heading and no error state.
-const ROUTES = ["/", "/overview", "/ecosystem", "/atlas", "/graph", "/cross-sector", "/industries", "/chemicals", "/fertilizer", "/segments/petrochemicals", "/segments/industrial-gases",
-  "/segments/specialty-chemicals", "/segments/pharmaceutical-chemicals", "/segments/polymers-materials", "/facilities", "/organizations", "/supply-chain", "/raw-materials", "/statistics", "/trade", "/economy",
-  "/environment", "/technology", "/cyber", "/cyber-defense", "/physical-security", "/process-safety", "/incidents", "/regulations", "/emergency", "/resilience", "/simulation", "/research",
-  "/emerging-tech", "/academy", "/reports", "/data", "/assistant", "/assessment", "/account", "/admin", "/search?q=ammonia", "/browse/security",
-  "/industries/3253", "/chemicals/ammonia", "/regulations/cfats", "/cyber-defense/network-segmentation", "/incidents/bp-texas-city-2005", "/process-safety/pha", "/academy/introduction-to-critical-infrastructure"];
+const ROUTES = ["/", "/overview", "/ecosystem", "/atlas", "/graph", "/cross-sector", "/industries", "/inventory", "/inventory?region=41", "/encyclopedia", "/hydropower",
+  "/segments/pumped-storage", "/segments/flood-risk-reduction", "/segments/navigation", "/segments/water-supply-and-irrigation", "/segments/levees-and-coastal-barriers",
+  "/segments/mine-tailings-and-industrial-impoundments", "/facilities", "/organizations", "/supply-chain", "/materials", "/statistics", "/economy",
+  "/environment", "/technology", "/cyber", "/cyber-defense", "/physical-security", "/dam-safety", "/incidents", "/regulations", "/emergency", "/resilience", "/simulation", "/research",
+  "/emerging-tech", "/academy", "/reports", "/data", "/assistant", "/assessment", "/account", "/admin", "/search?q=spillway", "/browse/security",
+  "/industries/221111", "/encyclopedia/spillway", "/regulations/national-dam-safety-program-act", "/cyber-defense/network-segmentation", "/incidents/teton-dam-1976",
+  "/dam-safety/hazard-potential-classification", "/academy/dams-101"];
 
 for (const route of ROUTES) {
   test(`renders ${route}`, async ({ page }) => {
@@ -22,11 +24,11 @@ for (const route of ROUTES) {
 }
 
 test("unknown records show a not-found page, not an error", async ({ page }) => {
-  await page.goto("/chemicals/not-a-real-chemical");
+  await page.goto("/encyclopedia/not-a-real-concept");
   await expect(page.getByText(/not found|could not be found|doesn’t exist|does not exist/i).first()).toBeVisible();
 });
 
-for (const route of ["/overview", "/chemicals/ammonia", "/cyber-defense", "/regulations/cfats", "/assessment", "/academy/introduction-to-critical-infrastructure", "/data", "/atlas"]) {
+for (const route of ["/overview", "/inventory", "/hydropower", "/encyclopedia/spillway", "/cyber-defense", "/regulations/national-dam-safety-program-act", "/assessment", "/academy/dams-101", "/data", "/atlas"]) {
   for (const theme of ["light", "dark"] as const) {
     test(`no serious accessibility violations on ${route} (${theme})`, async ({ page }) => {
       await page.addInitScript((t) => localStorage.setItem("atlas.theme", t), theme);

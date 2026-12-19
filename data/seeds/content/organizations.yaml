@@ -221,7 +221,7 @@ items:
       educational_resources:
         - https://www.energy.gov/eere/water/water-power-technologies-office
         - https://www.energy.gov/power-marketing-administrations
-        - https://www.energy.gov/eere/water/hydropower-vision
+        - https://www.energy.gov/cmei/water/new-vision-united-states-hydropower
     sources: [doe-home, doe-wpto, doe-pmas]
     related: ["category:research-and-academia", "category:power-marketing-and-grid", "org:doe-wpto", "org:bpa", "org:wapa", "org:ornl", "org:pnnl", "sector:energy"]
     last_verified: 2026-12-19
@@ -250,7 +250,7 @@ items:
       safety_commitments: null
       educational_resources:
         - https://www.energy.gov/eere/water/water-power-technologies-office
-        - https://www.energy.gov/eere/water/hydropower-vision
+        - https://www.energy.gov/cmei/water/new-vision-united-states-hydropower
     sources: [doe-wpto, doe-hydropower-vision]
     related: ["org:doe", "org:ornl", "org:pnnl", "technology:fish-friendly-turbines", "technology:low-head-and-conduit-hydropower", "technology:closed-loop-pumped-storage", "segment:hydropower", "category:research-and-academia"]
     last_verified: 2026-12-19
@@ -329,7 +329,7 @@ items:
       safety_commitments: null
       educational_resources:
         - https://www.usgs.gov/mission-areas/water-resources
-        - https://www.usgs.gov/centers/werc/science/dam-removal-information-portal-drip
+        - https://www.usgs.gov/software/dam-removal-information-portal-drip
     sources: [usgs-home, usgs-water, usgs-dam-removal]
     related: ["category:research-and-academia", "technology:hydrologic-forecasting", "safety:seismic-safety", "safety:rehabilitation-and-removal", "concept:reservoir-sedimentation", "org:noaa"]
     last_verified: 2026-12-19

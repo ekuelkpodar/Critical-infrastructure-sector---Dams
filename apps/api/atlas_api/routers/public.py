@@ -174,7 +174,7 @@ def overview(db: Db) -> dict:
         ("eia-ps-cap", "Pumped-storage nameplate capacity", "nameplate-capacity", "eia:pumped-storage", dict(group="Hydropower")),
         ("eia-ps-gen", "Pumped-storage net generation", "net-generation", "eia:pumped-storage", dict(group="Hydropower", note="Negative: pumping uses more electricity than generation returns. Pumped storage is valued for flexibility, not net energy.")),
         ("eia-hydro-plants", "Plants with conventional hydroelectric generators", "generating-plants", "eia:hydro-conventional", dict(group="Hydropower", note="A plant is not a dam: most dams have no power plant.")),
-        ("qcew-fed", "Hydroelectric generation employment - federal government", "employment", "naics:221111/own:1", dict(group="Economy", note="QCEW annual average. Ownership series are shown separately and never summed.")),
+        ("qcew-fed", "Hydroelectric generation employment - federal government", "employment", "naics:221111/own:1", dict(group="Economy", note="QCEW annual average; ownership series are never summed. The federal series falls sharply in 2024 as published by BLS (fewer establishments coded to this industry); QCEW codes can change when establishments are reclassified, so read year-to-year changes with care.")),
         ("qcew-priv", "Hydroelectric generation employment - private", "employment", "naics:221111/own:5", dict(group="Economy")),
         ("qcew-local", "Hydroelectric generation employment - local government", "employment", "naics:221111/own:3", dict(group="Economy")),
         ("qcew-pay", "Average annual pay - federal hydroelectric generation", "average-annual-pay", "naics:221111/own:1", dict(group="Economy")),

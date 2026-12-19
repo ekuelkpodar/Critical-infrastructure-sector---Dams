@@ -8,28 +8,17 @@ Each observation stores one value for one metric, entity, region and reporting p
 
 | Metric | Unit | Domain | Definition | Limitations | Observations loaded |
 |---|---|---|---|---|---|
-| **Annual payroll** (`annual-payroll`) | USD | economic | Total annual wages, salaries, bonuses and other compensation paid to employees. | Nominal dollars of the reference year. May include noise infusion. | 1,716 |
-| **Change in establishments** (`establishment-growth`) | percent | economic | Percentage change in the number of establishments between two reference years of the same program. | Only valid within a single statistical program. | 2 |
-| **Change in value of shipments** (`value-of-shipments-growth`) | percent | economic | Percentage change in nominal value of shipments between two Economic Census years. | Not adjusted for price changes. | 1 |
-| **Employment** (`employment`) | employees | economic | Paid employees. In CBP this is employment during the pay period including March 12; in CES it is a monthly sample-based estimate. | CBP values may include noise infusion (see noise flag). CES values in thousands are converted to persons. | 1,835 |
-| **Establishments** (`establishments`) | establishments | economic | Number of single physical locations where business is conducted or services or industrial operations are performed. A company may operate many establishments. | Economic Census and County Business Patterns counts differ; never mix them in one trend. | 1,720 |
-| **Producer price index** (`producer-price-index`) | index | economic | Measure of average change over time in selling prices received by domestic producers. | Index base differs by series; compare changes, not levels. | 944 |
-| **Value of shipments** (`value-of-shipments`) | USD | economic | Net selling values, f.o.b. plant, of all products shipped plus miscellaneous receipts. | Nominal dollars; not adjusted for price changes. Includes duplication where one plant's output is another's input. | 4 |
-| **TRI on-site air releases** (`tri-air-releases`) | pounds | environmental | Fugitive plus stack air emissions reported to TRI. | Not a measure of exposure, toxicity, harm or violation. | 295 |
-| **TRI on-site surface water discharges** (`tri-water-releases`) | pounds | environmental | Discharges to streams or water bodies reported to TRI. | Not a measure of exposure, toxicity, harm or violation. | 295 |
-| **TRI production-related waste disposed of or released** (`tri-waste-released`) | pounds | environmental | Quantity disposed of or otherwise released (section 8.1). | Not a measure of exposure, toxicity, harm or violation. | 295 |
-| **TRI production-related waste recycled** (`tri-waste-recycled`) | pounds | environmental | Quantity recycled on- and off-site. | Production-related waste managed, not released. | 295 |
-| **TRI production-related waste treated** (`tri-waste-treated`) | pounds | environmental | Quantity treated on- and off-site. | Production-related waste managed, not released. | 295 |
-| **TRI production-related waste used for energy recovery** (`tri-waste-energy-recovery`) | pounds | environmental | Quantity combusted for energy recovery on- and off-site. | Production-related waste managed, not released. | 295 |
-| **TRI reporting facilities** (`tri-reporting-facilities`) | facilities | environmental | Number of distinct facilities with primary NAICS 325 that filed at least one TRI form for the reporting year. | Only facilities meeting TRI thresholds report. | 295 |
-| **TRI total on- and off-site releases** (`tri-total-releases`) | pounds | environmental | Total on-site and off-site disposal or other releases reported to TRI. | Not a measure of exposure, toxicity, harm or violation. | 295 |
-| **Chemicals reported to CDR** (`cdr-chemicals-reported`) | chemicals | production | Number of chemical substances reported by manufacturers and importers in a Chemical Data Reporting cycle. | Not a count of all chemicals in commerce; reflects reporting thresholds and exemptions. | 2 |
-| **Fertilizer nutrient agricultural use** (`fertilizer-agricultural-use`) | tonnes of nutrient | production | Nutrients applied in agriculture, in tonnes of nutrient. | May be estimated or imputed (see flag). | 192 |
-| **Fertilizer nutrient production** (`fertilizer-production`) | tonnes of nutrient | production | Domestic production of fertilizer expressed as tonnes of nutrient (N, P2O5 or K2O). | May be estimated or imputed (see flag). | 192 |
-| **Export value** (`trade-exports-value`) | USD | trade | Total value of U.S. exports of goods classified to the industry's products. | Nominal dollars; product-based classification. | none — shown as unavailable |
-| **Fertilizer nutrient exports** (`fertilizer-exports`) | tonnes of nutrient | trade | Export quantity of fertilizer in tonnes of nutrient. | May be estimated or imputed (see flag). | 192 |
-| **Fertilizer nutrient imports** (`fertilizer-imports`) | tonnes of nutrient | trade | Import quantity of fertilizer in tonnes of nutrient. | May be estimated or imputed (see flag). | 192 |
-| **Import value (general imports)** (`trade-imports-value`) | USD | trade | Total value of U.S. general imports of goods classified to the industry's products. | Nominal dollars; product-based classification. | none — shown as unavailable |
+| **Annual payroll** (`annual-payroll`) | USD | economic | Total annual wages, salaries, bonuses and other compensation paid to employees (CBP). | Nominal dollars of the reference year. May include noise infusion. | 520 |
+| **Average annual pay** (`average-annual-pay`) | USD | economic | Total annual wages divided by annual average employment (QCEW). | Nominal dollars; affected by part-year and seasonal work. | 430 |
+| **Employment** (`employment`) | employees | economic | Paid employees. In CBP this is employment during the pay period including March 12; in QCEW it is the annual average of monthly employment. | CBP values may include noise infusion (see flag). | 950 |
+| **Establishments** (`establishments`) | establishments | economic | Number of single physical locations where business is conducted or services or industrial operations are performed. | QCEW and County Business Patterns counts differ in scope (CBP excludes government); never mix them in one trend. | 950 |
+| **Total annual wages** (`annual-wages`) | USD | economic | Total wages paid during the year to employees covered by unemployment insurance (QCEW). | Nominal dollars. | 430 |
+| **Average age of dams** (`dam-average-age`) | years | infrastructure | Average age in years of the dam systems in the inventory for the area, as computed by the NID summary. | Dams without a completion year are excluded by the source; age alone does not indicate condition (many old dams are well maintained and many have been modified). | 51 |
+| **Dams in the National Inventory of Dams** (`dam-count`) | dams | infrastructure | Number of dam systems listed in the National Inventory of Dams, in total or in one category of a breakdown (primary purpose, owner category, dam type, height class, period completed, ownership or structure role). | Inventory listing count; says nothing about safety or condition. Inventory criteria limit which small dams are listed. | 2,856 |
+| **Nameplate generating capacity** (`nameplate-capacity`) | MW | production | Maximum rated output of generators under specific conditions designated by the manufacturer, in megawatts. | Capacity is not output; hydro units rarely run at nameplate all year. | 4,327 |
+| **Net electricity generation** (`net-generation`) | MWh | production | Gross generation minus the electricity used at the plant, in megawatthours, for one energy source. | Pumped storage is usually negative (net consumer). Hydro output depends on water availability in that year. | 4,209 |
+| **Net summer capacity** (`summer-capacity`) | MW | production | Maximum output generating equipment can supply to the grid at the summer peak, in megawatts. | Depends on water conditions assumed by the reporting plant. | 4,327 |
+| **Plants with this energy source** (`generating-plants`) | plants | production | Number of power plants (facilities) reporting generators with the energy source, as counted by EIA. | A plant is not a dam: many dams have no power plant and some plants use several dams. | 4,327 |
 
 ## Controlled vocabularies
 
@@ -43,7 +32,7 @@ Each observation stores one value for one metric, entity, region and reporting p
 
 ### `audit_logs`
 
-_19 rows after seeding._
+_5 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -71,7 +60,7 @@ _56 rows after seeding._
 
 ### `industry_relationships`
 
-Sector- and industry-level relationships (cross-sector flows, value-chain links). Never site-level. _128 rows after seeding._
+Sector- and industry-level relationships (cross-sector flows, value-chain links). Never site-level. _102 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -93,7 +82,7 @@ Sector- and industry-level relationships (cross-sector flows, value-chain links)
 
 ### `ingestion_jobs`
 
-_6 rows after seeding._
+_4 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -111,7 +100,7 @@ _6 rows after seeding._
 
 ### `metrics`
 
-_22 rows after seeding._
+_11 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -126,7 +115,7 @@ _22 rows after seeding._
 
 ### `research_publications`
 
-_106 rows after seeding._
+_175 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -164,7 +153,7 @@ _16 rows after seeding._
 
 ### `simulation_runs`
 
-_15 rows after seeding._
+_0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -178,7 +167,7 @@ _15 rows after seeding._
 
 ### `sources`
 
-_76 rows after seeding._
+_100 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -239,7 +228,7 @@ _0 rows after seeding._
 
 ### `chemical_families`
 
-_21 rows after seeding._
+_0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -259,7 +248,7 @@ _21 rows after seeding._
 
 ### `chemicals`
 
-_54 rows after seeding._
+_0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -291,7 +280,7 @@ _54 rows after seeding._
 
 ### `datasets`
 
-_10 rows after seeding._
+_7 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -305,9 +294,51 @@ _10 rows after seeding._
 | coverage | text | yes |  |
 | update_frequency | varchar(200) | yes |  |
 
+### `encyclopedia_entries`
+
+An engineering or domain concept explained for learners. Sector-neutral replacement for `chemicals`. _59 rows after seeding._
+
+| Column | Type | Null | Key |
+|---|---|---|---|
+| synonyms | json | no |  |
+| topics | json | no |  |
+| id | integer | no | PK |
+| slug | varchar(120) | no |  |
+| name | varchar(300) | no |  |
+| category | varchar(160) | yes |  |
+| summary | text | yes |  |
+| details | json | no |  |
+| extra | json | no |  |
+| source_refs | json | no |  |
+| related | json | no |  |
+| last_verified | date | yes |  |
+| sector_id | integer | yes | FK → sectors.id |
+| status | varchar(20) | no |  |
+| classification | varchar(30) | no |  |
+
+### `encyclopedia_topics`
+
+A group of encyclopedia entries (for dams: embankment engineering, spillways, instrumentation...). _10 rows after seeding._
+
+| Column | Type | Null | Key |
+|---|---|---|---|
+| id | integer | no | PK |
+| slug | varchar(120) | no |  |
+| name | varchar(300) | no |  |
+| category | varchar(160) | yes |  |
+| summary | text | yes |  |
+| details | json | no |  |
+| extra | json | no |  |
+| source_refs | json | no |  |
+| related | json | no |  |
+| last_verified | date | yes |  |
+| sector_id | integer | yes | FK → sectors.id |
+| status | varchar(20) | no |  |
+| classification | varchar(30) | no |  |
+
 ### `facility_types`
 
-Generic, educational facility *types*. There is deliberately no table of real facilities. _14 rows after seeding._
+Generic, educational facility *types*. There is deliberately no table of real facilities. _20 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -327,7 +358,7 @@ Generic, educational facility *types*. There is deliberately no table of real fa
 
 ### `guidance_topics`
 
-_38 rows after seeding._
+_30 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -368,7 +399,7 @@ _0 rows after seeding._
 
 ### `incidents`
 
-_12 rows after seeding._
+_16 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -392,7 +423,7 @@ _12 rows after seeding._
 
 ### `industries`
 
-A node of an official statistical classification (NAICS). _55 rows after seeding._
+A node of an official statistical classification (NAICS). _17 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -409,7 +440,7 @@ A node of an official statistical classification (NAICS). _55 rows after seeding
 
 ### `industry_categories`
 
-Broader ecosystem categories that are *not* NAICS 325 (storage, distribution, services...). _11 rows after seeding._
+Broader ecosystem categories that are *not* NAICS 325 (storage, distribution, services...). _17 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -429,7 +460,7 @@ Broader ecosystem categories that are *not* NAICS 325 (storage, distribution, se
 
 ### `knowledge_graph_nodes`
 
-_546 rows after seeding._
+_458 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -445,7 +476,7 @@ _546 rows after seeding._
 
 ### `learning_courses`
 
-_24 rows after seeding._
+_8 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -466,7 +497,7 @@ _24 rows after seeding._
 
 ### `materials`
 
-Raw materials and feedstock categories. _16 rows after seeding._
+Raw materials and feedstock categories. _15 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -506,7 +537,7 @@ _0 rows after seeding._
 
 ### `organizations`
 
-_69 rows after seeding._
+_32 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -564,7 +595,7 @@ _0 rows after seeding._
 
 ### `regulatory_documents`
 
-_20 rows after seeding._
+_26 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -622,7 +653,7 @@ _0 rows after seeding._
 
 ### `safety_controls`
 
-_15 rows after seeding._
+_16 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -657,7 +688,7 @@ A shareable public collection: an ordered list of *public* application paths wit
 
 ### `security_controls`
 
-_49 rows after seeding._
+_20 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -677,7 +708,7 @@ _49 rows after seeding._
 
 ### `segments`
 
-Editorial industry segment profiles (fertilizers, petrochemicals, industrial gases...). _6 rows after seeding._
+Editorial segment profiles (for dams: hydropower, flood risk reduction, navigation, water supply...). _9 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -717,7 +748,7 @@ _4 rows after seeding._
 
 ### `technologies`
 
-_29 rows after seeding._
+_28 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -737,7 +768,7 @@ _29 rows after seeding._
 
 ### `threat_categories`
 
-_13 rows after seeding._
+_12 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -784,7 +815,7 @@ _0 rows after seeding._
 
 ### `chemical_identifiers`
 
-_152 rows after seeding._
+_0 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -796,7 +827,7 @@ _152 rows after seeding._
 
 ### `dataset_versions`
 
-An immutable snapshot of a dataset. New retrievals add versions; they never overwrite old ones. _8 rows after seeding._
+An immutable snapshot of a dataset. New retrievals add versions; they never overwrite old ones. _5 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -815,7 +846,7 @@ An immutable snapshot of a dataset. New retrievals add versions; they never over
 
 ### `incident_lessons`
 
-_36 rows after seeding._
+_48 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -828,7 +859,7 @@ _36 rows after seeding._
 
 ### `industry_classifications`
 
-Crosswalk from an ecosystem category (or industry) to codes in official classification systems. _49 rows after seeding._
+Crosswalk from an ecosystem category (or industry) to codes in official classification systems. _14 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -842,7 +873,7 @@ Crosswalk from an ecosystem category (or industry) to codes in official classifi
 
 ### `knowledge_graph_edges`
 
-_2,625 rows after seeding._
+_3,148 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -864,7 +895,7 @@ _2,625 rows after seeding._
 
 ### `learning_modules`
 
-_57 rows after seeding._
+_32 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -879,7 +910,7 @@ _57 rows after seeding._
 
 ### `quizzes`
 
-One multiple-choice question belonging to a course. _116 rows after seeding._
+One multiple-choice question belonging to a course. _53 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -893,7 +924,7 @@ One multiple-choice question belonging to a course. _116 rows after seeding._
 
 ### `regulatory_versions`
 
-_52 rows after seeding._
+_33 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -906,7 +937,7 @@ _52 rows after seeding._
 
 ### `statistical_observations`
 
-One number, with its own reporting period and provenance. A NULL value means *missing*, not zero. _9,352 rows after seeding._
+One number, with its own reporting period and provenance. A NULL value means *missing*, not zero. _23,377 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
