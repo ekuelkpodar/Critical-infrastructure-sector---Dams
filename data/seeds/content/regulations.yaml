@@ -1,0 +1,706 @@
+table: regulatory_documents
+# Laws, regulations, federal guidelines, programmes and voluntary standards that shape U.S. dam safety,
+# hydropower licensing, environmental review and defensive cybersecurity for the Dams Sector.
+# Plain-language summaries only. Standards are summarised, never reproduced. Nothing here is legal advice:
+# applicability depends on the facts of each dam and must be confirmed against the official text.
+# Status as last verified 2026-12-19. Dates are given only where they are well documented; otherwise null.
+sources:
+  - {slug: congress-hrea-2013, name: "H.R.267 - Hydropower Regulatory Efficiency Act of 2013 (113th Congress)", publisher: Library of Congress (Congress.gov), url: "https://www.congress.gov/bill/113th-congress/house-bill/267", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: congress-awia-2018, name: "S.3021 - America's Water Infrastructure Act of 2018 (115th Congress)", publisher: Library of Congress (Congress.gov), url: "https://www.congress.gov/bill/115th-congress/senate-bill/3021", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: congress-wiin-2016, name: "S.612 - Water Infrastructure Improvements for the Nation (WIIN) Act (114th Congress)", publisher: Library of Congress (Congress.gov), url: "https://www.congress.gov/bill/114th-congress/senate-bill/612", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: uscode-reclamation-sod, name: "Reclamation Safety of Dams Act (43 U.S.C. 506 et seq.)", publisher: "Legal Information Institute, Cornell Law School (text of the U.S. Code from the Office of the Law Revision Counsel)", url: "https://www.law.cornell.edu/uscode/text/43/506", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ecfr-40-257, name: "40 CFR Part 257 - Criteria for Classification of Solid Waste Disposal Facilities and Practices (Subpart D, coal combustion residuals)", publisher: Office of the Federal Register (eCFR), url: "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-I/part-257", license: U.S. Government work (public domain), access_method: manual}
+items:
+  - slug: federal-power-act
+    name: Federal Power Act
+    category: Hydropower licensing law
+    summary: The federal law under which the Federal Energy Regulatory Commission (FERC) licenses non-federal hydropower projects and oversees their safety. It began as the Federal Water Power Act of 1920 and became Part I of the Federal Power Act in 1935.
+    issuing_authority: U.S. Congress (administered by FERC)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "1920"
+    revision_date: "2005"
+    effective_date: null
+    legal_status: "In force (16 U.S.C. chapter 12). Amended many times; status as last verified 2026-12-19."
+    official_url: "https://www.law.cornell.edu/uscode/text/16/chapter-12"
+    versions:
+      - {label: Federal Water Power Act, date: "1920", change_summary: "Created the federal licensing system for non-federal hydropower on navigable waters, public lands and other waters under federal jurisdiction, administered by the Federal Power Commission."}
+      - {label: Federal Power Act, date: "1935", change_summary: "The 1920 act became Part I of the Federal Power Act; Parts II and III added federal regulation of interstate electricity transmission and wholesale sales."}
+      - {label: Department of Energy Organization Act, date: "1977", change_summary: "Replaced the Federal Power Commission with the Federal Energy Regulatory Commission, which took over hydropower licensing."}
+      - {label: Electric Consumers Protection Act, date: "1986", change_summary: "Required FERC to give equal consideration to power and non-power values (fish and wildlife, recreation, environmental quality) when licensing, and strengthened the role of fish and wildlife agency recommendations."}
+      - {label: Energy Policy Act of 2005, date: "2005", change_summary: "Added procedures that let applicants seek trial-type hearings on, and propose alternatives to, mandatory resource-agency conditions; also added section 215 on electric reliability, the basis for the NERC reliability standards."}
+    details:
+      scope: "Licensing, conditions, inspection and safety oversight of non-federal hydropower projects (private, municipal, cooperative and state-owned) on waters and lands within federal jurisdiction. Federally owned dams operated by USACE, Reclamation and TVA are not FERC-licensed, although non-federal developers can be licensed to add power at some federal dams."
+      applicability: "A non-federal hydropower project usually needs a FERC licence or exemption. Licences are issued for terms of up to 50 years and then go through relicensing. Licence articles can include dam safety, environmental and operational conditions. Mandatory conditions from other agencies (for example fishway prescriptions under section 18 and conditions for federal reservations under section 4(e)) are included in licences. This summary is educational, not a jurisdictional determination."
+      relevant_controls:
+        - Licence conditions on project operation, flows and reservoir levels
+        - Dam safety inspection and reporting under 18 CFR Part 12
+        - Emergency action plans for projects whose failure could endanger life or property
+        - Fish passage and fish and wildlife protection measures
+        - Recreation and public access plans
+        - Relicensing studies and consultation with tribes, agencies and the public
+    sources: [uscode-fpa, ferc-hydropower, ferc-dam-safety]
+    related: ["regulation:ferc-part-12", "regulation:ferc-engineering-guidelines", "regulation:hydropower-regulatory-efficiency-act-2013", "regulation:clean-water-act-section-401", "regulation:endangered-species-act", "org:ferc", "segment:hydropower", "facility:storage-hydropower"]
+    last_verified: 2026-12-19
+
+  - slug: ferc-part-12
+    name: "FERC dam safety regulations (18 CFR Part 12)"
+    category: Dam safety regulation
+    summary: "FERC's regulations on the safety of water power projects and project works. They cover reporting of safety-related events, emergency action plans, inspections by independent consultants and other owner responsibilities for licensed and exempted hydropower dams."
+    issuing_authority: Federal Energy Regulatory Commission
+    jurisdiction: United States (federal; FERC-jurisdictional hydropower projects)
+    doc_type: regulation
+    publication_date: null
+    revision_date: "2022"
+    effective_date: null
+    legal_status: "In force. Revised in 2022; status as last verified 2026-12-19. Check the current eCFR text for exact requirements."
+    official_url: "https://www.ecfr.gov/current/title-18/chapter-I/subchapter-B/part-12"
+    versions:
+      - {label: Independent consultant inspections (Subpart D), date: null, change_summary: "Required periodic safety inspections of qualifying high and significant hazard project dams by an independent consultant engineer, with reports reviewed by FERC staff."}
+      - {label: 2022 revision, date: "2022", change_summary: "Restructured the Subpart D independent consultant programme into a cycle of periodic inspections and more in-depth comprehensive assessments, aligning FERC practice with risk-informed approaches."}
+    details:
+      scope: "Safety of dams and other project works at hydropower projects licensed or exempted by FERC. Subparts address general provisions and owner responsibilities, reporting of safety-related incidents and conditions, emergency action plans, and inspection by independent consultants."
+      applicability: "Applies to licensees and exemptees. Which subparts apply to a given dam depends mainly on its hazard potential classification, height and reservoir size. FERC's Division of Dam Safety and Inspections administers the programme through regional offices. Educational summary only."
+      relevant_controls:
+        - Prompt reporting of conditions that might compromise the safety of project works
+        - Emergency action plans, annual reviews and periodic exercises
+        - Periodic inspections and comprehensive assessments by independent consultants
+        - Potential failure mode analysis as part of inspections
+        - Surveillance and monitoring programmes and instrumentation review
+        - Owner dam safety programmes and qualified dam safety staff
+    sources: [ecfr-18-12, ferc-dam-safety]
+    related: ["BELONGS_TO regulation:federal-power-act", "regulation:ferc-engineering-guidelines", "safety:emergency-action-plans", "safety:independent-safety-reviews", "safety:potential-failure-mode-analysis", "safety:routine-and-periodic-inspections", "org:ferc"]
+    last_verified: 2026-12-19
+
+  - slug: ferc-engineering-guidelines
+    name: FERC Engineering Guidelines for the Evaluation of Hydropower Projects
+    category: Federal technical guidance
+    summary: A multi-chapter set of technical guidelines FERC staff and independent consultants use to evaluate the safety of hydropower dams, covering topics such as inflow design floods, concrete and embankment dams, monitoring, emergency action plans and potential failure mode analysis.
+    issuing_authority: Federal Energy Regulatory Commission
+    jurisdiction: United States (federal; FERC-jurisdictional hydropower projects)
+    doc_type: guidance
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: "Active guidance. Chapters are issued and revised individually; status as last verified 2026-12-19."
+    official_url: "https://www.ferc.gov/dam-safety-and-inspections/regulations-guidelines-manuals"
+    versions: []
+    details:
+      scope: "Engineering evaluation of hydropower project works: hydrology and spillway adequacy, stability of gravity, arch and embankment dams, foundations, seismic analysis, instrumentation and performance monitoring, emergency action planning and failure mode analysis. FERC has also published risk-informed decision-making guidelines alongside the traditional chapters."
+      applicability: "Used by FERC staff and by licensees' engineers and independent consultants. The guidelines describe accepted practice; they are not themselves regulations, but licence conditions and Part 12 reviews rely on them. Many non-FERC dam owners and state programmes also use them as a technical reference."
+      relevant_controls:
+        - Selection of inflow design floods and spillway adequacy evaluation
+        - Stability and stress analysis of concrete and embankment dams
+        - Dam safety performance monitoring programmes
+        - Potential failure mode analysis workshops and reports
+        - Risk analysis to support risk-informed decisions
+    sources: [ferc-engineering-guidelines, ferc-dam-safety]
+    related: ["regulation:ferc-part-12", "regulation:federal-guidelines-for-dam-safety", "regulation:best-practices-risk-analysis", "safety:hydrologic-adequacy", "safety:performance-monitoring", "safety:risk-informed-decision-making", "org:ferc"]
+    last_verified: 2026-12-19
+
+  - slug: national-dam-safety-program-act
+    name: National Dam Safety Program Act
+    category: Dam safety law
+    summary: The federal law that establishes the National Dam Safety Program, led by FEMA, which supports state dam safety programmes through grants, training, research and public awareness, and brings together the dam safety work of federal agencies.
+    issuing_authority: U.S. Congress (administered by FEMA)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "1996"
+    revision_date: "2016"
+    effective_date: null
+    legal_status: "In force (33 U.S.C. 467 et seq.). Status as last verified 2026-12-19; programme funding depends on annual appropriations."
+    official_url: "https://www.law.cornell.edu/uscode/text/33/467"
+    versions:
+      - {label: National Dam Inspection Act, date: "1972", change_summary: "Authorised the U.S. Army Corps of Engineers to inventory and inspect non-federal dams; the origin of the National Inventory of Dams."}
+      - {label: National Dam Safety Program Act (within WRDA 1996), date: "1996", change_summary: "Enacted as part of the Water Resources Development Act of 1996. Established the National Dam Safety Program under FEMA with grants to states, training, research, and the National Dam Safety Review Board."}
+      - {label: Dam Safety Act of 2006, date: "2006", change_summary: "Reauthorised and amended the programme."}
+      - {label: WIIN Act amendments, date: "2016", change_summary: "Reauthorised the programme and created a grant programme for the rehabilitation of high hazard potential dams (HHPD)."}
+    details:
+      scope: "National leadership and coordination of dam safety: assistance to state dam safety programmes, the Interagency Committee on Dam Safety, the National Dam Safety Review Board, training and technical assistance, research, the National Inventory of Dams and public awareness."
+      applicability: "The Act does not directly regulate individual dams. It funds and supports the state programmes that do, and guides federal agencies that own or regulate dams. State eligibility for assistance grants depends on programme criteria described by FEMA."
+      relevant_controls:
+        - State dam safety programme capability (inspections, permitting, enforcement, emergency planning)
+        - Emergency action plans for high hazard potential dams
+        - Inventory and classification of dams
+        - Training of dam safety engineers and inspectors
+        - Research and public awareness of dam risk
+    sources: [uscode-ndspa, fema-dam-safety, fema-hhpd]
+    related: ["regulation:wiin-act-2016", "regulation:hhpd-grant-program", "regulation:federal-guidelines-for-dam-safety", "regulation:state-dam-safety-laws", "safety:dam-safety-programs", "org:fema", "org:usace", "org:state-dam-safety-programs"]
+    last_verified: 2026-12-19
+
+  - slug: federal-guidelines-for-dam-safety
+    name: Federal Guidelines for Dam Safety (FEMA P-93)
+    category: Federal guidelines
+    summary: The foundational federal guidelines for dam safety management, first issued in 1979 after a series of dam failures and reissued by FEMA in 2004. They set out what an effective dam safety programme looks like across a dam's life, from investigation and design to operation and maintenance.
+    issuing_authority: "Interagency Committee on Dam Safety (published by FEMA)"
+    jurisdiction: United States (federal agencies; widely used by states and owners)
+    doc_type: guidance
+    publication_date: "1979"
+    revision_date: "2004"
+    effective_date: null
+    legal_status: "Active federal guidance (voluntary for non-federal owners). Part of a wider Federal Guidelines for Dam Safety series; status as last verified 2026-12-19."
+    official_url: "https://www.fema.gov/emergency-managers/risk-management/dam-safety/publications"
+    versions:
+      - {label: Original guidelines, date: "1979", change_summary: "Prepared by an ad hoc interagency committee following the Teton Dam failure and directed to all federal agencies responsible for dams."}
+      - {label: Reprint by FEMA, date: "2004", change_summary: "Reissued by FEMA for the Interagency Committee on Dam Safety."}
+    details:
+      scope: "Management practices for dam safety in federal agencies: organisation and responsibility, site investigation, design, construction, operation and maintenance, inspection, emergency planning and training. Companion documents in the series address hazard potential classification, emergency action planning, inflow design floods, earthquake analysis, filters and drains, and other topics."
+      applicability: "Directed at federal agencies but widely referenced by state programmes, private owners and consultants as a benchmark for good practice."
+      relevant_controls:
+        - Clear assignment of dam safety responsibility within an organisation
+        - Independent review of design and construction
+        - Documented operation and maintenance procedures
+        - Periodic inspection and evaluation programmes
+        - Emergency action planning and training
+    sources: [fema-dam-safety-publications, fema-dam-safety]
+    related: ["regulation:national-dam-safety-program-act", "regulation:fema-p64-emergency-action-planning", "regulation:fema-p94-inflow-design-floods", "safety:dam-safety-programs", "safety:hazard-potential-classification", "incident:teton-dam-1976", "org:fema"]
+    last_verified: 2026-12-19
+
+  - slug: fema-p64-emergency-action-planning
+    name: "Federal Guidelines for Dam Safety: Emergency Action Planning for Dams (FEMA P-64)"
+    category: Federal guidelines
+    summary: FEMA guidance on how dam owners should prepare, exercise and maintain emergency action plans (EAPs) so that problems at a dam are detected, evaluated and communicated quickly to emergency managers and downstream communities.
+    issuing_authority: "Interagency Committee on Dam Safety (published by FEMA)"
+    jurisdiction: United States (federal; widely adopted by states)
+    doc_type: guidance
+    publication_date: "2013"
+    revision_date: null
+    effective_date: null
+    legal_status: "Active federal guidance (2013 edition). Many state laws and FERC rules require EAPs; this document describes good practice. Status as last verified 2026-12-19."
+    official_url: "https://www.fema.gov/emergency-managers/risk-management/dam-safety/publications"
+    versions:
+      - {label: 2013 edition, date: "2013", change_summary: "Updated guidance on EAP content, inundation mapping, coordination with emergency management agencies, exercises and periodic updating."}
+    details:
+      scope: "Structure and content of an EAP: detection and evaluation of a developing problem, emergency level determination, notification and communication, expected actions, termination and follow-up, inundation maps, and responsibilities of the owner and of local emergency managers."
+      applicability: "Recommended for all dams whose failure could cause loss of life, especially high and significant hazard potential dams. Where a state or FERC requires an EAP, that requirement governs; P-64 is the common reference for how to write and maintain one."
+      relevant_controls:
+        - Notification flowcharts and current contact lists
+        - Inundation maps prepared from dam breach analysis
+        - Defined emergency levels and triggers for action
+        - Annual review and periodic exercises with emergency managers
+        - Coordination with warning and evacuation plans of local agencies
+    sources: [fema-dam-safety-publications, fema-dam-safety]
+    related: ["regulation:federal-guidelines-for-dam-safety", "regulation:ferc-part-12", "safety:emergency-action-plans", "guidance:eap-exercises", "guidance:warning-and-notification", "concept:emergency-action-plan", "concept:inundation-map", "org:fema"]
+    last_verified: 2026-12-19
+
+  - slug: fema-p94-inflow-design-floods
+    name: "Federal Guidelines for Dam Safety: Selecting and Accommodating Inflow Design Floods for Dams (FEMA P-94)"
+    category: Federal guidelines
+    summary: FEMA guidance on how to choose the flood a dam must be able to safely pass or store (the inflow design flood), with the choice tied to the consequences of failure.
+    issuing_authority: "Interagency Committee on Dam Safety (published by FEMA)"
+    jurisdiction: United States (federal; widely referenced by states)
+    doc_type: guidance
+    publication_date: "2013"
+    revision_date: null
+    effective_date: null
+    legal_status: "Active federal guidance (2013 edition). State hydrologic standards vary and govern state-regulated dams. Status as last verified 2026-12-19."
+    official_url: "https://www.fema.gov/emergency-managers/risk-management/dam-safety/publications"
+    versions:
+      - {label: 2013 edition, date: "2013", change_summary: "Updated the federal approach to selecting inflow design floods, including consequence-based and risk-informed considerations."}
+    details:
+      scope: "Hydrologic safety of dams: relationship between hazard potential and design flood, use of the probable maximum flood for high hazard dams, incremental consequence analysis, and accommodating the design flood through spillway capacity, freeboard and storage."
+      applicability: "Used by federal agencies and as a reference by state programmes, owners and engineers when evaluating spillway adequacy or designing new dams and modifications."
+      relevant_controls:
+        - Hydrologic hazard and design flood selection
+        - Spillway capacity and freeboard evaluation
+        - Incremental consequence (dam breach) analysis
+        - Reservoir routing of the design flood
+    sources: [fema-dam-safety-publications]
+    related: ["regulation:federal-guidelines-for-dam-safety", "regulation:ferc-engineering-guidelines", "safety:hydrologic-adequacy", "safety:overtopping-protection", "concept:inflow-design-flood", "concept:probable-maximum-flood", "concept:reservoir-routing"]
+    last_verified: 2026-12-19
+
+  - slug: hhpd-grant-program
+    name: Rehabilitation of High Hazard Potential Dams (HHPD) Grant Program
+    category: Federal funding programme
+    summary: A FEMA grant programme, created by the WIIN Act of 2016, that provides technical, planning, design and construction assistance through state dam safety agencies for the repair, removal or rehabilitation of eligible non-federal high hazard potential dams.
+    issuing_authority: Federal Emergency Management Agency
+    jurisdiction: United States (federal grants to states and territories)
+    doc_type: program
+    publication_date: "2016"
+    revision_date: null
+    effective_date: null
+    legal_status: "Active programme, subject to annual appropriations and notices of funding opportunity. Status as last verified 2026-12-19."
+    official_url: "https://www.fema.gov/emergency-managers/risk-management/dam-safety/rehabilitation-high-hazard-potential-dams"
+    versions:
+      - {label: Authorised by the WIIN Act, date: "2016", change_summary: "Amended the National Dam Safety Program Act to create the HHPD grant programme."}
+    details:
+      scope: "Planning, design and construction work to rehabilitate, repair or remove eligible non-federal high hazard potential dams, delivered through state dam safety agencies as grant recipients."
+      applicability: "Eligibility criteria are set in statute and in FEMA's annual funding notices; they include being a non-federal dam classified as high hazard potential, having an emergency action plan, and failing to meet minimum dam safety standards in a way that poses an unacceptable risk. Recipients must meet cost-share and floodplain management conditions. Check the current FEMA notice for details."
+      relevant_controls:
+        - Risk-informed prioritisation of dams for rehabilitation
+        - Approved emergency action plans
+        - Floodplain management plans for areas that would be affected by failure
+        - Engineering design and construction oversight
+    sources: [fema-hhpd, uscode-ndspa, congress-wiin-2016]
+    related: ["BELONGS_TO regulation:national-dam-safety-program-act", "regulation:wiin-act-2016", "safety:rehabilitation-and-removal", "safety:hazard-potential-classification", "guidance:aging-infrastructure", "org:fema", "org:state-dam-safety-programs"]
+    last_verified: 2026-12-19
+
+  - slug: wiin-act-2016
+    name: Water Infrastructure Improvements for the Nation (WIIN) Act of 2016
+    category: Water resources law
+    summary: A 2016 federal water resources law that, among many provisions, reauthorised the National Dam Safety Program and created FEMA's grant programme for rehabilitating high hazard potential dams.
+    issuing_authority: U.S. Congress
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "2016"
+    revision_date: null
+    effective_date: null
+    legal_status: "Enacted (Public Law 114-322). Its dam safety amendments are codified in the National Dam Safety Program Act. Status as last verified 2026-12-19."
+    official_url: "https://www.congress.gov/bill/114th-congress/senate-bill/612"
+    versions:
+      - {label: Enactment, date: "2016", change_summary: "Signed into law in December 2016; includes the Water Resources Development Act of 2016 and dam safety provisions."}
+    details:
+      scope: "Water resources development (USACE projects and studies), drinking water, and dam safety. For the Dams Sector the key provisions amend the National Dam Safety Program Act, including the HHPD grant programme."
+      applicability: "Dam owners are affected indirectly, through state dam safety programmes and federal grant eligibility rather than direct obligations."
+      relevant_controls:
+        - Rehabilitation planning for high hazard potential dams
+        - Emergency action planning as a grant condition
+        - Floodplain management in areas downstream of eligible dams
+    sources: [congress-wiin-2016, fema-hhpd]
+    related: ["regulation:national-dam-safety-program-act", "regulation:hhpd-grant-program", "regulation:americas-water-infrastructure-act-2018", "org:fema", "org:usace"]
+    last_verified: 2026-12-19
+
+  - slug: reclamation-safety-of-dams-act
+    name: Reclamation Safety of Dams Act
+    category: Dam safety law
+    summary: The 1978 federal law that authorises the Bureau of Reclamation to modify its dams to preserve their structural safety, enacted in the wake of the 1976 Teton Dam failure.
+    issuing_authority: U.S. Congress (administered by the Bureau of Reclamation)
+    jurisdiction: United States (federal; Reclamation dams)
+    doc_type: law
+    publication_date: "1978"
+    revision_date: "1984"
+    effective_date: null
+    legal_status: "In force (43 U.S.C. 506 et seq.), as amended. Status as last verified 2026-12-19."
+    official_url: "https://www.law.cornell.edu/uscode/text/43/506"
+    versions:
+      - {label: Original act, date: "1978", change_summary: "Authorised the Secretary of the Interior to construct, restore, operate and maintain new or modified features at Reclamation dams for safety purposes."}
+      - {label: 1984 amendments, date: "1984", change_summary: "Amended the act, including provisions under which project beneficiaries repay a share of safety-of-dams modification costs."}
+    details:
+      scope: "Safety-of-dams modifications at dams built or managed by the Bureau of Reclamation, based on new hydrologic or seismic data or changes in the state of the art of dam design."
+      applicability: "Applies to Reclamation-owned dams and the beneficiaries who repay project costs. Reclamation's Dam Safety Program uses risk analysis to decide when modifications are justified."
+      relevant_controls:
+        - Periodic examinations and comprehensive reviews of Reclamation dams
+        - Risk analysis to support safety-of-dams decisions
+        - Design and construction of corrective modifications
+    sources: [uscode-reclamation-sod, usbr-dam-safety]
+    related: ["regulation:best-practices-risk-analysis", "safety:rehabilitation-and-removal", "safety:risk-informed-decision-making", "incident:teton-dam-1976", "org:usbr"]
+    last_verified: 2026-12-19
+
+  - slug: usace-er-1110-2-1156
+    name: "USACE Engineer Regulation ER 1110-2-1156, Safety of Dams - Policy and Procedures"
+    category: Federal agency regulation
+    summary: The U.S. Army Corps of Engineers' internal regulation setting out the policy and procedures of its risk-informed dam safety programme for the dams it owns and operates.
+    issuing_authority: U.S. Army Corps of Engineers
+    jurisdiction: United States (USACE-owned and operated dams)
+    doc_type: regulation
+    publication_date: "2014"
+    revision_date: null
+    effective_date: null
+    legal_status: "In force as USACE internal policy; USACE updates its engineering regulations periodically. Status as last verified 2026-12-19 - check the USACE publications site for the current edition."
+    official_url: "https://www.publications.usace.army.mil/"
+    versions:
+      - {label: 2014 edition, date: "2014", change_summary: "Consolidated USACE dam safety policy around a risk-informed approach, including Dam Safety Action Classification of each dam."}
+    details:
+      scope: "Organisation and responsibilities, inspections and periodic assessments, risk assessment, Dam Safety Action Classification, interim risk reduction measures, dam safety modification studies, instrumentation, emergency action plans and training for USACE dams."
+      applicability: "Binding within USACE. Non-federal owners are not subject to it, but its methods are widely studied and referenced."
+      relevant_controls:
+        - Dam Safety Action Classification to prioritise actions by risk
+        - Interim risk reduction measures while long-term fixes are developed
+        - Routine inspections and periodic assessments
+        - Emergency action plans and exercises
+        - Instrumentation and performance monitoring
+    sources: [usace-dam-safety, usace-publications]
+    related: ["regulation:best-practices-risk-analysis", "safety:risk-informed-decision-making", "safety:routine-and-periodic-inspections", "safety:performance-monitoring", "org:usace", "concept:risk-informed-decision"]
+    last_verified: 2026-12-19
+
+  - slug: state-dam-safety-laws
+    name: State dam safety laws and regulations
+    category: State law
+    summary: Most U.S. dams are regulated by the states, not the federal government. State statutes and regulations set permitting, inspection, emergency planning and enforcement rules for dams under state jurisdiction; requirements differ from state to state.
+    issuing_authority: State legislatures and state dam safety agencies
+    jurisdiction: United States (state level)
+    doc_type: law
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: "In force in nearly every state; content and resources vary widely. The Association of State Dam Safety Officials has long noted Alabama as the state without a state dam safety regulatory programme - check ASDSO for current status. Status as last verified 2026-12-19."
+    official_url: "https://damsafety.org/"
+    versions: []
+    details:
+      scope: "Typically: which dams are regulated (by height, storage and hazard), permits for construction, modification and removal, hazard potential classification, inspection frequency, emergency action plan requirements, owner duties, and enforcement powers."
+      applicability: "Depends on the state and on the size and hazard of the dam. Dams owned by federal agencies or licensed by FERC are generally regulated federally, though states may still be involved. Owners should confirm requirements with their state dam safety programme."
+      relevant_controls:
+        - Construction and modification permits with engineering review
+        - Hazard potential classification and reclassification
+        - Periodic state inspections and owner inspections
+        - Emergency action plans for high and significant hazard dams
+        - Enforcement orders, including reservoir drawdown in emergencies
+    sources: [asdso, fema-dam-safety, uscode-ndspa]
+    related: ["regulation:national-dam-safety-program-act", "safety:owner-responsibilities", "safety:dam-safety-programs", "safety:hazard-potential-classification", "org:state-dam-safety-programs", "org:asdso", "industry:924110"]
+    last_verified: 2026-12-19
+
+  - slug: clean-water-act-section-401
+    name: Clean Water Act Section 401 Water Quality Certification
+    category: Environmental law
+    summary: Under section 401 of the Clean Water Act, a federal licence or permit for an activity that may discharge into waters of the United States - including a FERC hydropower licence - generally needs a certification from the state or tribe that the activity will comply with water quality requirements.
+    issuing_authority: "U.S. Congress (EPA rules; certification by states, authorised tribes or EPA)"
+    jurisdiction: United States (federal law, state and tribal implementation)
+    doc_type: law
+    publication_date: "1972"
+    revision_date: null
+    effective_date: null
+    legal_status: "In force. EPA's implementing regulations on certification procedures have been revised more than once in recent years; status as last verified 2026-12-19 - check EPA's section 401 page for the current rule."
+    official_url: "https://www.epa.gov/cwa-401"
+    versions: []
+    details:
+      scope: "Water quality certification for federally licensed or permitted activities that may result in a discharge, such as hydropower licensing and relicensing, and dredge-and-fill permits for dam construction or removal."
+      applicability: "Hydropower licensing and relicensing applicants usually need section 401 certification. Conditions in a certification (for example on minimum flows, dissolved oxygen or temperature) become conditions of the federal licence."
+      relevant_controls:
+        - Minimum flow and flow ramping requirements
+        - Water temperature and dissolved oxygen monitoring
+        - Sediment and turbidity management during construction or drawdown
+        - Water quality monitoring plans
+    sources: [epa-cwa-401, epa-cwa]
+    related: ["regulation:federal-power-act", "regulation:national-environmental-policy-act", "segment:environmental-stewardship", "concept:minimum-flow", "org:epa"]
+    last_verified: 2026-12-19
+
+  - slug: endangered-species-act
+    name: Endangered Species Act
+    category: Environmental law
+    summary: The federal law that protects threatened and endangered species and their critical habitat. Federal agencies licensing, funding or operating dams must consult the wildlife agencies to make sure their actions do not jeopardise listed species.
+    issuing_authority: "U.S. Congress (administered by USFWS and NOAA Fisheries)"
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "1973"
+    revision_date: null
+    effective_date: null
+    legal_status: "In force. Implementing regulations are revised from time to time; status as last verified 2026-12-19."
+    official_url: "https://www.epa.gov/laws-regulations/summary-endangered-species-act"
+    versions: []
+    details:
+      scope: "Listing of species, protection against take, designation of critical habitat, recovery planning and section 7 interagency consultation."
+      applicability: "Dam operations, licensing and construction that may affect listed fish (for example salmon and steelhead), mussels, birds or other species trigger section 7 consultation by the federal action agency, often resulting in biological opinions that shape flows, fish passage and operations."
+      relevant_controls:
+        - Section 7 consultation and biological opinions
+        - Fish passage and screening measures
+        - Flow and temperature management for listed species
+        - Habitat restoration and monitoring
+    sources: [epa-esa, noaa-fisheries, usfws-fish-passage]
+    related: ["regulation:national-environmental-policy-act", "regulation:federal-power-act", "segment:environmental-stewardship", "concept:fish-ladder", "org:usfws", "org:noaa-fisheries"]
+    last_verified: 2026-12-19
+
+  - slug: national-environmental-policy-act
+    name: National Environmental Policy Act (NEPA)
+    category: Environmental law
+    summary: The federal law that requires agencies to consider the environmental effects of their major actions - such as licensing a hydropower project, funding a dam rehabilitation or approving a dam removal - before deciding.
+    issuing_authority: U.S. Congress (each federal agency implements its own NEPA procedures)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "1970"
+    revision_date: null
+    effective_date: null
+    legal_status: "In force. NEPA implementation has changed significantly in recent years through legislation, litigation and agency procedure updates; status as last verified 2026-12-19 - check the acting agency's current NEPA procedures."
+    official_url: "https://www.epa.gov/laws-regulations/summary-national-environmental-policy-act"
+    versions: []
+    details:
+      scope: "Environmental review of proposed federal actions through categorical exclusions, environmental assessments or environmental impact statements, with public involvement."
+      applicability: "Applies to federal agency decisions, including FERC licensing, USACE and Reclamation projects, and federally funded dam work. Private owners are affected when their project needs a federal decision."
+      relevant_controls:
+        - Analysis of alternatives, including no action
+        - Public scoping and comment
+        - Cumulative effects analysis on rivers and watersheds
+        - Mitigation commitments and monitoring
+    sources: [epa-nepa]
+    related: ["regulation:endangered-species-act", "regulation:clean-water-act-section-401", "regulation:federal-power-act", "segment:environmental-stewardship", "safety:rehabilitation-and-removal"]
+    last_verified: 2026-12-19
+
+  - slug: hydropower-regulatory-efficiency-act-2013
+    name: Hydropower Regulatory Efficiency Act of 2013
+    category: Hydropower licensing law
+    summary: A 2013 law that amended the Federal Power Act to make it easier to permit small hydropower and conduit hydropower and to explore faster licensing for projects at existing non-powered dams and closed-loop pumped storage.
+    issuing_authority: U.S. Congress (administered by FERC)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "2013"
+    revision_date: null
+    effective_date: null
+    legal_status: "Enacted (Public Law 113-23); its amendments are part of the Federal Power Act. Status as last verified 2026-12-19."
+    official_url: "https://www.congress.gov/bill/113th-congress/house-bill/267"
+    versions:
+      - {label: Enactment, date: "2013", change_summary: "Signed into law in August 2013."}
+    details:
+      scope: "Small hydropower exemptions, qualifying conduit hydropower facilities, preliminary permit terms, and a study of a two-year licensing process for hydropower at non-powered dams and closed-loop pumped storage projects."
+      applicability: "Mainly affects developers of small projects, conduit projects (in pipes, canals and aqueducts) and projects at existing dams. It raised the size limit for small hydropower exemptions to 10 megawatts and excluded qualifying conduit facilities up to 5 megawatts from licensing requirements, subject to FERC procedures."
+      relevant_controls:
+        - FERC qualifying conduit facility notices
+        - Small hydropower exemption applications
+        - Expedited licensing studies for non-powered dams and closed-loop pumped storage
+    sources: [congress-hrea-2013, ferc-hydropower]
+    related: ["BELONGS_TO regulation:federal-power-act", "regulation:americas-water-infrastructure-act-2018", "technology:low-head-and-conduit-hydropower", "technology:closed-loop-pumped-storage", "segment:hydropower", "org:ferc"]
+    last_verified: 2026-12-19
+
+  - slug: americas-water-infrastructure-act-2018
+    name: America's Water Infrastructure Act of 2018
+    category: Water resources law
+    summary: A 2018 federal water resources law covering USACE projects, drinking water system resilience and hydropower licensing, including provisions intended to encourage hydropower at existing non-powered dams and closed-loop pumped storage.
+    issuing_authority: U.S. Congress
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "2018"
+    revision_date: null
+    effective_date: null
+    legal_status: "Enacted (Public Law 115-270). Status as last verified 2026-12-19."
+    official_url: "https://www.congress.gov/bill/115th-congress/senate-bill/3021"
+    versions:
+      - {label: Enactment, date: "2018", change_summary: "Signed into law in October 2018; includes the Water Resources Development Act of 2018."}
+    details:
+      scope: "USACE water resources development, drinking water provisions (including risk and resilience assessments for community water systems) and energy provisions on hydropower licensing."
+      applicability: "Hydropower developers and FERC are affected by its licensing provisions; community water systems that own dams and reservoirs may be affected by its drinking water resilience provisions. Confirm details against the enacted text."
+      relevant_controls:
+        - Expedited licensing processes for qualifying projects at non-powered dams and closed-loop pumped storage
+        - Risk and resilience assessments and emergency response plans for community water systems
+    sources: [congress-awia-2018, ferc-hydropower]
+    related: ["regulation:hydropower-regulatory-efficiency-act-2013", "regulation:wiin-act-2016", "regulation:federal-power-act", "technology:closed-loop-pumped-storage", "segment:pumped-storage", "sector:water-and-wastewater", "org:usace"]
+    last_verified: 2026-12-19
+
+  - slug: epa-ccr-rule
+    name: "EPA Coal Combustion Residuals Rule (40 CFR Part 257, Subpart D)"
+    category: Environmental regulation
+    summary: EPA's 2015 rule setting national requirements for disposal of coal ash from power plants in landfills and surface impoundments, including structural integrity criteria, inspections and emergency action plans for impoundment embankments. It followed the 2008 Kingston coal ash spill.
+    issuing_authority: U.S. Environmental Protection Agency
+    jurisdiction: United States (federal; with approved state permit programmes)
+    doc_type: regulation
+    publication_date: "2015"
+    revision_date: null
+    effective_date: "2015"
+    legal_status: "In force, with multiple later amendments and litigation-driven revisions; status as last verified 2026-12-19 - check EPA's coal ash pages and the current eCFR text."
+    official_url: "https://www.epa.gov/coalash"
+    versions:
+      - {label: 2015 final rule, date: "2015", change_summary: "Established minimum national criteria for CCR landfills and surface impoundments under RCRA Subtitle D."}
+    details:
+      scope: "Location restrictions, design criteria, structural integrity, operating criteria, groundwater monitoring, corrective action, closure and post-closure care, recordkeeping and public notification for CCR units at electric utilities."
+      applicability: "Applies to CCR surface impoundments and landfills at electric utilities and independent power producers. Structural integrity provisions include hazard potential classification, periodic structural stability and safety factor assessments, weekly and annual inspections, and emergency action plans for higher-hazard impoundments."
+      relevant_controls:
+        - Hazard potential classification of impoundments
+        - Periodic structural stability and safety factor assessments
+        - Inspections by qualified persons and engineers
+        - Emergency action plans
+        - Publicly accessible compliance websites
+    sources: [epa-ccr, ecfr-40-257]
+    related: ["facility:coal-combustion-residual-impoundment", "incident:kingston-coal-ash-2008", "safety:hazard-potential-classification", "safety:emergency-action-plans", "segment:mine-tailings-and-industrial-impoundments", "org:epa"]
+    last_verified: 2026-12-19
+
+  - slug: msha-impoundment-standards
+    name: MSHA impoundment and refuse pile standards
+    category: Mine safety regulation
+    summary: Mine Safety and Health Administration standards for water, sediment and slurry impoundments and refuse piles at mines, which require engineered design, plan approval, inspection and reporting. Coal impoundment requirements were strengthened after the 1972 Buffalo Creek disaster.
+    issuing_authority: Mine Safety and Health Administration (U.S. Department of Labor)
+    jurisdiction: United States (federal; mines)
+    doc_type: regulation
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: "In force (Title 30 of the Code of Federal Regulations). Status as last verified 2026-12-19."
+    official_url: "https://www.msha.gov/"
+    versions: []
+    details:
+      scope: "Impoundments and impounding structures and refuse piles at coal mines and at metal and nonmetal mines, including design plans, construction, inspection, instrumentation and hazard reporting."
+      applicability: "Applies to mine operators. Larger or higher-hazard coal mine impoundments require MSHA plan approval and regular inspection by qualified persons; MSHA technical staff review designs."
+      relevant_controls:
+        - Engineered design plans approved by MSHA
+        - Inspections by qualified persons at set intervals
+        - Instrumentation and reporting of potential hazards
+        - Emergency procedures and notification
+    sources: [msha]
+    related: ["facility:mine-tailings-dam", "incident:buffalo-creek-1972", "segment:mine-tailings-and-industrial-impoundments", "safety:routine-and-periodic-inspections", "org:msha"]
+    last_verified: 2026-12-19
+
+  - slug: nerc-cip
+    name: NERC Critical Infrastructure Protection (CIP) Reliability Standards
+    category: Cybersecurity regulation
+    summary: Mandatory cybersecurity and physical security standards for the North American bulk electric system, developed by NERC and approved by FERC under section 215 of the Federal Power Act. Hydropower plants that are part of the bulk electric system must comply.
+    issuing_authority: North American Electric Reliability Corporation (approved by FERC)
+    jurisdiction: United States (federal), Canada and part of Mexico
+    doc_type: regulation
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: "In force and mandatory for registered entities in the United States; individual standards are revised regularly. Status as last verified 2026-12-19."
+    official_url: "https://www.nerc.com/pa/Stand/Pages/ReliabilityStandards.aspx"
+    versions: []
+    details:
+      scope: "Categorisation of BES Cyber Systems by impact (low, medium, high), security management controls, personnel and training, electronic security perimeters, physical security of BES Cyber Systems, system security management, incident reporting and response, recovery plans, configuration change management, information protection and supply chain risk management."
+      applicability: "Applies to registered entities such as generator owners and operators. Many hydropower generating units fall in the low-impact category; obligations depend on how a facility is categorised. Spillway and dam safety systems are not automatically in scope. Standards are summarised here, not reproduced."
+      relevant_controls:
+        - Asset identification and impact categorisation
+        - Electronic access controls and security perimeters
+        - Cyber security incident response and recovery plans
+        - Security awareness and personnel risk assessment
+        - Supply chain risk management
+    sources: [nerc-cip, uscode-fpa]
+    related: ["regulation:nist-csf-2", "regulation:isa-iec-62443", "control:asset-inventory", "control:incident-response-planning", "control:vendor-and-supply-chain-risk", "org:nerc", "org:ferc", "sector:energy"]
+    last_verified: 2026-12-19
+
+  - slug: nist-csf-2
+    name: NIST Cybersecurity Framework 2.0
+    category: Cybersecurity framework
+    summary: A voluntary framework from NIST that helps any organisation understand, assess, prioritise and communicate cybersecurity risk, organised around six functions - Govern, Identify, Protect, Detect, Respond and Recover.
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: United States (voluntary; used internationally)
+    doc_type: voluntary_standard
+    publication_date: "2014"
+    revision_date: "2024-02-26"
+    effective_date: null
+    legal_status: "Voluntary. Version 2.0 is current; status as last verified 2026-12-19."
+    official_url: "https://www.nist.gov/cyberframework"
+    versions:
+      - {label: Version 1.0, date: "2014", change_summary: "Original Framework for Improving Critical Infrastructure Cybersecurity."}
+      - {label: Version 1.1, date: "2018", change_summary: "Added supply chain risk management and refined identity and access management and self-assessment."}
+      - {label: Version 2.0, date: "2024-02-26", change_summary: "Broadened the scope to all organisations, added the Govern function and expanded implementation resources."}
+    details:
+      scope: "Outcome-based cybersecurity risk management across IT and operational technology, with organisational profiles and tiers."
+      applicability: "Usable by any dam owner or operator regardless of size. Often used as the organising structure for cybersecurity programmes and to map other requirements, such as the CISA CPGs and NERC CIP."
+      relevant_controls:
+        - Governance, roles and risk strategy
+        - Asset management and risk assessment
+        - Identity management, access control and data protection
+        - Continuous monitoring and anomaly detection
+        - Incident response and recovery planning
+    sources: [nist-csf-2]
+    related: ["regulation:cisa-cpg", "regulation:nist-sp-800-82r3", "regulation:isa-iec-62443", "control:asset-inventory", "control:incident-response-planning", "control:backup-and-recovery"]
+    last_verified: 2026-12-19
+
+  - slug: nist-sp-800-82r3
+    name: "NIST SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security"
+    category: Cybersecurity guidance
+    summary: NIST's guide to securing operational technology - the control systems that monitor and operate physical processes, such as gate controls, SCADA and turbine controls at dams - while keeping safety and reliability first.
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: United States (voluntary guidance)
+    doc_type: guidance
+    publication_date: "2011"
+    revision_date: "2023-09"
+    effective_date: null
+    legal_status: "Active guidance. Revision 3 (September 2023) is current; status as last verified 2026-12-19."
+    official_url: "https://csrc.nist.gov/pubs/sp/800/82/r3/final"
+    versions:
+      - {label: Original publication, date: "2011", change_summary: "Guide to Industrial Control Systems (ICS) Security."}
+      - {label: Revision 2, date: "2015", change_summary: "Updated ICS threats, vulnerabilities and an ICS overlay of security controls."}
+      - {label: Revision 3, date: "2023-09", change_summary: "Broadened scope from ICS to OT, aligned with the Cybersecurity Framework and updated the OT overlay."}
+    details:
+      scope: "OT architectures, threats and vulnerabilities, risk management, security programme development, and recommended security architecture and controls for OT environments."
+      applicability: "Relevant to dam owners operating SCADA, PLCs, remote telemetry and hydropower controls. Voluntary, and designed to be tailored to the safety and availability needs of each system."
+      relevant_controls:
+        - Network segmentation and defence-in-depth architecture
+        - Secure remote access
+        - OT-aware monitoring and logging
+        - Patch and vulnerability management that respects operational constraints
+        - Manual operation and safety system independence
+    sources: [nist-sp-800-82r3]
+    related: ["regulation:nist-csf-2", "regulation:isa-iec-62443", "control:network-segmentation", "control:secure-remote-access", "control:manual-operation-fallback", "technology:scada-systems"]
+    last_verified: 2026-12-19
+
+  - slug: isa-iec-62443
+    name: ISA/IEC 62443 series
+    category: Cybersecurity standard
+    summary: An international series of consensus standards for the security of industrial automation and control systems, addressing asset owners, system integrators and product suppliers through concepts such as zones and conduits and security levels.
+    issuing_authority: International Society of Automation / International Electrotechnical Commission
+    jurisdiction: International (voluntary)
+    doc_type: voluntary_standard
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: "Voluntary consensus standards; individual parts are published and revised separately. Status as last verified 2026-12-19. Copyrighted - summarised here only."
+    official_url: "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards"
+    versions: []
+    details:
+      scope: "General concepts; policies and procedures for asset owners and service providers; system-level security requirements and risk assessment; and component and secure product development requirements."
+      applicability: "Useful for dam owners when designing control system architectures, writing procurement requirements, and evaluating integrators and products. Certification schemes exist for some parts."
+      relevant_controls:
+        - Zone and conduit architecture
+        - Target security levels based on risk assessment
+        - Secure development lifecycle requirements for suppliers
+        - Security programme requirements for service providers
+    sources: [isa-62443]
+    related: ["regulation:nist-sp-800-82r3", "regulation:nist-csf-2", "control:network-segmentation", "control:secure-procurement", "control:vendor-and-supply-chain-risk", "category:automation-and-ot-vendors"]
+    last_verified: 2026-12-19
+
+  - slug: cisa-cpg
+    name: CISA Cross-Sector Cybersecurity Performance Goals (CPGs)
+    category: Cybersecurity guidance
+    summary: A prioritised set of baseline cybersecurity practices from CISA that critical infrastructure owners of any size, including small dam owners, can use to reduce the most common and impactful risks.
+    issuing_authority: Cybersecurity and Infrastructure Security Agency
+    jurisdiction: United States (voluntary)
+    doc_type: guidance
+    publication_date: "2022"
+    revision_date: "2023"
+    effective_date: null
+    legal_status: "Voluntary. First released in 2022 and updated in 2023 to align with the NIST CSF; status as last verified 2026-12-19 - check CISA for the latest version."
+    official_url: "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals"
+    versions:
+      - {label: Initial release, date: "2022", change_summary: "Published a common baseline of IT and OT cybersecurity practices."}
+      - {label: 2023 update, date: "2023", change_summary: "Reorganised the goals to align with the NIST Cybersecurity Framework functions."}
+    details:
+      scope: "Baseline practices such as asset inventory, multi-factor authentication, changing default passwords, log collection, separation of IT and OT networks, incident reporting and response plans, and backups."
+      applicability: "Intended as a starting point for organisations with limited resources and as a common reference across all 16 critical infrastructure sectors."
+      relevant_controls:
+        - Asset inventory
+        - Multi-factor authentication
+        - Elimination of default credentials
+        - Network segmentation between IT and OT
+        - Incident response planning and tested backups
+    sources: [cisa-cpg]
+    related: ["regulation:nist-csf-2", "control:asset-inventory", "control:multi-factor-authentication", "control:default-credential-elimination", "control:network-segmentation", "control:backup-and-recovery", "org:cisa"]
+    last_verified: 2026-12-19
+
+  - slug: iso-22301
+    name: "ISO 22301, Business continuity management systems"
+    category: Resilience standard
+    summary: The international standard for business continuity management systems, which helps organisations prepare for, respond to and recover from disruptions so that critical services - such as water supply, power generation or flood control operations - can continue.
+    issuing_authority: International Organization for Standardization
+    jurisdiction: International (voluntary)
+    doc_type: voluntary_standard
+    publication_date: "2012"
+    revision_date: "2019"
+    effective_date: null
+    legal_status: "Voluntary; the 2019 edition is current as far as verified. Status as last verified 2026-12-19. Copyrighted - summarised here only."
+    official_url: "https://www.iso.org/standard/75106.html"
+    versions:
+      - {label: First edition, date: "2012", change_summary: "Original business continuity management system requirements."}
+      - {label: Second edition, date: "2019", change_summary: "Revised and clarified requirements."}
+    details:
+      scope: "Requirements for establishing, implementing, maintaining and improving a business continuity management system, including business impact analysis, risk assessment, continuity strategies, plans, exercises and review."
+      applicability: "Voluntary and certifiable. Useful for dam owners and utilities that must keep operations, monitoring and emergency communications going through cyber incidents, floods, pandemics or supply disruptions."
+      relevant_controls:
+        - Business impact analysis
+        - Continuity strategies and plans
+        - Exercises and testing
+        - Management review and continual improvement
+    sources: [iso-22301]
+    related: ["guidance:business-continuity", "guidance:recovery-planning", "control:backup-and-recovery", "control:tabletop-and-joint-exercises", "control:manual-operation-fallback"]
+    last_verified: 2026-12-19
+
+  - slug: best-practices-risk-analysis
+    name: Best Practices in Dam and Levee Safety Risk Analysis
+    category: Federal technical guidance
+    summary: A joint Bureau of Reclamation and U.S. Army Corps of Engineers reference on how to estimate the risks posed by dams and levees - the likelihood of failure under different loads and the consequences - to support risk-informed decisions.
+    issuing_authority: Bureau of Reclamation and U.S. Army Corps of Engineers
+    jurisdiction: United States (federal agencies; widely referenced)
+    doc_type: guidance
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: "Active guidance, updated periodically by the two agencies. Status as last verified 2026-12-19."
+    official_url: "https://www.usbr.gov/damsafety/risk/methodology.html"
+    versions: []
+    details:
+      scope: "Risk analysis concepts and methods: potential failure mode identification, loading (hydrologic, seismic, normal operations), event trees, expert elicitation, consequence estimation, uncertainty and the presentation of risk estimates against tolerable risk guidelines."
+      applicability: "Used by Reclamation and USACE for their own dams and levees, and by FERC, states and consultants as a technical reference. It informs but does not replace engineering judgement."
+      relevant_controls:
+        - Potential failure mode analysis
+        - Probabilistic estimation of failure likelihood
+        - Consequence (loss of life and economic) estimation
+        - Comparison with tolerable risk guidelines
+        - Documentation of uncertainty and assumptions
+    sources: [usbr-risk, usace-dam-safety, usbr-dam-safety]
+    related: ["regulation:usace-er-1110-2-1156", "regulation:reclamation-safety-of-dams-act", "safety:risk-informed-decision-making", "safety:potential-failure-mode-analysis", "concept:risk-informed-decision", "org:usbr", "org:usace"]
+    last_verified: 2026-12-19

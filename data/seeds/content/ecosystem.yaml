@@ -1,0 +1,243 @@
+# Industry ecosystem of the U.S. Dams Sector: the kinds of organisations that own, regulate, design, build, equip,
+# operate, insure, study and advocate for dams, levees and hydropower projects.
+# Crosswalk codes and titles come only from data/seeds/taxonomy.yaml (NAICS 2022). A crosswalk entry means
+# "organisations doing this activity are often classified here"; the listed NAICS industries also serve many
+# customers outside the Dams Sector, so their statistics must never be read as dam-only totals. Government
+# owners are not classified by NAICS industry in most business statistics (for example County Business Patterns
+# excludes most government), so several categories deliberately have no crosswalk.
+table: industry_categories
+items:
+  - slug: federal-owners-operators
+    name: Federal owners and operators
+    category: Owners and operators
+    summary: Federal agencies and federally owned corporations that own and run dams, locks, levees and hydropower plants, such as the U.S. Army Corps of Engineers, the Bureau of Reclamation and the Tennessee Valley Authority.
+    details:
+      role: "Federal owners operate many of the country's largest and most consequential multipurpose dams - for flood risk management, navigation, irrigation and municipal water supply, hydropower and recreation. They also set much of the technical practice the rest of the sector follows, such as risk-informed dam safety methods and design standards."
+      examples: [U.S. Army Corps of Engineers civil works districts, Bureau of Reclamation regions and area offices, Tennessee Valley Authority, USDA-assisted watershed projects (through local sponsors), Federal land management agencies that own smaller dams]
+      relationship_to_dams_sector: "Core owners in the sector. Federal dams are regulated by their own agencies' dam safety programmes under federal guidelines rather than by states or FERC. Federal employment is not counted in County Business Patterns, and federal hydropower plants appear in EIA generation data rather than in business establishment counts."
+    crosswalk:
+      - {system: NAICS2022, code: "221111", title: Hydroelectric Power Generation, note: "Federal hydropower plants are reported in EIA energy statistics; federal agencies themselves are generally outside the business statistics that use NAICS."}
+    sources: [usace-dam-safety, usbr-dam-safety, tva, usace-nid, census-naics]
+    related: ["org:usace", "org:usbr", "org:tva", "org:usda-nrcs", "category:power-marketing-and-grid", "segment:flood-risk-reduction", "segment:navigation", "sector:dams"]
+    last_verified: 2026-12-19
+
+  - slug: state-and-local-owners
+    name: State and local owners
+    category: Owners and operators
+    summary: States, counties, cities, water districts, irrigation districts, public utilities and other public bodies that own dams for water supply, flood control, recreation, power and other purposes.
+    details:
+      role: "Public non-federal owners hold a large share of the nation's dams, from big municipal water supply reservoirs and public power projects to small park and flood control dams. They fund operation, maintenance and rehabilitation from local budgets, rates and grants."
+      examples: [Municipal water utilities, Irrigation and water conservation districts, Flood control districts, County and city parks departments, Public power utilities and state power authorities, State fish and wildlife and natural resources agencies]
+      relationship_to_dams_sector: "Core owners. Most are regulated by state dam safety programmes, or by FERC where they own licensed hydropower. Public water utilities also belong to the Water and Wastewater Systems Sector, and public power utilities to the Energy Sector."
+    crosswalk:
+      - {system: NAICS2022, code: "221310", title: Water Supply and Irrigation Systems, note: "Water supply and irrigation systems, including those that operate reservoirs; most establishments are not dam owners."}
+      - {system: NAICS2022, code: "221111", title: Hydroelectric Power Generation, note: "Public power utilities that own hydropower plants."}
+    sources: [usace-nid, census-naics, asdso]
+    related: ["org:state-dam-safety-programs", "segment:water-supply-and-irrigation", "segment:recreation", "facility:water-supply-reservoir", "sector:water-and-wastewater", "industry:221310"]
+    last_verified: 2026-12-19
+
+  - slug: private-owners
+    name: Private owners
+    category: Owners and operators
+    summary: Individuals, farms, homeowners' associations, companies and other private entities that own dams. Private owners hold a large share of the dams listed in the National Inventory of Dams, many of them small.
+    details:
+      role: "Private dams range from farm ponds and lake community dams to industrial impoundments and investor-owned hydropower. Owners are legally responsible for the safety of their dams but often have limited technical and financial resources, which is a long-standing concern of state dam safety programmes."
+      examples: [Farm and ranch owners, Lake and homeowners' associations, Private recreational and camp owners, Industrial and mining companies with impoundments, Investor-owned utilities and independent power producers]
+      relationship_to_dams_sector: "Core owners. Most private dams are regulated by states; privately owned hydropower is licensed by FERC; mine and coal ash impoundments fall under MSHA and EPA rules. There is no single NAICS industry for dam ownership - owners are classified by their main business."
+    crosswalk: []
+    sources: [usace-nid, asdso, fema-dam-safety]
+    related: ["facility:farm-pond-dam", "facility:mine-tailings-dam", "safety:owner-responsibilities", "regulation:state-dam-safety-laws", "org:state-dam-safety-programs", "category:hydropower-producers"]
+    last_verified: 2026-12-19
+
+  - slug: hydropower-producers
+    name: Hydropower producers
+    category: Owners and operators
+    summary: Federal agencies, public utilities, investor-owned utilities and independent power producers that generate electricity from dams, run-of-river plants, conduits and pumped storage.
+    details:
+      role: "Hydropower producers turn the energy of falling water into electricity and provide flexible, fast-responding generation and storage that helps balance the grid. Many operate dams that also serve other purposes such as water supply and recreation, under licence conditions that protect fish, flows and public access."
+      examples: [Federal hydropower operators, Public power and municipal utilities, Investor-owned electric utilities, Independent power producers, Pumped storage developers and operators, Small hydro and conduit hydropower developers]
+      relationship_to_dams_sector: "A major segment of the sector and a direct link to the Energy Sector. Only a minority of U.S. dams have power plants; most dams serve other purposes. Non-federal producers are licensed by FERC and many are subject to NERC reliability standards."
+    crosswalk:
+      - {system: NAICS2022, code: "221111", title: Hydroelectric Power Generation, note: "Establishments primarily generating electricity from hydropower; pumped storage plants are included here."}
+      - {system: NAICS2022, code: "22111", title: Electric Power Generation, note: "Parent industry group; includes all generation technologies."}
+    sources: [census-naics, eia-hydropower-explained, ferc-hydropower, doe-wpto]
+    related: ["segment:hydropower", "segment:pumped-storage", "facility:storage-hydropower", "facility:run-of-river-hydropower", "org:nha", "regulation:federal-power-act", "sector:energy", "industry:221111"]
+    last_verified: 2026-12-19
+
+  - slug: regulators-and-safety-agencies
+    name: Regulators and safety agencies
+    category: Government and oversight
+    summary: Federal and state agencies that set and enforce dam safety, hydropower, environmental, mine safety and cybersecurity requirements, or that lead national programmes supporting them.
+    details:
+      role: "Regulators review designs, issue permits and licences, inspect dams, require emergency action plans and take enforcement action. Supporting agencies fund state programmes, publish guidelines, and share security information with owners."
+      examples: [State dam safety programmes, Federal Energy Regulatory Commission, Federal Emergency Management Agency (National Dam Safety Program), Mine Safety and Health Administration, U.S. Environmental Protection Agency, Cybersecurity and Infrastructure Security Agency (Sector Risk Management Agency)]
+      relationship_to_dams_sector: "Oversight layer of the sector. State dam safety offices are often classified with government administration of water resource programmes; federal regulators are outside business statistics."
+    crosswalk:
+      - {system: NAICS2022, code: "924110", title: Administration of Air and Water Resource and Solid Waste Management Programs, note: "Government establishments administering water resource programmes, the usual classification of state dam safety and water resource agencies; covers far more than dam safety."}
+    sources: [asdso, ferc-dam-safety, fema-dam-safety, cisa-dams-sector, census-naics]
+    related: ["org:state-dam-safety-programs", "org:ferc", "org:fema", "org:msha", "org:cisa", "regulation:state-dam-safety-laws", "regulation:ferc-part-12", "industry:924110"]
+    last_verified: 2026-12-19
+
+  - slug: engineering-and-design
+    name: Engineering and design
+    category: Engineering and construction services
+    summary: Consulting engineering firms and in-house engineering groups that investigate, design, analyse, inspect and rehabilitate dams, spillways, levees and hydropower plants.
+    details:
+      role: "Engineers carry out the technical work of dam safety: site investigations, hydrologic and hydraulic analysis, stability and seismic analysis, dam breach and inundation mapping, potential failure mode analysis, risk analysis, design of modifications and removals, and construction oversight. Independent consultants also perform regulatory inspections, such as FERC Part 12 reviews."
+      examples: [Consulting civil and geotechnical engineering firms, Federal agency engineering centres, Independent consultants and review boards, Hydraulic modelling laboratories, Surveying and mapping firms]
+      relationship_to_dams_sector: "Essential service provider. Engineering firms serve all kinds of infrastructure; only part of their work is on dams, so Engineering Services statistics cannot be read as dam-specific."
+    crosswalk:
+      - {system: NAICS2022, code: "541330", title: Engineering Services, note: "Covers all engineering services; dam work is a small share."}
+    sources: [census-naics, ferc-engineering-guidelines, usbr-design-standards]
+    related: ["org:asce", "org:ussd", "regulation:ferc-engineering-guidelines", "safety:potential-failure-mode-analysis", "safety:independent-safety-reviews", "industry:541330"]
+    last_verified: 2026-12-19
+
+  - slug: heavy-civil-construction
+    name: Heavy civil construction
+    category: Engineering and construction services
+    summary: Contractors that build, repair, modify and remove dams, spillways, locks, levees and powerhouses - earthmoving, concrete, foundation treatment, tunnelling and marine construction.
+    details:
+      role: "Construction contractors turn designs into structures and carry out rehabilitation projects such as spillway replacement, embankment raising, seepage cutoff walls, grouting and dam removal, often while the reservoir remains in service and under strict safety and environmental controls."
+      examples: [Heavy civil general contractors, Specialty foundation and grouting contractors, Concrete and roller-compacted concrete placement contractors, Dredging and marine contractors, Demolition and river restoration contractors]
+      relationship_to_dams_sector: "Key supplier during construction and rehabilitation. NAICS classifies dam construction within Other Heavy and Civil Engineering Construction, which also includes many non-dam projects."
+    crosswalk:
+      - {system: NAICS2022, code: "237990", title: Other Heavy and Civil Engineering Construction, note: "Includes dam, levee, lock and waterway construction alongside other civil works."}
+      - {system: NAICS2022, code: "237", title: Heavy and Civil Engineering Construction, note: "Parent subsector; includes utility, highway and other civil construction."}
+    sources: [census-naics, usace-publications]
+    related: ["material:conventional-concrete", "material:roller-compacted-concrete-material", "material:earthfill", "safety:rehabilitation-and-removal", "concept:cofferdam", "industry:237990"]
+    last_verified: 2026-12-19
+
+  - slug: turbine-and-generator-manufacturing
+    name: Turbine and generator manufacturing
+    category: Equipment and technology suppliers
+    summary: Manufacturers and service providers that design, build, refurbish and maintain hydraulic turbines, generators, governors, excitation systems and other powerhouse equipment.
+    details:
+      role: "Turbine-generator units are the heart of a hydropower plant. Manufacturers supply new units and, increasingly, rehabilitation and upgrades of ageing units, which can improve efficiency, flexibility and fish survival. Long lead times for large custom equipment make supply chains a resilience concern."
+      examples: [Hydraulic turbine manufacturers (Francis, Kaplan, Pelton and others), Generator and motor-generator manufacturers, Governor and excitation system suppliers, Unit rehabilitation and repair shops, Fish-friendly turbine developers]
+      relationship_to_dams_sector: "Equipment supplier to the hydropower segment. The NAICS industries also cover steam, gas and wind turbines and general generators, so their statistics are not hydropower-specific."
+    crosswalk:
+      - {system: NAICS2022, code: "333611", title: Turbine and Turbine Generator Set Units Manufacturing, note: "Includes hydraulic turbines alongside steam, gas and wind turbines."}
+      - {system: NAICS2022, code: "335312", title: Motor and Generator Manufacturing, note: "Generators and motors, other than turbine generator sets; used across many industries."}
+    sources: [census-naics, doe-wpto]
+    related: ["concept:francis-turbine", "concept:kaplan-turbine", "concept:pelton-wheel", "technology:turbine-governor-control", "technology:fish-friendly-turbines", "guidance:spare-parts-and-supply-chain", "industry:333611", "industry:335312"]
+    last_verified: 2026-12-19
+
+  - slug: gates-and-hydromechanical-equipment
+    name: Gates and hydromechanical equipment
+    category: Equipment and technology suppliers
+    summary: Fabricators and suppliers of spillway gates, outlet valves, stoplogs, trash racks, hoists and other steel and mechanical equipment that control the flow of water through a dam.
+    details:
+      role: "Gates and valves are how operators release water safely during floods and routine operations. Their reliability - including power supply, hoists and controls - is central to dam safety, and many are decades old and need inspection, testing, rehabilitation or replacement."
+      examples: [Gate and valve fabricators, Hoist and crane suppliers, Trash rack and intake screen fabricators, Coating and corrosion protection contractors, Mechanical inspection and testing services]
+      relationship_to_dams_sector: "Specialised equipment supplier. These firms are usually classified under general metal fabrication or machinery industries that are not in this platform's taxonomy, so no crosswalk is given."
+    crosswalk: []
+    sources: [usbr-design-standards, ferc-engineering-guidelines]
+    related: ["concept:radial-gate", "concept:crest-gate", "concept:outlet-works", "technology:gate-control-systems", "material:structural-steel", "safety:operations-and-maintenance"]
+    last_verified: 2026-12-19
+
+  - slug: instrumentation-and-monitoring
+    name: Instrumentation and monitoring
+    category: Equipment and technology suppliers
+    summary: Makers and service providers of the sensors, data loggers, survey systems and software that measure how a dam is performing - water levels, seepage, pore pressure, movement, settlement and seismic response.
+    details:
+      role: "Monitoring data let engineers see whether a dam is behaving as expected and spot developing problems early. Suppliers provide piezometers, weirs, inclinometers, survey monuments, accelerometers, automated data acquisition, and analysis and visualisation software, alongside newer remote sensing and drone inspection services."
+      examples: [Geotechnical and structural instrument manufacturers, Automated data acquisition system suppliers, Survey and remote sensing service providers, Drone and robotic inspection services, Monitoring data management software providers]
+      relationship_to_dams_sector: "Supplier of safety-critical data. The process instruments NAICS industry covers sensors for all industries; dam monitoring is a small specialised niche."
+    crosswalk:
+      - {system: NAICS2022, code: "334513", title: "Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial Process Variables", note: "Includes level, flow and pressure instruments used at dams among many other industries."}
+    sources: [census-naics, ferc-engineering-guidelines, usbr-design-standards]
+    related: ["technology:automated-dam-monitoring", "technology:geotechnical-instrumentation", "technology:structural-health-monitoring", "concept:piezometer", "concept:inclinometer", "safety:performance-monitoring", "industry:334513"]
+    last_verified: 2026-12-19
+
+  - slug: automation-and-ot-vendors
+    name: Automation and OT vendors
+    category: Equipment and technology suppliers
+    summary: Suppliers and integrators of the control systems that operate dams and powerhouses - SCADA, programmable logic controllers, remote terminal units, operator interfaces, historians and industrial networks.
+    details:
+      role: "Control systems allow gates, turbines and pumps to be monitored and operated locally or remotely. Vendors and system integrators design, install, support and update these systems. Their products, remote support practices and update processes directly affect the cybersecurity and reliability of dam operations."
+      examples: [Industrial control system manufacturers, Control system integrators, Industrial networking suppliers, OT cybersecurity service providers, Remote support and managed service providers]
+      relationship_to_dams_sector: "Technology supplier with a defensive cybersecurity dimension. Asset owners use secure procurement, supplier risk management and standards such as ISA/IEC 62443 to set expectations. Control equipment makers are partly captured by the process instruments NAICS industry, which is broader than dams."
+    crosswalk:
+      - {system: NAICS2022, code: "334513", title: "Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial Process Variables", note: "Includes process controllers; many automation and software firms are classified elsewhere."}
+    sources: [census-naics, isa-62443, nist-sp-800-82r3, cisa-ics]
+    related: ["technology:scada-systems", "technology:plc-controllers", "technology:rtu-telemetry", "control:secure-procurement", "control:vendor-and-supply-chain-risk", "regulation:isa-iec-62443", "threat:supply-chain-compromise"]
+    last_verified: 2026-12-19
+
+  - slug: power-marketing-and-grid
+    name: Power marketing and grid
+    category: Energy system
+    summary: The federal power marketing administrations, transmission owners, grid operators and reliability organisations that sell, deliver and coordinate electricity generated at dams.
+    details:
+      role: "Power from federal dams is sold by the power marketing administrations, mainly to public power utilities and cooperatives. Grid operators schedule hydropower and pumped storage to follow demand and support reliability, and NERC sets reliability and cybersecurity standards for the bulk power system."
+      examples: [Federal power marketing administrations, Transmission owners and operators, Regional transmission organisations and balancing authorities, Electric reliability organisation and regional entities, Public power and cooperative purchasers]
+      relationship_to_dams_sector: "Links the Dams Sector to the Energy Sector. Hydropower dispatch decisions interact with reservoir operations for flood control, water supply and environmental flows."
+    crosswalk:
+      - {system: NAICS2022, code: "2211", title: "Electric Power Generation, Transmission and Distribution", note: "Covers all electric utilities, not only those linked to dams."}
+    sources: [doe-pmas, nerc-cip, eia-hydropower-explained, census-naics]
+    related: ["org:bpa", "org:wapa", "org:swpa", "org:sepa", "org:nerc", "regulation:nerc-cip", "sector:energy", "industry:2211"]
+    last_verified: 2026-12-19
+
+  - slug: emergency-management
+    name: Emergency management
+    category: Government and oversight
+    summary: Local, state, tribal and federal emergency management agencies, first responders and warning services that plan for, warn about and respond to dam and levee emergencies and floods.
+    details:
+      role: "Emergency managers work with dam owners on emergency action plans, warning and evacuation, and exercises. During an event they activate public warnings, evacuate threatened areas and coordinate response resources; the National Weather Service issues flood warnings."
+      examples: [County and city emergency management offices, State emergency management agencies, Federal Emergency Management Agency, National Weather Service forecast offices and River Forecast Centers, Fire, police and search and rescue services]
+      relationship_to_dams_sector: "Partner in protecting downstream communities and a link to the Emergency Services Sector. Government emergency management is not classified within the business industries of this taxonomy."
+    crosswalk: []
+    sources: [fema-dam-safety, fema-nims, noaa-nws, fema-dam-safety-publications]
+    related: ["org:fema", "org:noaa", "safety:emergency-action-plans", "guidance:warning-and-notification", "guidance:evacuation-coordination", "regulation:fema-p64-emergency-action-planning", "sector:emergency-services"]
+    last_verified: 2026-12-19
+
+  - slug: research-and-academia
+    name: Research and academia
+    category: Knowledge and workforce
+    summary: Universities, national laboratories, federal research centres and non-profit institutes that advance dam engineering, hydrology, hydropower technology, river science and infrastructure cybersecurity, and train the next generation of engineers.
+    details:
+      role: "Research produces the methods and data the sector relies on - from risk analysis and flood hydrology to fish passage, sediment management and new hydropower technologies - and educates the engineers, scientists and operators who staff dam safety programmes."
+      examples: [University civil engineering and water resources departments, DOE national laboratories, Federal research centres such as USACE and Reclamation laboratories, USGS science centres, Non-profit utility research institutes, Dam performance and failure archives]
+      relationship_to_dams_sector: "Knowledge base of the sector. Publications on dams can be tracked through open scholarly indexes such as OpenAlex."
+    crosswalk: []
+    sources: [doe-wpto, ornl-hydrosource, usgs-water, npdp, openalex]
+    related: ["org:ornl", "org:pnnl", "org:usgs", "org:epri", "org:npdp-stanford", "org:hydro-research-foundation", "guidance:workforce-development"]
+    last_verified: 2026-12-19
+
+  - slug: professional-associations
+    name: Professional associations
+    category: Knowledge and workforce
+    summary: National and international societies and trade associations that connect dam safety officials, engineers, owners and industry, and provide training, technical guidance, conferences and advocacy.
+    details:
+      role: "Associations share lessons learned, develop technical guidance, train practitioners, represent their members in policy discussions and raise public awareness of dam and hydropower issues."
+      examples: [Association of State Dam Safety Officials, United States Society on Dams, International Commission on Large Dams, National Hydropower Association, International Hydropower Association, American Society of Civil Engineers]
+      relationship_to_dams_sector: "Community and knowledge-sharing layer. Associations are membership organisations rather than an industry measured in this taxonomy."
+    crosswalk: []
+    sources: [asdso, ussd, icold, nha, iha, asce-infrastructure]
+    related: ["org:asdso", "org:ussd", "org:icold", "org:nha", "org:iha", "org:asce"]
+    last_verified: 2026-12-19
+
+  - slug: insurance-and-finance
+    name: Insurance and finance
+    category: Financial services
+    summary: Insurers, public finance bodies, lenders and grant programmes that pay for dam construction, rehabilitation and removal, and that transfer or price flood and liability risk.
+    details:
+      role: "Rehabilitating ageing dams is expensive, and many owners rely on public grants, loans, bonds or rate revenue. Insurance covers property and liability risks for some owners and downstream properties; flood insurance and floodplain management shape how communities live below dams and behind levees."
+      examples: [Federal and state grant programmes for dam rehabilitation, State revolving and infrastructure loan programmes, Municipal bond issuers and investors, Property and liability insurers, Flood insurance programmes]
+      relationship_to_dams_sector: "Financial enabler and a link to the Financial Services Sector. Not represented in this platform's industry taxonomy, so no crosswalk is given."
+    crosswalk: []
+    sources: [fema-hhpd, fema-dam-safety]
+    related: ["regulation:hhpd-grant-program", "guidance:asset-management", "guidance:aging-infrastructure", "safety:rehabilitation-and-removal", "sector:financial-services"]
+    last_verified: 2026-12-19
+
+  - slug: environmental-and-river-organizations
+    name: Environmental and river organisations
+    category: Environment and communities
+    summary: Resource agencies, tribes, watershed groups and conservation organisations that work on the environmental effects of dams - fish passage, flows, water quality, habitat and, in some cases, dam removal.
+    details:
+      role: "These organisations take part in hydropower licensing and environmental review, recommend or require protection measures, fund and carry out fish passage and river restoration, and study how rivers respond to dams and their removal."
+      examples: [Federal and state fish and wildlife agencies, Tribal natural resource departments, Watershed councils and river conservation groups, River restoration practitioners, Water quality agencies]
+      relationship_to_dams_sector: "Stakeholders in how dams are operated, relicensed, modified or removed. They are mostly public agencies and non-profits outside this platform's industry taxonomy."
+    crosswalk: []
+    sources: [usfws-fish-passage, noaa-fisheries, usgs-dam-removal, epa-cwa-401]
+    related: ["org:usfws", "org:noaa-fisheries", "segment:environmental-stewardship", "regulation:endangered-species-act", "regulation:clean-water-act-section-401", "concept:fish-ladder"]
+    last_verified: 2026-12-19

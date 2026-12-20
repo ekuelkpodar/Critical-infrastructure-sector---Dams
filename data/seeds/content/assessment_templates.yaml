@@ -1,0 +1,102 @@
+table: assessment_templates
+items:
+  - slug: dams-ot-security-maturity
+    name: Dam and hydropower OT security and resilience self-assessment
+    category: Self-assessment
+    summary: A voluntary, private, educational self-assessment for dam and hydropower owners and operators across twelve domains, from governance and asset inventory to manual operation, emergency action plan coordination and physical protection of control rooms. It is a platform-specific learning tool - not a NIST certification, an audit or a regulatory compliance determination.
+    sources: [nist-csf-2, nist-sp-800-82r3, cisa-cpg, fema-dam-safety-publications, applied-insight-editorial]
+    last_verified: 2026-12-19
+    details:
+      disclaimer: "This maturity model is specific to the Dams Intelligence Atlas and is for education and internal discussion only. It is not an official NIST, CISA, FERC, FEMA, USACE or NERC assessment, does not certify anything and does not determine legal or regulatory compliance. Do not enter sensitive operational details: a level and a short non-sensitive note are all that is needed."
+      scale:
+        - "0 :: Not assessed :: The practice has not been reviewed yet."
+        - "1 :: Initial :: Performed ad hoc, depends on individuals, largely undocumented."
+        - "2 :: Developing :: Partly in place; documented in some areas; inconsistent."
+        - "3 :: Defined :: Documented, approved and applied consistently across the organisation."
+        - "4 :: Managed :: Measured, reviewed on a schedule and corrected when it drifts."
+        - "5 :: Continuously improving :: Lessons, exercises and metrics routinely drive improvement."
+      domains:
+        - key: governance
+          name: Governance
+          practices:
+            - {key: gov-1, text: "Senior leadership has assigned accountability for cybersecurity of dam, hydropower and monitoring systems alongside dam safety responsibilities.", evidence: "Named accountable executive; charter or policy approval record"}
+            - {key: gov-2, text: "Security policies cover enterprise IT and operational technology, including remote and unstaffed sites, and are reviewed on a schedule.", evidence: "Current policy set with review dates"}
+            - {key: gov-3, text: "Cyber risk is assessed and reported alongside dam safety, public safety and business risk.", evidence: "Risk register entries; leadership reporting"}
+            - {key: gov-4, text: "Applicable obligations (for example grid reliability standards, licence conditions and state requirements) are identified and tracked.", evidence: "Obligations register with owners"}
+        - key: asset-management
+          name: Asset inventory
+          practices:
+            - {key: am-1, text: "An authorised inventory of control, monitoring, telemetry and network assets, including remote sites and vendor-installed equipment, is maintained.", evidence: "Inventory with owners and last-reviewed dates"}
+            - {key: am-2, text: "Every critical asset, such as gate control, unit control and dam safety monitoring, has a named owner and a criticality rating.", evidence: "Ownership and criticality fields populated"}
+            - {key: am-3, text: "Technology lifecycle, including unsupported systems, is planned and risk-accepted where needed.", evidence: "Lifecycle plan; documented risk acceptances"}
+            - {key: am-4, text: "Configuration baselines exist for logic, settings and alarm thresholds, and changes are recorded.", evidence: "Baseline documents; change records"}
+        - key: identity-security
+          name: Identity and access
+          practices:
+            - {key: id-1, text: "Multifactor authentication protects remote access, email, notification platforms and privileged accounts.", evidence: "Access policy; configuration review record"}
+            - {key: id-2, text: "Access follows least privilege and is removed promptly when staff or vendors change roles or finish work.", evidence: "Joiner-mover-leaver procedure; sample checks"}
+            - {key: id-3, text: "Privileged, shared and default accounts on control and monitoring equipment are inventoried, controlled and monitored.", evidence: "Privileged account list; review record"}
+            - {key: id-4, text: "Operators retain controlled emergency (break-glass) access so that authentication can never block urgent operation.", evidence: "Emergency access procedure; test record"}
+        - key: network-protection
+          name: Network segmentation and remote access
+          practices:
+            - {key: net-1, text: "Business IT and control networks are separated, with controlled and documented connections through a demilitarised zone.", evidence: "Approved architecture description; conduit list"}
+            - {key: net-2, text: "Control networks are segmented by function and criticality, for example gate control, generating units, monitoring and physical security.", evidence: "Zone definitions; rule review record"}
+            - {key: net-3, text: "Remote access to OT is brokered, approved, time-bound, logged and view-only by default where operations allow.", evidence: "Remote access procedure; session records"}
+            - {key: net-4, text: "No OT device is directly reachable from the internet, and this is checked periodically.", evidence: "External exposure review results"}
+        - key: ot-security
+          name: Operational technology security
+          practices:
+            - {key: ot-1, text: "OT security requirements are defined with operations, control engineering and dam safety staff.", evidence: "OT security standard or programme document"}
+            - {key: ot-2, text: "Patches and updates for OT are risk-assessed, tested and scheduled with operations outside flood events.", evidence: "OT patch procedure; test records"}
+            - {key: ot-3, text: "Independent protections, such as overspeed, overfill and electrical protection, are kept separate from supervisory systems and changes to them are strictly controlled.", evidence: "Protection management procedure; change approvals"}
+            - {key: ot-4, text: "Removable media and transient devices used in OT, including vendor laptops, are controlled.", evidence: "Media handling procedure; scanning station records"}
+        - key: monitoring
+          name: Monitoring
+          practices:
+            - {key: mon-1, text: "Security-relevant logs from remote access, boundary, SCADA and engineering systems are collected centrally and retained.", evidence: "Log source list; retention setting"}
+            - {key: mon-2, text: "OT network activity is monitored passively for unexpected connections, devices and commands.", evidence: "Monitoring coverage description"}
+            - {key: mon-3, text: "Alerts are triaged with defined severity and escalation paths that include operations.", evidence: "Triage procedure; escalation contacts"}
+            - {key: mon-4, text: "Loss of telemetry and implausible instrument or reservoir data raise alarms and are investigated.", evidence: "Alarm configuration; investigation records"}
+        - key: incident-response
+          name: Incident response and manual operation
+          practices:
+            - {key: ir-1, text: "A documented incident response plan covers IT and OT, names decision makers and pre-authorises isolation and the move to manual operation.", evidence: "Approved plan with roles and contacts"}
+            - {key: ir-2, text: "Procedures exist and are practised for operating gates and units locally and manually without SCADA.", evidence: "Manual operating procedures; drill records"}
+            - {key: ir-3, text: "The incident response plan is linked to the emergency action plan so that cyber events affecting dam operation trigger the right notifications.", evidence: "Cross-reference in both plans"}
+            - {key: ir-4, text: "Reporting paths to CISA, the FBI and relevant regulators are documented.", evidence: "Reporting procedure; contact list"}
+        - key: recovery
+          name: Recovery
+          practices:
+            - {key: rec-1, text: "Backups of critical IT and OT systems, including logic, settings, HMI projects and network configurations, are kept offline or immutable.", evidence: "Backup scope list; storage description"}
+            - {key: rec-2, text: "Restoration is tested on a schedule and results are recorded.", evidence: "Restore test records"}
+            - {key: rec-3, text: "Recovery priorities and objectives are agreed with operations for critical functions.", evidence: "Business impact analysis"}
+            - {key: rec-4, text: "Return to automatic and remote operation after a cyber event follows verification of logic and setpoints.", evidence: "Restart procedure referencing cyber scenarios"}
+        - key: third-party
+          name: Supply chain
+          practices:
+            - {key: tp-1, text: "Vendors, integrators and monitoring contractors with access to systems or sensitive information are inventoried and risk-ranked.", evidence: "Supplier register with risk tier"}
+            - {key: tp-2, text: "Security expectations and incident notification are written into contracts and procurement specifications.", evidence: "Contract clauses; specification templates"}
+            - {key: tp-3, text: "Vendor remote access and on-site work on OT is authorised and supervised.", evidence: "Work authorisation records"}
+            - {key: tp-4, text: "Spare parts and support for critical control equipment are planned, with contingencies for single-source items.", evidence: "Spares plan; dependency review"}
+        - key: workforce
+          name: Workforce preparedness
+          practices:
+            - {key: wf-1, text: "All staff receive role-appropriate security awareness training, including phishing and handling of sensitive dam information.", evidence: "Training completion records"}
+            - {key: wf-2, text: "Operators and engineers are trained on OT-specific security practices and on recognising abnormal control system behaviour.", evidence: "OT training curriculum"}
+            - {key: wf-3, text: "Staff know how to report suspicious activity and are encouraged to do so without blame.", evidence: "Reporting channel; reporting statistics"}
+            - {key: wf-4, text: "Critical operating and control engineering roles have trained deputies and documented procedures.", evidence: "Succession and cross-training records"}
+        - key: physical-security
+          name: Physical protection of control rooms
+          practices:
+            - {key: ps-1, text: "Access to control rooms, gate houses, powerhouses and communication sites is controlled and reviewed.", evidence: "Access procedure; periodic review"}
+            - {key: ps-2, text: "Remote equipment enclosures are locked, alarmed and inspected.", evidence: "Enclosure inspection records"}
+            - {key: ps-3, text: "Physical and cyber security teams share information and plan jointly.", evidence: "Joint meeting notes; shared procedures"}
+            - {key: ps-4, text: "Networked physical security devices are segmented and their default credentials changed.", evidence: "Configuration review record"}
+        - key: emergency-preparedness
+          name: Emergency action plan coordination
+          practices:
+            - {key: ep-1, text: "Emergency action plans are current, coordinated with emergency managers and available offline.", evidence: "Plan revision date; coordination record"}
+            - {key: ep-2, text: "Exercises include scenarios with loss of control system visibility, telemetry or communications.", evidence: "Exercise scenarios and reports"}
+            - {key: ep-3, text: "Backup communication methods for EAP notifications are available and tested.", evidence: "Communication test records"}
+            - {key: ep-4, text: "Lessons from exercises and real events are tracked to closure.", evidence: "Action tracker"}

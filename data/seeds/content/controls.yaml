@@ -1,0 +1,821 @@
+table: security_controls
+items:
+  # ---------------------------------------------------------------- Asset management
+  - slug: asset-inventory
+    name: OT and IT asset inventory
+    category: Asset management
+    summary: An authorised, current list of the hardware, software, network connections and data flows that support dam operations, with an owner and a criticality rating for each. You cannot protect what you do not know you have.
+    details:
+      csf_function: Identify
+      objective: Give operations, engineering and security staff a shared, trustworthy picture of what systems exist at each dam and control centre, how they connect and which matter most to safe operation.
+      threats_addressed: [internet-exposed-ot, legacy-ot-vulnerabilities, misconfiguration-and-weak-defaults, supply-chain-compromise, nation-state-ot-targeting]
+      description: The inventory covers SCADA servers, HMIs, PLCs, RTUs, governors, excitation and protection devices, monitoring data loggers, network equipment, remote access paths, vendor connections and cloud services. For each asset it records location by facility and function, model, firmware and software versions, owner, criticality (for example, whether it controls spillway gates or supports dam safety monitoring) and support status. Inventories are built from engineering records, walk-downs and passive network observation rather than aggressive scanning.
+      implementation_considerations:
+        - Start with the most consequential functions - gate control, unit control and dam safety monitoring - and expand from there
+        - Use passive discovery methods and walk-downs that do not disturb control equipment
+        - Include remote and unstaffed sites, telemetry paths and vendor-installed equipment
+        - Keep the inventory confidential and access-controlled, because it describes critical systems
+        - Update it through change management so it stays current
+      roles:
+        - OT or control systems engineer
+        - Operations supervisors
+        - Cybersecurity team
+        - Asset management and maintenance planners
+      evidence:
+        - Inventory with owners, criticality and last-reviewed dates
+        - Network and data flow diagrams marked as sensitive
+        - Records showing inventory updates after changes
+      verification:
+        - Sample field walk-downs against the inventory
+        - Compare passive network observations with recorded assets
+        - Check that unsupported systems are flagged with a plan or risk acceptance
+      standards:
+        - CISA Cross-Sector Cybersecurity Performance Goals (asset inventory)
+        - NIST Cybersecurity Framework 2.0 (Identify - asset management)
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443-2-1 (security programme, summary)
+      limitations: An inventory is a snapshot that decays quickly without maintenance. Small owners may need simple tools; a well-maintained spreadsheet is better than an abandoned database.
+      ot_safety_note: Use passive discovery and documentation; do not run active scans against gate, turbine or protection controllers without operations approval, vendor guidance and testing, because some devices can fault or reset when probed. Inventory work must never interfere with local or manual operation.
+    sources: [cisa-cpg, nist-csf-2, nist-sp-800-82r3, isa-62443]
+    related:
+      - control:configuration-and-change-management
+      - control:vulnerability-and-patch-management
+      - control:network-segmentation
+      - threat:internet-exposed-ot
+      - technology:scada-systems
+      - "GUIDED_BY regulation:cisa-cpg"
+      - "GUIDED_BY regulation:nist-csf-2"
+    last_verified: 2026-12-19
+
+  - slug: configuration-and-change-management
+    name: Configuration and change management
+    category: Asset management
+    summary: Approved configuration baselines for control and network equipment, plus a disciplined process for planning, reviewing, testing, recording and reversing changes. It links cybersecurity to the engineering discipline that already governs dam and powerhouse equipment.
+    details:
+      csf_function: Protect
+      objective: Ensure that every change to control logic, settings, software, firmware or network rules is intended, reviewed for safety and security, tested, recorded and reversible.
+      threats_addressed: [misconfiguration-and-weak-defaults, insider-threat, sensor-data-integrity, supply-chain-compromise]
+      description: Baselines document the approved state of PLC logic, governor and excitation settings, relay settings, alarm thresholds for dam safety instruments, firewall rules and system configurations. Changes are requested, assessed by engineering, operations and, where relevant, dam safety staff, tested where possible, scheduled for appropriate conditions and recorded. Running configurations are periodically compared with baselines.
+      implementation_considerations:
+        - Fold OT security changes into existing engineering change and work order processes
+        - Include dam safety review for changes affecting gates, monitoring thresholds or emergency functions
+        - Keep previous known-good versions ready for rollback
+        - Define an emergency change path with after-the-fact review
+        - Treat vendor changes the same as internal ones
+      roles:
+        - Control systems engineers
+        - Operations and dam safety engineers
+        - Cybersecurity team
+        - Vendors and integrators
+      evidence:
+        - Configuration baselines with version history
+        - Change records with approvals and test results
+        - Records of baseline comparisons
+      verification:
+        - Compare a sample of running configurations with baselines
+        - Review a sample of changes for complete approvals
+        - Confirm rollback copies exist and are readable
+      standards:
+        - NIST Cybersecurity Framework 2.0 (Protect - platform security)
+        - NIST SP 800-82 Rev. 3
+        - NERC CIP Reliability Standards (configuration change management, where applicable)
+        - ISA/IEC 62443 series
+      limitations: Process can become paperwork if it is too heavy. Proportionate procedures that engineers find usable work better than elaborate ones that are bypassed.
+      ot_safety_note: Changes to gate, turbine, excitation or protection systems must be scheduled with operations, avoid flood events and critical grid conditions where possible, and preserve local and manual operating capability throughout. Never test changes on live safety-relevant equipment without an approved plan.
+    sources: [nist-csf-2, nist-sp-800-82r3, nerc-cip, isa-62443]
+    related:
+      - control:asset-inventory
+      - control:backup-and-recovery
+      - control:privileged-access-management
+      - threat:misconfiguration-and-weak-defaults
+      - technology:plc-controllers
+      - safety:operations-and-maintenance
+      - "GUIDED_BY regulation:nerc-cip"
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Network security
+  - slug: network-segmentation
+    name: Network segmentation and IT/OT separation
+    category: Network security
+    summary: Dividing networks into zones with controlled boundaries so that business systems, control systems, safety-critical functions and remote sites cannot freely communicate. A problem in one zone should not spread to another.
+    details:
+      csf_function: Protect
+      objective: Limit the paths by which an intrusion or malfunction in corporate IT, a vendor connection or a remote site could reach gate, unit or monitoring control.
+      threats_addressed: [ransomware, remote-access-compromise, internet-exposed-ot, legacy-ot-vulnerabilities, nation-state-ot-targeting]
+      description: Typical architecture places a demilitarised zone between business and control networks, so that historians, patch servers and remote access jump hosts sit in between and no traffic passes directly. Control networks are further divided by function and criticality, for example gate control, generating units, monitoring and physical security. Firewalls allow only documented, necessary traffic, and some data flows use one-way devices.
+      implementation_considerations:
+        - Document zones and conduits and the business reason for every allowed flow
+        - Deny by default and remove unused rules
+        - Put physical security and building systems in their own zones
+        - Consider one-way transfer for outbound monitoring data where practical
+        - Plan segmentation projects in stages with operations to avoid unplanned outages
+      roles:
+        - Network and OT engineers
+        - Operations
+        - Cybersecurity architecture team
+      evidence:
+        - Approved architecture and zone definitions
+        - Firewall rule sets with justification and review dates
+        - Records of periodic rule reviews
+      verification:
+        - Test that disallowed flows are actually blocked, using safe methods
+        - Review rules for overly broad permissions
+        - Check for undocumented connections such as dual-homed computers or modems
+      standards:
+        - ISA/IEC 62443-3-2 and 62443-3-3 zones and conduits (summary)
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NERC CIP electronic security perimeter concepts (where applicable)
+      limitations: Segmentation reduces but does not remove risk; allowed connections remain paths, and segmentation erodes if exceptions accumulate.
+      ot_safety_note: Segmentation changes can interrupt SCADA and telemetry. Implement in stages, test in advance, schedule outside flood operations and keep local and manual control of gates and units available throughout the work.
+    sources: [isa-62443, nist-sp-800-82r3, cisa-cpg, nerc-cip]
+    related:
+      - control:secure-remote-access
+      - control:ot-monitoring-and-anomaly-detection
+      - threat:ransomware
+      - threat:legacy-ot-vulnerabilities
+      - technology:industrial-network-infrastructure
+      - "GUIDED_BY regulation:isa-iec-62443"
+      - "GUIDED_BY regulation:nist-sp-800-82r3"
+    last_verified: 2026-12-19
+
+  - slug: secure-remote-access
+    name: Secure remote access
+    category: Network security
+    summary: A single, well-protected and monitored way for staff and vendors to reach operational systems from elsewhere, with strong authentication, approval, time limits and session recording.
+    details:
+      csf_function: Protect
+      objective: Preserve the benefits of remote support for dispersed and unstaffed dams while preventing remote access from becoming an easy route into control systems.
+      threats_addressed: [remote-access-compromise, internet-exposed-ot, supply-chain-compromise, phishing-and-credential-theft]
+      description: Remote users connect to a brokered platform or jump host in a demilitarised zone, authenticate with multifactor authentication, and are allowed only to the specific systems they need. Vendor access is requested, approved, time-limited and supervised. Sessions are logged and, where possible, recorded. Many owners make remote sessions view-only by default and require local coordination before any remote control action on gates or units.
+      implementation_considerations:
+        - Inventory and remove all unofficial remote paths, such as vendor modems and remote desktop tools
+        - Use individual named accounts, never shared vendor accounts
+        - Enable vendor access on request and disable it automatically afterwards
+        - Patch remote access gateways quickly and monitor for advisories
+        - Provide a quick way to cut off remote access during an incident
+      roles:
+        - Cybersecurity team
+        - OT engineers
+        - Operations supervisors who approve sessions
+        - Vendor managers
+      evidence:
+        - Remote access procedure and approval records
+        - Session logs and recordings
+        - List of accounts with remote access and review dates
+      verification:
+        - Reconcile active remote accounts against current need
+        - Sample session logs against approvals
+        - Check externally that no OT devices are directly exposed
+      standards:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-82 Rev. 3
+        - NERC CIP Reliability Standards (interactive remote access, where applicable)
+      limitations: Strong remote access controls can be undermined by compromised endpoints at the remote end, so endpoint security and user awareness still matter.
+      ot_safety_note: Remote sessions able to command gates, turbines or protection devices should be minimised and coordinated with on-duty operators. Cutting remote access during an incident must not leave a site unsupervised; staffing and manual operation plans should be ready first.
+    sources: [cisa-cpg, nist-sp-800-82r3, nerc-cip, cisa-kev]
+    related:
+      - control:multi-factor-authentication
+      - control:vendor-and-supply-chain-risk
+      - control:logging-and-log-review
+      - threat:remote-access-compromise
+      - technology:remote-access-gateways
+      - "GUIDED_BY regulation:cisa-cpg"
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Identity and access security
+  - slug: multi-factor-authentication
+    name: Multifactor authentication
+    category: Identity and access security
+    summary: Requiring a second proof of identity, such as a hardware key or authenticator app, in addition to a password, so that a stolen password alone is not enough to get in.
+    details:
+      csf_function: Protect
+      objective: Make credential theft far less useful to attackers, especially for remote access, email, cloud services and privileged accounts.
+      threats_addressed: [phishing-and-credential-theft, remote-access-compromise, ransomware]
+      description: Multifactor authentication is applied first to remote access, email and cloud services, administrative accounts and emergency notification platforms. Phishing-resistant methods such as FIDO2 security keys or certificate-based authentication are preferred where feasible. Inside OT, multifactor authentication is applied where systems support it, typically at the jump host or remote access boundary rather than on individual controllers.
+      implementation_considerations:
+        - Prioritise remote access, privileged accounts and internet-facing services
+        - Prefer phishing-resistant methods over SMS codes
+        - Plan for operator stations where interactive login delays could affect operations
+        - Have a secure process for lost tokens and emergency access
+      roles:
+        - Identity and access management team
+        - Cybersecurity team
+        - OT engineers for control environment implementation
+      evidence:
+        - Configuration showing enforcement on in-scope services
+        - List of exceptions with compensating controls
+      verification:
+        - Check that no in-scope account can sign in without a second factor
+        - Review exceptions periodically
+      standards:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST Cybersecurity Framework 2.0 (Protect - identity management, authentication and access control)
+        - NERC CIP Reliability Standards (where applicable)
+      limitations: Some methods can be defeated by real-time phishing or repeated prompt requests; phishing-resistant methods and user awareness reduce this.
+      ot_safety_note: Do not configure authentication on operator HMIs in a way that could lock operators out during an emergency. Provide controlled break-glass procedures and keep local and manual control of gates and units independent of authentication services.
+    sources: [cisa-cpg, nist-csf-2, nerc-cip]
+    related:
+      - control:privileged-access-management
+      - control:secure-remote-access
+      - threat:phishing-and-credential-theft
+      - threat:remote-access-compromise
+      - technology:remote-access-gateways
+      - "GUIDED_BY regulation:cisa-cpg"
+    last_verified: 2026-12-19
+
+  - slug: privileged-access-management
+    name: Privileged access management
+    category: Identity and access security
+    summary: Tight control of the powerful accounts that can change systems, such as administrators, engineering accounts and service accounts, including who has them, how they are used and how they are monitored.
+    details:
+      csf_function: Protect
+      objective: Reduce the chance that a compromised or misused powerful account could change control systems, settings or security protections.
+      threats_addressed: [insider-threat, ransomware, nation-state-ot-targeting, phishing-and-credential-theft]
+      description: The organisation inventories privileged and shared accounts in IT and OT, gives privileges only to those who need them, separates administrative accounts from everyday accounts, stores credentials securely, rotates them and logs their use. Engineering access to PLCs, governors and relays is limited to named staff and approved vendors.
+      implementation_considerations:
+        - Inventory all privileged, shared, default and service accounts
+        - Separate IT and OT administrative credentials
+        - Remove access promptly when people change roles or vendors finish work
+        - Use a credential vault where practical, with emergency access procedures
+      roles:
+        - Cybersecurity team
+        - OT engineers
+        - System owners who approve access
+      evidence:
+        - Privileged account inventory
+        - Access review records
+        - Logs of privileged activity
+      verification:
+        - Conduct periodic access reviews with system owners
+        - Sample privileged actions against change records
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - ISA/IEC 62443 series
+      limitations: Some legacy OT devices only support shared accounts; compensating controls such as restricted network access and logging are then essential.
+      ot_safety_note: Ensure operators always retain the access they need to operate gates and units safely, including in emergencies; credential rotation and vaulting must be planned so that they never block urgent operational action.
+    sources: [nist-csf-2, cisa-cpg, isa-62443]
+    related:
+      - control:multi-factor-authentication
+      - control:logging-and-log-review
+      - control:default-credential-elimination
+      - threat:insider-threat
+      - technology:engineering-workstations
+      - "GUIDED_BY regulation:nist-csf-2"
+    last_verified: 2026-12-19
+
+  - slug: default-credential-elimination
+    name: Default credential elimination
+    category: Identity and access security
+    summary: Changing or disabling factory-set usernames and passwords on every device and application before it goes into service, and checking that none remain.
+    details:
+      csf_function: Protect
+      objective: Close one of the simplest and most commonly abused weaknesses in industrial and networked devices.
+      threats_addressed: [misconfiguration-and-weak-defaults, internet-exposed-ot, insider-threat]
+      description: Default credentials on controllers, HMIs, network equipment, cameras, data loggers and remote access devices are changed at commissioning and recorded securely. Where a device cannot change its default credential, it is isolated and access to it restricted. Procurement and commissioning checklists include this step.
+      implementation_considerations:
+        - Add credential changes to commissioning and vendor handover checklists
+        - Check existing equipment, including physical security devices and monitoring loggers
+        - Store new credentials securely and share them only with those who need them
+      roles:
+        - OT engineers
+        - Vendors and integrators
+        - Cybersecurity team
+      evidence:
+        - Commissioning checklists showing credential changes
+        - Results of periodic checks
+      verification:
+        - Periodically check devices for default credentials using approved, OT-safe methods
+      standards:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - ISA/IEC 62443-4-2 (summary)
+      limitations: Discovering remaining default credentials in a large, legacy estate can take time; prioritise by exposure and criticality.
+      ot_safety_note: Coordinate credential changes on control devices with operations and vendors so that operators and maintenance staff are not locked out, and verify local and manual operation remains available afterwards.
+    sources: [cisa-cpg, isa-62443]
+    related:
+      - control:privileged-access-management
+      - control:secure-procurement
+      - threat:misconfiguration-and-weak-defaults
+      - technology:physical-security-systems
+      - "GUIDED_BY regulation:cisa-cpg"
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Vulnerability management
+  - slug: vulnerability-and-patch-management
+    name: Vulnerability and patch management
+    category: Vulnerability management
+    summary: Finding, prioritising and fixing security weaknesses in systems, while recognising that OT patches must be tested and scheduled and that some legacy systems cannot be patched at all.
+    details:
+      csf_function: Protect
+      objective: Reduce exploitable weaknesses, starting with those known to be actively exploited and those on internet-facing or highly critical systems.
+      threats_addressed: [legacy-ot-vulnerabilities, internet-exposed-ot, remote-access-compromise, ransomware]
+      description: The organisation tracks vendor advisories and CISA ICS advisories for installed products, prioritises vulnerabilities listed in the CISA Known Exploited Vulnerabilities Catalog, patches internet-facing and IT systems quickly, and tests OT patches with vendors before installing them during planned windows. Where patching is not possible, it applies compensating controls such as isolation and monitoring.
+      implementation_considerations:
+        - Link the asset inventory to advisory tracking
+        - Prioritise by exploitation, exposure and consequence
+        - Use test systems or vendor-validated patches for OT where available
+        - Record risk acceptance for systems that cannot be patched
+      roles:
+        - Cybersecurity team
+        - OT engineers
+        - Vendors
+        - Operations for scheduling
+      evidence:
+        - Vulnerability tracking records
+        - Patch status reports by system criticality
+        - Risk acceptance records
+      verification:
+        - Measure time to remediate known exploited vulnerabilities
+        - Review compensating controls for unpatched systems
+      standards:
+        - CISA Known Exploited Vulnerabilities Catalog
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-82 Rev. 3
+        - NERC CIP Reliability Standards (security patch management, where applicable)
+      limitations: Patching alone cannot keep pace with OT lifecycles; architecture and monitoring remain essential.
+      ot_safety_note: Never apply untested patches to gate, turbine, excitation or protection systems. Schedule OT patching with operations, outside flood events, with rollback plans and local and manual operation available.
+    sources: [cisa-kev, cisa-cpg, nist-sp-800-82r3, nerc-cip, cisa-ics]
+    related:
+      - control:asset-inventory
+      - control:configuration-and-change-management
+      - threat:legacy-ot-vulnerabilities
+      - threat:internet-exposed-ot
+      - technology:remote-access-gateways
+      - "GUIDED_BY regulation:cisa-cpg"
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Monitoring and detection
+  - slug: ot-monitoring-and-anomaly-detection
+    name: OT network monitoring and anomaly detection
+    category: Monitoring and detection
+    summary: Passive monitoring of control network traffic and device behaviour to spot unexpected connections, commands or changes that could indicate an intrusion, a misconfiguration or a failing device.
+    details:
+      csf_function: Detect
+      objective: Provide timely visibility of abnormal activity in control systems without disturbing them.
+      threats_addressed: [nation-state-ot-targeting, remote-access-compromise, sensor-data-integrity, insider-threat, legacy-ot-vulnerabilities]
+      description: Network sensors connected to switch mirror ports learn normal communication patterns between SCADA servers, PLCs, RTUs and workstations and alert on new devices, new connections, programming commands or unusual protocol use. Alerts are triaged with operations, who can say whether activity was planned. Monitoring also helps confirm asset inventories.
+      implementation_considerations:
+        - Start at the most critical zones and the IT/OT boundary
+        - Use passive collection that does not inject traffic into control networks
+        - Agree with operations how alerts will be triaged and escalated
+        - Tune alerts so staff are not overwhelmed
+      roles:
+        - Security operations
+        - OT engineers
+        - Operations supervisors
+      evidence:
+        - Monitoring coverage description
+        - Alert triage procedures and records
+      verification:
+        - Confirm coverage of critical zones
+        - Review response to a sample of alerts
+        - Test detection with planned, safe activities
+      standards:
+        - NIST Cybersecurity Framework 2.0 (Detect)
+        - NIST SP 800-82 Rev. 3
+        - MITRE ATT&CK for ICS (for structuring detection coverage)
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      limitations: Monitoring needs skilled people to interpret alerts; small owners may need shared or managed services.
+      ot_safety_note: Use only passive monitoring on gate, turbine and protection networks unless active methods have been tested and approved. A security alert should prompt investigation and coordination with operators, not automatic blocking that could interrupt control.
+    sources: [nist-csf-2, nist-sp-800-82r3, mitre-attack-ics, cisa-cpg]
+    related:
+      - control:logging-and-log-review
+      - control:network-segmentation
+      - threat:nation-state-ot-targeting
+      - threat:sensor-data-integrity
+      - technology:industrial-network-infrastructure
+      - "GUIDED_BY regulation:nist-sp-800-82r3"
+    last_verified: 2026-12-19
+
+  - slug: logging-and-log-review
+    name: Logging and log review
+    category: Monitoring and detection
+    summary: Collecting security-relevant records from IT and OT systems in a central place, keeping them long enough to investigate, and actually reviewing them.
+    details:
+      csf_function: Detect
+      objective: Make it possible to detect suspicious activity and reconstruct what happened during an incident.
+      threats_addressed: [insider-threat, remote-access-compromise, nation-state-ot-targeting, phishing-and-credential-theft]
+      description: Logs from remote access gateways, firewalls, authentication systems, SCADA servers, engineering workstations and, where possible, controllers are forwarded to a central, protected system. Retention periods are set with investigation needs and applicable requirements in mind. Alerts are configured for key events and logs are reviewed routinely.
+      implementation_considerations:
+        - Prioritise remote access, authentication and boundary devices
+        - Protect logs from alteration and deletion
+        - Synchronise clocks so events can be correlated
+        - Define who reviews which logs and how often
+      roles:
+        - Security operations
+        - IT and OT administrators
+      evidence:
+        - Log source list and retention settings
+        - Review records and alert configurations
+      verification:
+        - Confirm critical sources are reporting
+        - Check that logs from a past date can be retrieved
+      standards:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST Cybersecurity Framework 2.0
+        - NERC CIP Reliability Standards (security event monitoring, where applicable)
+      limitations: Many legacy OT devices produce limited logs; network monitoring compensates.
+      ot_safety_note: Collect logs in ways that do not burden controllers or networks; do not enable verbose logging on control devices without vendor guidance and testing.
+    sources: [cisa-cpg, nist-csf-2, nerc-cip]
+    related:
+      - control:ot-monitoring-and-anomaly-detection
+      - control:privileged-access-management
+      - threat:insider-threat
+      - technology:remote-access-gateways
+      - "GUIDED_BY regulation:cisa-cpg"
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Incident response and recovery
+  - slug: incident-response-planning
+    name: Incident response planning
+    category: Incident response and recovery
+    summary: A documented, practised plan for handling cyber incidents that covers both IT and OT, names decision makers and connects to the dam's emergency action plan and operating procedures.
+    details:
+      csf_function: Respond
+      objective: Ensure the organisation responds to cyber incidents quickly, safely and in a coordinated way, protecting dam safety and operations first.
+      threats_addressed: [ransomware, nation-state-ot-targeting, remote-access-compromise, denial-of-service]
+      description: The plan defines roles, escalation paths, classification by impact on safety, operations and data, criteria for isolating networks, the switch to local or manual operation, communications, evidence preservation and reporting to CISA, the FBI and regulators. It cross-references the emergency action plan so that a cyber event affecting dam operation triggers the right notifications to emergency managers.
+      implementation_considerations:
+        - Involve operations, dam safety, IT, OT, legal and communications in writing the plan
+        - Pre-authorise operations leaders to isolate networks or move to manual operation
+        - Keep printed copies and offline contact lists
+        - Arrange support from specialist responders in advance
+      roles:
+        - Incident commander
+        - Operations and dam safety leads
+        - Cybersecurity team
+        - Communications and legal
+      evidence:
+        - Approved plan with roles and contacts
+        - Exercise reports and improvement actions
+      verification:
+        - Exercise the plan at least annually
+        - Check contacts and decision authorities are current
+      standards:
+        - NIST SP 800-61 Rev. 3
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - FEMA P-64 emergency action planning (coordination)
+      limitations: A plan is only effective if people know it and have practised it.
+      ot_safety_note: Response actions such as isolating networks or shutting down servers must be coordinated with operators so that gates, turbines and monitoring remain under control; the plan should make local and manual operation the default safe fallback.
+    sources: [nist-sp-800-61, nist-sp-800-82r3, cisa-cpg, fema-dam-safety-publications]
+    related:
+      - control:manual-operation-fallback
+      - control:tabletop-and-joint-exercises
+      - control:backup-and-recovery
+      - safety:emergency-action-plans
+      - threat:ransomware
+      - "GUIDED_BY regulation:fema-p64-emergency-action-planning"
+    last_verified: 2026-12-19
+
+  - slug: backup-and-recovery
+    name: Backup and recovery
+    category: Incident response and recovery
+    summary: Keeping protected copies of critical data, software and control system configurations, and regularly proving that systems can be restored from them.
+    details:
+      csf_function: Recover
+      objective: Enable timely, trustworthy restoration of business and control systems after a cyber incident, failure or disaster.
+      threats_addressed: [ransomware, insider-threat, sensor-data-integrity, legacy-ot-vulnerabilities]
+      description: Backups cover business data, SCADA servers and databases, HMI projects, PLC logic, governor and relay settings, historian data, network device configurations and emergency documents. At least one copy is offline or immutable. Restoration is tested on a schedule, and recovery priorities are agreed in advance with operations.
+      implementation_considerations:
+        - Include control system configurations, not only IT servers
+        - Keep vendor installation media and licences available
+        - Store copies offsite and offline
+        - Test restores on non-production equipment where possible
+      roles:
+        - IT and OT administrators
+        - Control systems engineers
+        - Operations for recovery priorities
+      evidence:
+        - Backup scope and schedule
+        - Restore test records
+      verification:
+        - Restore a sample system and verify it works
+        - Confirm offline copies are current
+      standards:
+        - CISA StopRansomware Guide
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST Cybersecurity Framework 2.0 (Recover)
+        - ISO 22301 (business continuity context)
+      limitations: Backups may contain dormant malware or flawed configurations; verification before restoration is important.
+      ot_safety_note: Restoring a controller or setting must follow change management, with verification that logic and setpoints are correct before equipment returns to automatic or remote operation.
+    sources: [cisa-stopransomware, cisa-cpg, nist-csf-2, iso-22301]
+    related:
+      - control:incident-response-planning
+      - control:configuration-and-change-management
+      - threat:ransomware
+      - technology:data-historians
+      - guidance:recovery-planning
+      - "GUIDED_BY regulation:iso-22301"
+    last_verified: 2026-12-19
+
+  - slug: manual-operation-fallback
+    name: Manual operation fallback
+    category: Incident response and recovery
+    summary: The ability, procedures and trained people to operate critical dam functions, especially spillway and outlet gates and generating units, locally and manually if automated or remote systems are unavailable or untrustworthy.
+    details:
+      csf_function: Recover
+      objective: Make sure that a cyber incident, communications failure or control system fault cannot prevent safe operation of the dam.
+      threats_addressed: [ransomware, denial-of-service, nation-state-ot-targeting, remote-access-compromise, sensor-data-integrity]
+      description: Owners maintain local control panels, manual or mechanical gate operation where designed, backup power, and procedures for operating without SCADA. Staff practise these procedures, including how to obtain reliable readings of reservoir level and gate positions independently. Plans address staffing remote sites if remote operation is suspended.
+      implementation_considerations:
+        - Identify which functions must remain operable without automation
+        - Exercise manual and local operation on a schedule
+        - Keep independent indications such as staff gauges and local position indicators
+        - Plan travel and staffing to remote dams under adverse conditions
+      roles:
+        - Operations staff and supervisors
+        - Maintenance staff
+        - Dam safety engineers
+      evidence:
+        - Manual operating procedures
+        - Drill and exercise records
+        - Backup power test records
+      verification:
+        - Observe a manual operation drill
+        - Confirm procedures match current equipment
+      standards:
+        - NIST SP 800-82 Rev. 3
+        - FERC Engineering Guidelines and dam safety operations expectations
+        - FEMA P-64 emergency action planning
+      limitations: Manual operation is slower and more labour-intensive and may not be sustainable for long periods or across many sites.
+      ot_safety_note: Manual operation is itself a safety-critical activity; it must follow approved procedures, rate-of-change limits and downstream notification requirements so that the response to a cyber event does not create a hazardous release.
+    sources: [nist-sp-800-82r3, ferc-engineering-guidelines, fema-dam-safety-publications]
+    related:
+      - control:incident-response-planning
+      - control:tabletop-and-joint-exercises
+      - technology:gate-control-systems
+      - safety:operations-and-maintenance
+      - safety:emergency-action-plans
+      - threat:denial-of-service
+    last_verified: 2026-12-19
+
+  - slug: tabletop-and-joint-exercises
+    name: Tabletop and joint exercises
+    category: Incident response and recovery
+    summary: Structured discussion-based and practical exercises that bring together operations, dam safety, cybersecurity, emergency managers and partners to rehearse responses to cyber and combined cyber-physical scenarios.
+    details:
+      csf_function: Respond
+      objective: Build shared understanding, test plans and find gaps before a real incident.
+      threats_addressed: [ransomware, nation-state-ot-targeting, denial-of-service, physical-cyber-convergence]
+      description: Exercises range from short tabletop discussions to functional drills. Scenarios might include loss of SCADA during high inflows, ransomware affecting corporate IT, or suspicious remote activity. Participants include emergency managers who would receive EAP notifications. Lessons are recorded and tracked.
+      implementation_considerations:
+        - Use non-sensitive, generic scenarios when partners outside the organisation take part
+        - Combine cyber injects with existing EAP exercises
+        - Track improvement actions to closure
+      roles:
+        - Exercise planners
+        - Operations, dam safety, IT and OT staff
+        - Emergency management partners
+      evidence:
+        - Exercise plans and after-action reports
+        - Improvement action tracker
+      verification:
+        - Confirm exercises occur on schedule
+        - Check closure of actions
+      standards:
+        - CISA tabletop exercise packages (CISA resources)
+        - FEMA P-64 emergency action planning (exercises)
+        - National Incident Management System
+        - NIST SP 800-61 Rev. 3
+      limitations: Exercises reveal gaps only if they are realistic and participants are candid.
+      ot_safety_note: Functional drills must not operate real gates or units outside approved procedures; any live manipulation during a drill needs operations approval and downstream notification as required.
+    sources: [fema-dam-safety-publications, fema-nims, nist-sp-800-61, cisa-ics]
+    related:
+      - control:incident-response-planning
+      - control:manual-operation-fallback
+      - guidance:eap-exercises
+      - guidance:cross-sector-coordination
+      - safety:emergency-action-plans
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Governance and supply chain
+  - slug: vendor-and-supply-chain-risk
+    name: Vendor and supply chain risk management
+    category: Governance
+    summary: Identifying the suppliers, integrators and service providers who can affect dam systems, setting security expectations for them and overseeing their access and products.
+    details:
+      csf_function: Govern
+      objective: Reduce the risk that a supplier's product, update or connection introduces weakness or harm.
+      threats_addressed: [supply-chain-compromise, remote-access-compromise, insider-threat]
+      description: The organisation maintains a register of suppliers with access to systems or sensitive information, ranks them by risk, includes security and incident notification terms in contracts, supervises vendor remote and on-site work and reviews suppliers periodically.
+      implementation_considerations:
+        - Focus first on vendors with remote or engineering access to control systems
+        - Require prompt notification of supplier incidents and vulnerabilities
+        - Ensure vendor staff follow site security procedures
+      roles:
+        - Procurement
+        - Cybersecurity team
+        - Engineering and operations
+      evidence:
+        - Supplier register with risk tiers
+        - Contract security clauses
+        - Vendor access records
+      verification:
+        - Review a sample of contracts and vendor access logs
+      standards:
+        - NIST Cybersecurity Framework 2.0 (Govern - supply chain risk management)
+        - ISA/IEC 62443-2-4 (service providers, summary)
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      limitations: Owners have limited leverage over large suppliers; collective sector efforts and standard requirements help.
+      ot_safety_note: Vendor work on gate, turbine or protection systems must be authorised, supervised and coordinated with operations, with local and manual operation preserved.
+    sources: [nist-csf-2, isa-62443, cisa-cpg]
+    related:
+      - control:secure-procurement
+      - control:secure-remote-access
+      - threat:supply-chain-compromise
+      - guidance:spare-parts-and-supply-chain
+      - "GUIDED_BY regulation:nist-csf-2"
+    last_verified: 2026-12-19
+
+  - slug: secure-procurement
+    name: Secure procurement
+    category: Governance
+    summary: Building security requirements into the specification, selection, acceptance testing and commissioning of new control, monitoring and communication equipment, so that new systems arrive secure rather than needing to be fixed later.
+    details:
+      csf_function: Govern
+      objective: Ensure that new and replacement systems at dams and powerhouses meet security expectations throughout their long service lives.
+      threats_addressed: [supply-chain-compromise, misconfiguration-and-weak-defaults, legacy-ot-vulnerabilities]
+      description: Procurement documents specify requirements such as support for individual accounts and strong authentication, secure remote access, logging, vulnerability disclosure, patch support over the expected lifetime, removal of default credentials and documentation. Factory and site acceptance tests verify security features. Modernisation projects are opportunities to improve architecture.
+      implementation_considerations:
+        - Use recognised requirement frameworks rather than writing from scratch
+        - Ask for software bills of materials where available
+        - Include security in acceptance testing and handover
+      roles:
+        - Procurement
+        - Engineering
+        - Cybersecurity team
+      evidence:
+        - Specifications with security requirements
+        - Acceptance test records
+      verification:
+        - Review recent procurements for security requirements
+      standards:
+        - ISA/IEC 62443-4-1 and 62443-4-2 (summary)
+        - NIST Cybersecurity Framework 2.0
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      limitations: Requirements add cost and may narrow supplier choice, and they cannot fix legacy equipment already installed.
+      ot_safety_note: Security requirements must not compromise safety functions, independent protections or local and manual operation of gates and units.
+    sources: [isa-62443, nist-csf-2, cisa-cpg]
+    related:
+      - control:vendor-and-supply-chain-risk
+      - control:default-credential-elimination
+      - threat:supply-chain-compromise
+      - technology:cloud-and-iiot-platforms
+      - guidance:asset-management
+    last_verified: 2026-12-19
+
+  - slug: threat-information-sharing
+    name: Threat information sharing
+    category: Governance
+    summary: Receiving, using and contributing to threat and vulnerability information through government and sector partnerships, so that owners learn about relevant threats early.
+    details:
+      csf_function: Identify
+      objective: Improve awareness of threats and vulnerabilities relevant to dams, hydropower and water systems and act on them.
+      threats_addressed: [nation-state-ot-targeting, ransomware, supply-chain-compromise, legacy-ot-vulnerabilities]
+      description: Owners subscribe to CISA advisories, participate in Dams Sector partnership activities and relevant information sharing and analysis centres, and maintain contacts with CISA regional staff and the FBI. Information received is assessed against the asset inventory and acted upon. Owners report incidents and share lessons where appropriate.
+      implementation_considerations:
+        - Assign someone to review advisories and route them to system owners
+        - Join relevant sector partnerships and information sharing organisations
+        - Agree what information can be shared and how sensitive information is protected
+      roles:
+        - Cybersecurity team
+        - Security and emergency management leads
+      evidence:
+        - Subscriptions and memberships
+        - Records of advisories reviewed and actions taken
+      verification:
+        - Trace a recent advisory from receipt to action
+      standards:
+        - NIST Cybersecurity Framework 2.0 (Identify - risk assessment)
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - Dams Sector-Specific Plan (partnership model)
+      limitations: Shared information is only useful if someone has time to act on it.
+      ot_safety_note: Actions prompted by threat information, such as emergency configuration changes, must still go through operations review to avoid disrupting gate or turbine control.
+    sources: [nist-csf-2, cisa-cpg, cisa-dams-ssp, cisa-dams-sector]
+    related:
+      - control:vulnerability-and-patch-management
+      - threat:nation-state-ot-targeting
+      - guidance:cross-sector-coordination
+      - org:cisa
+      - sector:dams
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Workforce
+  - slug: security-awareness-training
+    name: Security awareness and role-based training
+    category: Workforce
+    summary: Training all staff to recognise and report threats, and giving operators, engineers and vendors role-specific instruction on OT security and safe response.
+    details:
+      csf_function: Protect
+      objective: Make people an effective layer of defence and ensure those with OT responsibilities know how to act securely and safely.
+      threats_addressed: [phishing-and-credential-theft, ransomware, insider-threat, physical-cyber-convergence]
+      description: General training covers phishing, password and multifactor use, reporting and handling of sensitive information. Role-based training covers secure engineering practices, removable media, remote access rules, recognising abnormal control system behaviour and procedures for loss of SCADA.
+      implementation_considerations:
+        - Keep training short, relevant and regular
+        - Use dam-specific examples and scenarios
+        - Include contractors and vendors
+        - Measure reporting rates, not only completion
+      roles:
+        - Training coordinators
+        - Cybersecurity team
+        - Supervisors
+      evidence:
+        - Training records
+        - Phishing reporting statistics
+      verification:
+        - Review completion and reporting trends
+        - Ask staff in drills how they would report a concern
+      standards:
+        - NIST Cybersecurity Framework 2.0 (Protect - awareness and training)
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      limitations: Training reduces but cannot eliminate human error; technical controls must assume someone will be fooled.
+      ot_safety_note: Operators should be trained that suspected cyber issues are reported and handled through procedures that keep gates and turbines under safe control, including switching to local or manual operation when directed.
+    sources: [nist-csf-2, cisa-cpg]
+    related:
+      - control:tabletop-and-joint-exercises
+      - threat:phishing-and-credential-theft
+      - guidance:workforce-development
+      - guidance:security-training-and-drills
+      - course:ot-cybersecurity-for-dams
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Device and media security
+  - slug: removable-media-control
+    name: Removable media and transient device control
+    category: Device and media security
+    summary: Controlling USB drives, portable laptops and other devices that are temporarily connected to control systems, because they can carry malware past network defences.
+    details:
+      csf_function: Protect
+      objective: Prevent malware and unauthorised changes from entering control systems through removable media and transient devices.
+      threats_addressed: [supply-chain-compromise, insider-threat, nation-state-ot-targeting]
+      description: The organisation restricts the use of removable media in OT, provides scanning stations, issues dedicated media for OT use, controls vendor laptops and records connections. USB ports on critical systems may be disabled or controlled.
+      implementation_considerations:
+        - Provide a practical scanning process so staff are not tempted to bypass it
+        - Apply the same rules to vendors and contractors
+        - Use dedicated, managed engineering laptops
+      roles:
+        - OT engineers
+        - Vendors
+        - Cybersecurity team
+      evidence:
+        - Media handling procedure
+        - Scanning station logs
+      verification:
+        - Check port controls on a sample of systems
+        - Review scanning logs against vendor visits
+      standards:
+        - NIST SP 800-82 Rev. 3
+        - NERC CIP Reliability Standards (transient cyber assets and removable media, where applicable)
+        - ISA/IEC 62443 series
+      limitations: Scanning cannot detect all threats; minimising use and supervising connections remain important.
+      ot_safety_note: Port lockdowns must not prevent authorised staff from restoring or maintaining gate, turbine or monitoring systems in an emergency; provide a controlled exception process.
+    sources: [nist-sp-800-82r3, nerc-cip, isa-62443]
+    related:
+      - control:vendor-and-supply-chain-risk
+      - technology:engineering-workstations
+      - threat:supply-chain-compromise
+      - "GUIDED_BY regulation:nerc-cip"
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Physical protection
+  - slug: physical-protection-of-control-systems
+    name: Physical protection of control systems
+    category: Physical protection
+    summary: Protecting control rooms, gate houses, powerhouses, equipment cabinets and communication sites from unauthorised physical access, because physical access can bypass many cyber defences.
+    details:
+      csf_function: Protect
+      objective: Ensure only authorised people can physically reach control system and communication equipment, and that tampering is detected.
+      threats_addressed: [physical-cyber-convergence, insider-threat, sensor-data-integrity]
+      description: Measures include access control and logging for control rooms and equipment spaces, locked and alarmed remote enclosures, visitor management, surveillance, and procedures for checking equipment after unexplained access. Physical security systems themselves are segmented and hardened.
+      implementation_considerations:
+        - Prioritise rooms and cabinets housing gate, unit and communication equipment
+        - Balance public recreation access with protection of critical areas
+        - Review access rights periodically
+        - Coordinate with law enforcement for response
+      roles:
+        - Security staff
+        - Operations
+        - Facilities management
+      evidence:
+        - Access control records and reviews
+        - Inspection records for remote enclosures
+      verification:
+        - Inspect a sample of sites and enclosures
+        - Reconcile access lists against staff rosters
+      standards:
+        - CISA Dams Sector resources
+        - Dams Sector-Specific Plan
+        - NERC CIP Reliability Standards (physical security, where applicable)
+        - NIST SP 800-82 Rev. 3
+      limitations: Remote sites cannot be continuously guarded; detection and timely response matter as much as barriers.
+      ot_safety_note: Physical security measures must never block emergency access to gate controls, backup power or egress routes, particularly during floods.
+    sources: [cisa-dams-sector, cisa-dams-ssp, nerc-cip, nist-sp-800-82r3]
+    related:
+      - threat:physical-cyber-convergence
+      - technology:physical-security-systems
+      - guidance:access-control-and-perimeter
+      - guidance:surveillance-and-detection
+      - control:manual-operation-fallback
+    last_verified: 2026-12-19

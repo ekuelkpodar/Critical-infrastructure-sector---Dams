@@ -1,0 +1,15 @@
+# Manually transcribed, dated historical observations. Each list item becomes one immutable dataset version.
+# These are historical observations with their own reference periods - not "current" statistics.
+#
+# The Dams Atlas currently loads every statistic through an ingestion adapter (NID, EIA, QCEW, CBP), so this
+# list is empty. To add a figure that has no machine-readable source, add an item of this form and register
+# its dataset in sources.yaml first:
+#
+# - dataset: <dataset slug registered in sources.yaml>
+#   version_label: "YYYY-MM-DD"
+#   retrieved_at: YYYY-MM-DD
+#   source_urls: ["https://..."]
+#   notes: ["Where on the page the figure was read and when it was verified."]
+#   records:
+#     - {metric: <metric slug>, entity_type: dataset, entity_key: "...", entity_label: ..., period: "YYYY", value: 0, unit: ..., coverage: "..."}
+[]

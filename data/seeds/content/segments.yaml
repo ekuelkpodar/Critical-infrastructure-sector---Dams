@@ -1,0 +1,388 @@
+# Segment profiles for the Dams Sector. Educational, industry-level descriptions of what dams are built and
+# operated for. No statistics are stated here: quantitative figures (dam counts, capacity, generation,
+# employment) are served from statistical_observations with provenance and shown on the dashboards.
+# `hydropower` renders as the flagship page /hydropower and `environmental-stewardship` as /environment.
+table: segments
+items:
+  - slug: hydropower
+    name: Hydropower Intelligence
+    category: Energy
+    naics: ["221111", "22111", "333611", "335312"]
+    summary: Hydropower turns the energy of falling or flowing water into electricity. It is the oldest large-scale renewable power source in the United States and supplies flexible, controllable generation that helps keep the grid stable.
+    details:
+      what_it_is: "The part of the Dams Sector that generates electricity from water. A hydropower project combines civil works (a dam or diversion structure, intakes, water conveyance such as penstocks or tunnels, a powerhouse and a tailrace) with electromechanical equipment (turbines, generators, governors, excitation and protection systems) and a connection to the transmission grid. The U.S. Energy Information Administration groups hydropower plants into three broad types: impoundment facilities that store water behind a dam, diversion or run-of-river facilities that channel part of a river's flow through a canal or penstock with little or no storage, and pumped storage facilities that move water between two reservoirs. Owners range from federal agencies (the U.S. Army Corps of Engineers, the Bureau of Reclamation and the Tennessee Valley Authority) to investor-owned and public power utilities, cooperatives, irrigation districts and independent power producers. In official statistics, hydroelectric generating establishments are classified in NAICS 221111, although many hydropower workers of large utilities and federal agencies are counted elsewhere."
+      why_it_matters: "Hydropower is a renewable, domestically produced source of electricity whose output can be raised or lowered quickly. That flexibility is increasingly valuable as more variable wind and solar generation joins the grid. Many hydropower units can start without power from the grid (black start capability), which makes them important for restoring the system after a large blackout. Because most hydropower plants are part of multipurpose projects, decisions about generation are tied to flood risk management, water supply, irrigation, navigation, recreation and the health of rivers and fish. Hydropower is therefore a meeting point between the Dams Sector, the Energy Sector and the Water and Wastewater Systems Sector."
+      major_product_families:
+        - "Baseload and intermediate energy from run-of-river and storage plants, varying with streamflow"
+        - "Peaking energy: storing water when demand is low and generating when demand and prices are high"
+        - "Load following and ramping to match minute-to-minute and hour-to-hour changes in demand and variable renewable output"
+        - "Operating reserves: spinning and non-spinning capacity held ready to respond to sudden generator or transmission outages"
+        - "Frequency response and regulation through governor action, and system inertia from large synchronous machines"
+        - "Voltage support and reactive power from generators"
+        - "Black start service to re-energise the grid after a widespread outage"
+        - "Energy storage and time-shifting through pumped storage"
+      value_chain:
+        - "Resource and site assessment: hydrology, head, geology, environmental and cultural resources"
+        - "Licensing and permitting: FERC licensing for non-federal projects, with water quality certification, endangered species consultation and environmental review; federal projects are authorised by Congress"
+        - "Design and engineering: civil, hydraulic, geotechnical, electrical and mechanical design"
+        - "Equipment manufacturing: turbines, generators, gates, valves, transformers, governors and control systems"
+        - "Construction and commissioning, or modernisation of an existing project"
+        - "Operations: dispatching units, managing reservoir levels and releases within license and operating constraints"
+        - "Transmission and marketing: delivery to the grid and sale through utilities, organised markets or the federal Power Marketing Administrations"
+        - "Maintenance, rehabilitation and relicensing over a lifetime that is often measured in many decades"
+      key_uses:
+        - Utility electricity supply for homes, businesses and industry
+        - Grid balancing and integration of wind and solar generation
+        - System restoration after major outages
+        - Supply of low-cost federal power to public power utilities and cooperatives through the Power Marketing Administrations
+        - Power for project operations such as pumping, navigation locks and irrigation works
+      trends:
+        - Modernisation and upgrades of ageing units, including turbine replacement, generator rewinds and digital control systems
+        - Interest in adding generation to existing non-powered dams and to water conduits, which avoids building new dams
+        - Growth of interest in pumped storage, including closed-loop designs, as a long-duration storage option
+        - Hybrid projects that pair hydropower with batteries or solar to provide new grid services
+        - Relicensing of many projects whose original licenses are reaching the end of their terms
+        - More attention to drought, changing snowpack and climate variability in planning and operations
+        - Fish-friendly turbine designs and improved fish passage technologies
+        - Growing cybersecurity requirements for control systems that are connected to the bulk power system
+      sustainability: "Hydropower produces electricity without burning fuel, so its direct air emissions are very low, but it is not free of environmental effects. Dams and reservoirs change river flow, temperature, oxygen levels, sediment movement and the ability of fish to migrate, and reservoirs can emit greenhouse gases from decomposing organic matter, an area of active research. Modern licensing aims to balance power production with these values through minimum flows, ramping limits, fish passage, water quality measures and habitat programmes. The Environmental Stewardship segment covers these topics in depth."
+      sections:
+        - "How hydropower works :: Water held at a higher elevation has potential energy. When it flows down through a penstock or tunnel, that energy turns a turbine connected to a generator. The power available depends on two things: the vertical drop between the water surface upstream and the turbine outlet (the head) and the flow of water through the turbine. A high-head mountain plant may use relatively little water falling a long way, while a low-head river plant uses large volumes falling a short distance. Turbine type is chosen to match: Pelton wheels for very high heads, Francis turbines across a wide middle range, and Kaplan and other propeller turbines for low heads and large flows."
+        - "Conventional storage hydropower :: An impoundment project stores water in a reservoir behind a dam and releases it through turbines when power is needed. Storage lets the operator shift generation from hours, days or seasons of low demand to times of high demand, within limits set by flood control space, downstream flow requirements, recreation levels and water supply commitments. Many of the largest U.S. hydropower plants are storage projects built by federal agencies as part of multipurpose river basin development."
+        - "Run-of-river hydropower :: A run-of-river or diversion plant uses the natural flow of the river with little or no storage, so its output rises and falls with streamflow. Some run-of-river plants sit at low dams on a river, while others divert part of the flow through a canal or penstock to a powerhouse downstream. They typically cause smaller changes to river flow patterns than storage projects, but they still affect fish passage, sediment and the reach of river between the diversion and the powerhouse."
+        - "Pumped storage hydropower :: A pumped storage plant pumps water from a lower reservoir to an upper reservoir when electricity is plentiful and cheap, and releases it back through turbines when electricity is needed. It is a net consumer of electricity, because some energy is lost in each cycle, but it provides valuable storage, fast ramping and reserves. Pumped storage has historically been the dominant form of grid-scale energy storage in the United States. See the Pumped Storage segment for more detail."
+        - "Grid services: flexibility and reserves :: Grid operators must match supply and demand every second. Hydropower units can change output quickly and can sit partly loaded ready to respond, so they are widely used for load following, regulation and operating reserves. As wind and solar output rises and falls with the weather, this flexibility helps keep the grid balanced. The value of these services is not always captured in electricity prices, which is one reason research programmes study how hydropower is valued in different markets."
+        - "Grid services: black start and inertia :: After a widespread blackout, the grid has to be rebuilt from units that can start on their own. Many hydropower units need only a small amount of local power to open gates and start, so they are commonly designated as black start resources in restoration plans. Large hydropower generators are synchronous machines whose spinning mass contributes inertia, which slows the rate at which grid frequency changes after a sudden loss of generation and gives control systems time to respond."
+        - "Licensing and regulation :: The Federal Energy Regulatory Commission (FERC) licenses non-federal hydropower projects under the Federal Power Act for terms of up to 50 years, and also oversees the safety of the dams at those projects. A license sets operating conditions and often includes measures for fish and wildlife, recreation and water quality. Before FERC can issue a license, the state must grant or waive a Clean Water Act Section 401 water quality certification, federal resource agencies may prescribe fishways, and consultation under the Endangered Species Act and review under the National Environmental Policy Act apply. Relicensing an existing project can take many years. The Hydropower Regulatory Efficiency Act of 2013 and America's Water Infrastructure Act of 2018 made changes intended to simplify licensing for some small, conduit, non-powered dam and closed-loop pumped storage projects."
+        - "The federal hydropower fleet :: Hydropower plants at federal dams are owned and operated by the U.S. Army Corps of Engineers, the Bureau of Reclamation and the Tennessee Valley Authority. These projects were authorised by Congress for multiple purposes, and generation is one purpose among several. Outside the Tennessee Valley, power from Corps and Reclamation plants is marketed by the Power Marketing Administrations of the Department of Energy: the Bonneville Power Administration, the Western Area Power Administration, the Southwestern Power Administration and the Southeastern Power Administration. By law they give preference in sales to public bodies and cooperatives, and they set rates to recover costs. TVA generates and sells power from its own hydropower plants alongside its other resources."
+        - "Non-powered dams and conduits :: Most dams in the United States were built for flood control, water supply, irrigation, navigation or recreation and have no generating equipment. Adding turbines to suitable existing dams, or to irrigation canals and water supply pipes (conduit hydropower), can produce electricity without building a new dam. Department of Energy and national laboratory resource assessments have identified this as a meaningful opportunity, but each site depends on head, flow, the dam's condition, the owner's other purposes, transmission access, environmental effects and economics. Adding power to a dam also adds operational, safety and regulatory responsibilities."
+        - "Drought and water variability :: Hydropower output depends on the water available, so it varies from year to year with precipitation, snowpack and runoff. In dry years, reservoirs may be drawn down and generation falls, and other sources must make up the difference; in wet years, generation can be high. Shifts in the timing of snowmelt and in drought patterns are an important planning consideration for hydropower operators, grid planners and water managers. Annual statistics in this Atlas should always be read with the water conditions of that year in mind."
+        - "Workforce and equipment :: Hydropower depends on specialised skills: plant operators, mechanical and electrical technicians, protection and control engineers, dam safety engineers, hydrologists and environmental specialists. Major equipment such as turbine runners, generator windings and large transformers is custom-engineered and can have long lead times, so maintenance planning and spare parts strategy matter for reliability. Knowledge transfer as experienced staff retire is a recognised challenge in the industry."
+        - "Cybersecurity at hydropower plants :: Modern hydropower plants are monitored and controlled by digital systems: SCADA, programmable controllers, digital governors and excitation systems, and remote operation centres. Plants connected to the bulk power system may be subject to NERC Critical Infrastructure Protection standards depending on their size and role. Good practice includes network segmentation, secure remote access, asset inventories, monitoring and the ability to operate safely by hand. The Cybersecurity modules of this Atlas cover these defensive practices."
+    sources: [eia-hydropower-explained, doe-wpto, doe-hydropower-vision, ferc-hydropower, usace-hydropower, usbr-power, tva, doe-pmas, ornl-hydrosource, nha, iha, cisa-dams-sector, applied-insight-editorial]
+    related: ["BELONGS_TO industry:221111", "SUPPLIES_CATEGORY sector:energy", "facility:storage-hydropower", "facility:run-of-river-hydropower", "segment:pumped-storage", "segment:environmental-stewardship", "REGULATED_BY regulation:federal-power-act", "REGULATED_BY regulation:ferc-part-12", "REGULATED_BY regulation:clean-water-act-section-401", "GUIDED_BY regulation:nerc-cip", "regulation:hydropower-regulatory-efficiency-act-2013", "org:ferc", "org:usace", "org:usbr", "org:tva", "org:doe-wpto", "org:bpa", "org:wapa", "concept:francis-turbine", "concept:kaplan-turbine", "concept:pelton-wheel", "concept:hydraulic-head", "concept:capacity-factor", "technology:turbine-governor-control", "technology:low-head-and-conduit-hydropower", "course:hydropower-fundamentals", "category:hydropower-producers"]
+    last_verified: 2026-12-19
+
+  - slug: pumped-storage
+    name: Pumped Storage Hydropower
+    category: Energy
+    naics: ["221111"]
+    summary: Pumped storage plants store energy by pumping water uphill to a reservoir and generate electricity by releasing it back down through turbines. They act like very large rechargeable batteries for the grid.
+    details:
+      what_it_is: "A pumped storage hydropower project has two reservoirs at different elevations connected by tunnels or penstocks and a powerhouse with reversible pump-turbines (or separate pumps and turbines) and motor-generators. When electricity is abundant, the units run as pumps and lift water to the upper reservoir. When electricity is needed, water flows back down and the units generate. Open-loop projects are connected to a naturally flowing river or lake; closed-loop projects use reservoirs that are not continuously connected to a natural waterway after initial filling, apart from make-up water to replace evaporation and seepage."
+      why_it_matters: "Electricity has to be produced at the moment it is used. Storage breaks that link, letting surplus energy from low-demand periods or from wind and solar be used later. Pumped storage can store large amounts of energy for many hours, ramp quickly between pumping and generating, and provide reserves, inertia and voltage support. It has long been the largest form of grid-scale energy storage in the United States and is studied as a long-duration complement to batteries."
+      major_product_families:
+        - "Energy time-shifting (arbitrage): storing low-cost energy and delivering it at high-demand times"
+        - "Capacity to meet peak demand"
+        - "Operating reserves and fast ramping"
+        - "Frequency regulation, especially with variable-speed or ternary units that can regulate while pumping"
+        - "Inertia and voltage support from synchronous machines"
+        - "Black start capability at some plants"
+        - "Absorbing surplus renewable generation that would otherwise be curtailed"
+      value_chain:
+        - "Site identification: two reservoir sites with a large elevation difference, short horizontal distance, suitable geology, water source and transmission access"
+        - "Licensing: FERC licensing, with a streamlined option introduced for some closed-loop projects"
+        - "Design: reservoirs and dams, underground or surface powerhouse, tunnels, pump-turbines and motor-generators"
+        - "Construction: heavy civil works and tunnelling over several years"
+        - "Operations: daily and weekly cycles of pumping and generating, scheduled by the owner or grid operator"
+        - "Market participation: selling energy, capacity and ancillary services where markets exist, or utility integrated planning"
+      key_uses:
+        - Balancing daily demand cycles
+        - Integrating wind and solar generation
+        - Providing reserves and grid stability services
+        - Supporting system restoration and reliability planning
+      trends:
+        - Closed-loop designs that reduce effects on rivers and fish
+        - Variable-speed and ternary units for more flexible operation
+        - Use of former mines, quarries or existing reservoirs as one of the two reservoirs
+        - Interest in long-duration storage to support high shares of renewable energy
+        - Hybrid operation alongside batteries and solar
+        - Long development timelines and high up-front capital costs remain key barriers
+      sustainability: "Pumped storage uses more electricity than it produces, so its environmental performance depends on what electricity it stores and what generation it displaces. Open-loop projects affect the connected river through water withdrawals, fluctuating levels and fish entrainment; closed-loop projects avoid much of this but still involve land disturbance, reservoir creation, make-up water use and construction impacts. Licensing conditions address water quality, habitat and recreation."
+      sections:
+        - "How a pumped storage cycle works :: During pumping, motor-generators draw power from the grid to spin pump-turbines in reverse, lifting water to the upper reservoir. During generation, the flow reverses and the same machines produce electricity. Because pumps, turbines, motors and generators all have losses, only part of the energy used for pumping comes back as electricity; the rest is lost as heat and friction. The value of the plant lies in moving energy from times when it is worth less to times when it is worth more, and in the grid services it provides."
+        - "Open-loop and closed-loop projects :: Open-loop projects use an existing river, lake or reservoir as one or both of their reservoirs and remain connected to the natural water system. Closed-loop projects are designed so that their reservoirs are not continuously connected to a flowing water body, which limits effects on fish and river flows. The Hydropower Regulatory Efficiency Act of 2013 and America's Water Infrastructure Act of 2018 directed FERC to explore and then establish faster licensing processes for certain closed-loop pumped storage projects."
+        - "Pumped storage and dam safety :: The upper reservoir of a pumped storage project fills and drains frequently, and is often created by an embankment or concrete dam on a ridge or hilltop. Accurate level monitoring, reliable controls that stop pumping at the right level, spillway or overflow provisions and independent protection are essential. The 2005 failure of the upper reservoir at the Taum Sauk project in Missouri, caused by overtopping during pumping, is a widely studied lesson in instrumentation, controls and safety oversight."
+    sources: [eia-hydropower-explained, doe-wpto, doe-hydropower-vision, ferc-hydropower, ornl-hydrosource, nha, iha, applied-insight-editorial]
+    related: ["BELONGS_TO industry:221111", "SUPPLIES_CATEGORY sector:energy", "facility:pumped-storage-project", "segment:hydropower", "technology:closed-loop-pumped-storage", "technology:hybrid-hydro-storage", "incident:taum-sauk-2005", "regulation:hydropower-regulatory-efficiency-act-2013", "regulation:americas-water-infrastructure-act-2018", "REGULATED_BY regulation:federal-power-act", "org:ferc", "org:doe-wpto", "concept:hydraulic-head", "course:hydropower-fundamentals"]
+    last_verified: 2026-12-19
+
+  - slug: flood-risk-reduction
+    name: Flood Risk Reduction
+    category: Public safety
+    naics: ["924110", "237990"]
+    summary: Many dams are built to hold back floodwater and release it gradually, lowering flood peaks downstream. Flood risk reduction dams protect communities, farmland and infrastructure, but they reduce flood risk rather than eliminate it.
+    details:
+      what_it_is: "Dams and reservoirs operated to store part of a flood and release it at a rate the downstream channel can carry. Large multipurpose reservoirs reserve a flood control pool that is kept empty or partly empty during flood seasons. Smaller flood detention or retarding structures, many built on farm watersheds with assistance from the U.S. Department of Agriculture, hold water only briefly after storms. Flood risk reduction systems also include levees, floodwalls, diversion channels and floodways, and they work alongside non-structural measures such as floodplain management, flood insurance, warning systems and land-use planning."
+      why_it_matters: "Floods are among the most damaging natural hazards in the United States. Flood control reservoirs reduce damages to homes, businesses, farmland, roads and utilities and can buy time for warning and evacuation. At the same time, the presence of a dam or levee can encourage development in areas that remain exposed to floods larger than the design event or to a failure of the structure itself. Understanding residual risk is therefore part of living safely below a dam."
+      major_product_families:
+        - "Peak flow reduction by temporarily storing floodwater"
+        - "Controlled releases timed to downstream conditions"
+        - "Small watershed flood detention for rural and suburban areas"
+        - "Integrated systems of reservoirs, levees, floodways and channels"
+        - "Flood forecasting and coordinated reservoir operations"
+      value_chain:
+        - "Hydrologic and hydraulic studies to define flood risks and design floods"
+        - "Authorisation and cost sharing (for federal projects, Congress and local sponsors)"
+        - "Design and construction of dams, spillways, outlets and associated levees"
+        - "Operations according to water control manuals and rule curves"
+        - "Forecast-informed decisions during flood events in cooperation with weather and river forecasters"
+        - "Inspection, maintenance and rehabilitation of ageing structures"
+        - "Floodplain management, warning and emergency planning downstream"
+      key_uses:
+        - Protecting cities and towns along major rivers
+        - Reducing flood damage to agricultural land
+        - Protecting transportation and utility infrastructure
+        - Reducing the frequency of evacuations and emergency response
+      trends:
+        - Forecast-informed reservoir operations that use improved weather and runoff forecasts
+        - Re-evaluation of design floods as hydrologic records lengthen and extreme rainfall patterns change
+        - Rehabilitation of ageing small watershed dams that now have homes and roads downstream
+        - Combining structural protection with nature-based solutions and floodplain reconnection
+        - Greater emphasis on communicating residual risk to the public
+      sustainability: "Flood control reservoirs alter natural flood pulses that many river and floodplain ecosystems depend on. Modern approaches look for ways to provide environmental flows, reconnect floodplains where flood risk allows, and use natural features such as wetlands to complement engineered structures."
+      sections:
+        - "How a flood control reservoir works :: Before and during the flood season, operators keep part of the reservoir empty. When a flood arrives, inflow is stored in that space and outflow is held to a level the downstream channel can safely carry. After the flood peak passes downstream, stored water is released gradually to recover the flood space for the next event. Operating rules, often expressed as rule curves in a water control manual, balance flood space against other purposes such as water supply and recreation."
+        - "Residual risk :: A flood control dam reduces flood risk for floods up to a certain size, but very large floods can exceed its capacity, forcing large releases through the spillway. Like any structure, a dam can also fail. People living downstream benefit from knowing their exposure, understanding warnings and knowing evacuation routes, and owners of higher-hazard dams prepare emergency action plans with local emergency managers."
+        - "Small watershed dams :: Thousands of small flood control dams were built on agricultural watersheds from the mid-twentieth century with help from the USDA Soil Conservation Service, now the Natural Resources Conservation Service. Many were designed when land downstream was farmland. As development has moved below some of these dams, their hazard potential classification has increased, and rehabilitation programmes help local sponsors bring them up to current safety standards or decommission them."
+    sources: [usace-hydropower, fema-dam-safety, cisa-dams-sector, cisa-dams-ssp, usace-levee-safety, applied-insight-editorial]
+    related: ["facility:flood-detention-dam", "facility:levee-system", "segment:levees-and-coastal-barriers", "SUPPLIES_CATEGORY sector:emergency-services", "concept:flood-control-pool", "concept:rule-curve", "concept:inflow-design-flood", "safety:downstream-consequence-awareness", "safety:hydrologic-adequacy", "org:usace", "org:usda-nrcs", "org:fema", "technology:hydrologic-forecasting"]
+    last_verified: 2026-12-19
+
+  - slug: navigation
+    name: Inland Navigation
+    category: Transportation
+    naics: ["237990"]
+    summary: Locks and dams turn free-flowing rivers into a staircase of navigable pools, letting barges carry bulk cargo such as grain, coal, petroleum, chemicals and construction materials deep into the interior of the country.
+    details:
+      what_it_is: "Navigation dams hold rivers at depths that commercial vessels need, and locks lift and lower vessels between the pools. Together with channel dredging and maintenance, they make up the inland waterways system, much of which is built, operated and maintained by the U.S. Army Corps of Engineers. Unlike storage reservoirs, most navigation dams are relatively low and hold only modest storage; their job is to maintain pool depth rather than store water for long periods."
+      why_it_matters: "Barge transport moves very large quantities of bulk commodities with low fuel use per ton carried. Farm exports, energy products, fertilizers, chemicals, steel and construction aggregates rely on the waterways, so lock closures, low water during droughts and high water during floods affect supply chains and prices well beyond the river corridor. Navigation infrastructure is therefore a key link between the Dams Sector and the Transportation Systems Sector."
+      major_product_families:
+        - "Maintained navigation pools of reliable depth"
+        - "Lockage of commercial tows and recreational craft"
+        - "Channel maintenance through dredging and training structures"
+        - "Waterway condition information for shippers and operators"
+        - "Secondary benefits such as water supply, recreation and, at some dams, hydropower"
+      value_chain:
+        - "Authorisation and funding of waterway projects, with construction and major rehabilitation partly financed from the Inland Waterways Trust Fund, which is supported by a fuel tax paid by commercial users"
+        - "Design and construction of locks, dams and channel structures"
+        - "Lock operations around the clock on major rivers"
+        - "Scheduled maintenance closures and emergency repairs"
+        - "Shippers, barge operators, terminals and ports that move cargo"
+        - "Downstream users of commodities: agriculture, energy, manufacturing and construction"
+      key_uses:
+        - Export of grain and other farm products
+        - Movement of coal, petroleum products and chemicals
+        - Delivery of fertilizers, steel, cement and aggregates
+        - Recreational boating
+      trends:
+        - Ageing lock infrastructure and major rehabilitation programmes
+        - Planning of maintenance closures with industry to limit disruption
+        - Drought-related low water affecting loading and transit on major rivers
+        - Digital waterway information and lock scheduling tools
+        - Attention to cyber and physical security of lock control systems
+      sustainability: "Barges can be an energy-efficient way to move bulk cargo, but navigation structures and dredging change river habitats and can block fish movement. Environmental programmes on some waterways restore side channels, islands and backwaters and improve fish passage at locks and dams."
+      sections:
+        - "How a lock works :: A lock is a chamber with gates at each end. To raise a vessel, the lower gates close, valves open to fill the chamber from the upper pool, and when the water levels match the upper gates open. To lower a vessel the process is reversed. Filling and emptying use gravity alone. Large tows on major rivers may have to be split and locked through in more than one cycle when the tow is longer than the chamber."
+        - "Single points of disruption :: Because a river system is a chain of pools, a closure at one lock can stop traffic along an entire river segment. Closures happen for planned maintenance, unexpected mechanical failures, floods and low water. Shippers and the Corps share information about closures so that cargo can be rerouted, stockpiled or shifted to rail and truck where possible."
+    sources: [usace-navigation, cisa-dams-sector, cisa-dams-ssp, applied-insight-editorial]
+    related: ["facility:navigation-lock-and-dam", "SUPPLIES_CATEGORY sector:transportation-systems", "SUPPLIES_CATEGORY sector:food-and-agriculture", "SUPPLIES_CATEGORY sector:chemical", "org:usace", "technology:gate-control-systems", "guidance:spare-parts-and-supply-chain", "guidance:aging-infrastructure", "concept:tailwater"]
+    last_verified: 2026-12-19
+
+  - slug: water-supply-and-irrigation
+    name: Water Supply and Irrigation
+    category: Water
+    naics: ["221310", "22131"]
+    summary: Reservoirs store water in wet seasons and years so that it can be used in dry ones, for drinking water, industry, power plant cooling and irrigation of farmland.
+    details:
+      what_it_is: "Dams that store or divert water for municipal and industrial supply and for agriculture. Water supply reservoirs may be owned by cities, regional water authorities or private utilities; irrigation storage and diversion dams are owned by the Bureau of Reclamation, irrigation districts, canal companies and individual farmers. Diversion dams raise the river just enough to turn part of its flow into a canal, while storage dams hold water for months or years. Farm ponds and small private dams serve livestock watering and local irrigation."
+      why_it_matters: "Rainfall and snowmelt rarely arrive when water is needed most. In much of the western United States, storage reservoirs capture spring snowmelt and deliver it through the dry summer, making irrigated agriculture and growing cities possible. In the East, reservoirs provide drinking water for many communities and buffer droughts. Water supply links the Dams Sector directly to the Water and Wastewater Systems Sector and the Food and Agriculture Sector."
+      major_product_families:
+        - "Raw water storage for municipal treatment plants"
+        - "Irrigation water delivered through canals and pipelines"
+        - "Industrial and power plant cooling water"
+        - "Carryover storage that buffers multi-year droughts"
+        - "Livestock and farm water from small private dams and ponds"
+      value_chain:
+        - "Water rights and allocation under state law and interstate compacts"
+        - "Storage in reservoirs and diversion from rivers"
+        - "Conveyance through canals, tunnels and pipelines"
+        - "Treatment and distribution by water utilities, or delivery to farms by irrigation districts"
+        - "Return flows and reuse"
+      key_uses:
+        - Drinking water for cities and towns
+        - Irrigated crop production
+        - Industrial processes and cooling
+        - Livestock watering
+      trends:
+        - Drought and declining snowpack placing pressure on storage and allocation
+        - Reservoir sedimentation gradually reducing storage capacity
+        - Forecast-informed operations and conjunctive use with groundwater
+        - Water conservation and efficiency in agriculture and cities
+        - Ageing small private dams with limited owner resources for maintenance
+      sustainability: "Storing and diverting water changes downstream flows, temperatures and habitats, and can reduce water available to rivers, wetlands and estuaries. Water managers increasingly balance human supply with environmental flow needs, and many basins have programmes for endangered fish recovery and habitat restoration."
+      sections:
+        - "Storage versus diversion :: A storage dam creates a reservoir that holds water over time. A diversion dam is usually low and simply raises the water level so that part of the flow can enter a canal. Many irrigation systems use both: storage reservoirs upstream release water into the river, and diversion dams downstream turn it into canals that serve farms."
+        - "Water quality at the reservoir :: Reservoirs can stratify in summer, with warm water on top and cold, sometimes oxygen-poor water at depth. Water supply intakes at several depths allow operators to choose the best water for treatment. Algal blooms, sediment and runoff from the watershed also affect raw water quality, so source water protection is part of reservoir management."
+    sources: [usbr-power, cisa-dams-sector, cisa-dams-ssp, usace-hydropower, applied-insight-editorial]
+    related: ["BELONGS_TO industry:221310", "facility:water-supply-reservoir", "facility:diversion-dam", "facility:farm-pond-dam", "SUPPLIES_CATEGORY sector:water-and-wastewater", "SUPPLIES_CATEGORY sector:food-and-agriculture", "concept:reservoir-sedimentation", "concept:dead-storage", "material:water-resource", "org:usbr", "org:usda-nrcs"]
+    last_verified: 2026-12-19
+
+  - slug: levees-and-coastal-barriers
+    name: Levees and Coastal Barriers
+    category: Public safety
+    naics: ["237990", "924110"]
+    summary: Levees, floodwalls and storm surge barriers line rivers and coasts to keep floodwater away from communities. They are part of the Dams Sector because they are water-retaining structures whose performance protects lives and property.
+    details:
+      what_it_is: "Levees are embankments, usually of compacted soil, built along rivers or coasts to contain floodwater. Floodwalls are concrete or steel structures used where space is limited. Hurricane and storm surge barriers are gated structures across waterways that close during storms. Levee systems include closures, pump stations, drainage structures and interior drainage. The U.S. Army Corps of Engineers maintains the National Levee Database and runs a Levee Safety Program; many levees are owned and maintained by local levee districts and municipalities."
+      why_it_matters: "Large numbers of people and a great deal of property sit behind levees, often unaware of it. Levees reduce flood risk but cannot eliminate it: floods can exceed design levels, and levees can breach through overtopping, erosion, seepage or structural failure. The 2005 levee and floodwall failures in New Orleans during Hurricane Katrina showed how catastrophic the consequences can be and reshaped national approaches to levee safety and risk communication."
+      major_product_families:
+        - "River levees and floodwalls"
+        - "Coastal levees and storm surge barriers"
+        - "Pump stations and interior drainage"
+        - "Closure structures at road and rail crossings"
+        - "Levee inspection, risk assessment and risk communication"
+      value_chain:
+        - "Flood risk studies and levee design"
+        - "Construction and certification"
+        - "Operation and maintenance by local sponsors"
+        - "Inspection and risk assessment"
+        - "Flood fighting during events"
+        - "Floodplain management and emergency planning behind levees"
+      key_uses:
+        - Protecting cities along major rivers and coasts
+        - Protecting agricultural land
+        - Reducing storm surge flooding during hurricanes
+      trends:
+        - Risk-informed levee safety programmes
+        - Climate change, sea level rise and more intense rainfall increasing demands on coastal and river defences
+        - Levee setbacks and floodplain reconnection where feasible
+        - Communicating residual risk to people living behind levees
+      sustainability: "Levees separate rivers from their floodplains, reducing habitat and the natural storage of floodwater. Setback levees and floodplain restoration can lower flood heights and restore ecosystems while maintaining protection."
+      sections:
+        - "Levees are not dams, but share their risks :: A dam holds water most of the time; a levee usually holds water only during floods. That means levee weaknesses can go unnoticed for years until a flood loads them. Regular inspection, maintenance of vegetation and animal burrows, and attention to seepage and sand boils during high water are central to levee safety."
+    sources: [usace-levee-safety, cisa-dams-sector, cisa-dams-ssp, fema-dam-safety, applied-insight-editorial]
+    related: ["facility:levee-system", "facility:hurricane-and-storm-surge-barrier", "incident:hurricane-katrina-levees-2005", "segment:flood-risk-reduction", "safety:internal-erosion-and-seepage", "safety:overtopping-protection", "org:usace", "org:fema", "SUPPLIES_CATEGORY sector:emergency-services"]
+    last_verified: 2026-12-19
+
+  - slug: mine-tailings-and-industrial-impoundments
+    name: Mine Tailings and Industrial Impoundments
+    category: Industrial
+    naics: []
+    summary: Mines, power plants and industrial facilities use dams and impoundments to store waste materials such as mine tailings and coal ash. These structures can hold large volumes of saturated material and are regulated for safety.
+    details:
+      what_it_is: "Embankments built to contain mine tailings (finely ground rock left after minerals are extracted), coal mine refuse slurry, coal combustion residuals (coal ash) from power plants, and other industrial by-products. Some are raised in stages over their operating lives using different construction methods. In the United States, impoundments at mines are overseen by the Mine Safety and Health Administration, coal combustion residual units are subject to federal Environmental Protection Agency rules, and state dam safety programmes also regulate many industrial impoundments."
+      why_it_matters: "Failures of these structures can release large volumes of slurry that travel long distances, with severe consequences for people, rivers and property. The 1972 Buffalo Creek disaster in West Virginia, the 2008 Kingston coal ash release in Tennessee and international failures such as Mount Polley in Canada (2014) and Brumadinho in Brazil (2019) have driven major changes in regulation and industry practice."
+      major_product_families:
+        - "Tailings storage facilities at metal and mineral mines"
+        - "Coal refuse impoundments"
+        - "Coal combustion residual surface impoundments"
+        - "Industrial process water and waste ponds"
+      value_chain:
+        - "Design for the full operating and closure life of the facility"
+        - "Staged construction and raising during operations"
+        - "Monitoring and inspection by owners and regulators"
+        - "Closure, capping or removal of material at the end of operations"
+        - "Long-term care after closure"
+      key_uses:
+        - Storage of mine tailings
+        - Storage of coal combustion residuals
+        - Management of process water
+      trends:
+        - Closure of coal ash ponds and conversion to dry storage
+        - International emphasis on tailings governance and independent review
+        - Dewatered and filtered tailings technologies
+        - Improved monitoring, including remote sensing and automated instrumentation
+      sustainability: "Beyond failure risk, impoundments can leak contaminants into groundwater and surface water. Closure planning, liners, groundwater monitoring and reuse of materials where safe are central to environmental performance."
+      sections:
+        - "Why these dams are different :: Unlike water dams, many tailings and ash impoundments hold saturated fine-grained solids that can lose strength and flow if the containing structure fails. They are often raised over time while in use, and their life does not end when operations stop: closed facilities can remain in place for very long periods and need ongoing care."
+    sources: [msha, epa-ccr, cisa-dams-sector, cisa-dams-ssp, fema-dam-safety, applied-insight-editorial]
+    related: ["facility:mine-tailings-dam", "facility:coal-combustion-residual-impoundment", "incident:buffalo-creek-1972", "incident:kingston-coal-ash-2008", "incident:mount-polley-tailings-2014", "incident:brumadinho-tailings-2019", "REGULATED_BY regulation:msha-impoundment-standards", "REGULATED_BY regulation:epa-ccr-rule", "org:msha", "org:epa", "sector:critical-manufacturing", "sector:energy"]
+    last_verified: 2026-12-19
+
+  - slug: recreation
+    name: Recreation and Tourism
+    category: Community
+    naics: []
+    summary: Reservoirs and the rivers below dams support boating, fishing, swimming, camping and sightseeing, and are important to local economies. Recreation also brings the public close to dams, which shapes safety messaging.
+    details:
+      what_it_is: "Recreational use of reservoirs, shorelines, tailwaters and the lands around dams. Federal agencies such as the U.S. Army Corps of Engineers, the Bureau of Reclamation and the Tennessee Valley Authority manage extensive recreation areas at their projects, and FERC licenses for hydropower projects often include recreation facilities and public access. Some dams were built primarily for recreation, such as many small lakes for communities and housing developments."
+      why_it_matters: "Recreation is a major public benefit of many reservoirs and supports local businesses. It also creates public safety responsibilities: the waters immediately above and below dams can be dangerous, with strong currents, sudden changes in flow when gates or turbines operate, and hazardous recirculating currents below low-head dams. Reservoir level management for recreation is one of the purposes that operators balance against flood control, power and water supply."
+      major_product_families:
+        - "Boating, paddling and sailing on reservoirs"
+        - "Fishing in reservoirs and tailwaters"
+        - "Camping, picnicking and trail access on project lands"
+        - "Whitewater flows released for paddling on some rivers"
+        - "Visitor centres and public education"
+      value_chain:
+        - "Planning recreation facilities and access"
+        - "Operating levels and releases that support recreation where compatible with other purposes"
+        - "Partnerships with states, local governments and concessionaires"
+        - "Public safety signage, buoys and warning systems"
+      key_uses:
+        - Public recreation and tourism
+        - Fishing
+        - Environmental education
+      trends:
+        - Public safety campaigns about low-head dams
+        - Scheduled recreational releases in hydropower licenses
+        - Shoreline management and access improvements
+        - Drought and low reservoir levels affecting boat ramps and tourism
+      sustainability: "Recreation can bring pressure on shorelines and spread invasive species such as zebra and quagga mussels on boats and trailers. Boat inspection and cleaning programmes are an important stewardship measure."
+      sections:
+        - "Low-head dam safety :: Low-head dams can look harmless, but water flowing over them can form a powerful recirculating current at the base that traps swimmers and boaters. Signage, portage routes, public education and, in some cases, modification or removal of the dam are used to reduce these dangers."
+    sources: [usace-hydropower, usbr-power, tva, ferc-hydropower, cisa-dams-sector, applied-insight-editorial]
+    related: ["sector:commercial-facilities", "segment:environmental-stewardship", "org:usace", "org:usbr", "org:tva", "safety:downstream-consequence-awareness", "concept:tailwater", "guidance:public-communication"]
+    last_verified: 2026-12-19
+
+  - slug: environmental-stewardship
+    name: Environmental Stewardship
+    category: Environment
+    naics: ["924110"]
+    summary: Dams change rivers in profound ways, altering flow, temperature, oxygen, sediment and the movement of fish. Environmental stewardship is the work of understanding and reducing those effects, from fish passage and environmental flows to dam removal and river restoration.
+    details:
+      what_it_is: "The policies, engineering and science that manage the environmental effects of dams and reservoirs. It includes fish passage facilities and screens, minimum and environmental flows, ramping limits, temperature and dissolved oxygen management, sediment management, control of invasive species, habitat restoration, monitoring programmes and, where appropriate, the removal of dams that no longer serve their purpose. Much of this work is set out in hydropower license conditions, endangered species recovery programmes, water quality certifications and federal agency operating plans."
+      why_it_matters: "Rivers support fisheries, wildlife, water quality, cultural resources and the livelihoods and traditions of many communities, including tribal nations whose treaty rights are tied to fish. Dams provide important services but also fragment rivers, block migratory fish, trap sediment, and change the timing and temperature of flows. Addressing these effects is required by law in many cases and is central to the long-term social license of dam owners, particularly hydropower operators seeking new licenses."
+      major_product_families:
+        - "Upstream fish passage: fish ladders, fish lifts, nature-like fishways and trap-and-haul programmes"
+        - "Downstream fish passage: screens, bypass systems, surface collectors, spill and fish-friendly turbines"
+        - "Environmental flows: minimum flows, pulse flows and ramping rate limits"
+        - "Water quality management: temperature control, dissolved oxygen enhancement, total dissolved gas management"
+        - "Sediment management: flushing, sluicing, bypass and dredging"
+        - "Habitat restoration, monitoring and adaptive management"
+        - "Dam removal and river restoration"
+        - "Invasive species prevention and control"
+      value_chain:
+        - "Baseline studies of fish, habitat, water quality and cultural resources"
+        - "Licensing, certification and consultation with resource agencies and tribes"
+        - "Design and construction of passage, screening and water quality facilities"
+        - "Operations that meet flow, temperature and oxygen requirements"
+        - "Monitoring, reporting and adaptive management"
+        - "Decommissioning and removal studies where a dam no longer serves its purpose"
+      key_uses:
+        - Recovery of migratory fish such as salmon, steelhead, shad, herring and eels
+        - Protection of water quality for drinking water and aquatic life
+        - Restoration of river and floodplain ecosystems
+        - Meeting license, permit and endangered species requirements
+      trends:
+        - Growth in dam removals, mostly of small, obsolete dams, supported by research on outcomes
+        - Large removal projects such as those on the Elwha and Klamath rivers providing lessons on sediment and fish recovery
+        - Fish-friendly turbine designs and improved downstream passage technologies
+        - Research on greenhouse gas emissions from reservoirs
+        - Integrating climate change into flow and temperature planning
+        - Basin-scale approaches that consider many dams together when deciding where to invest in passage, removal or new hydropower
+      sustainability: "Environmental stewardship is the sustainability core of the Dams Sector. Its aim is not to judge dams as good or bad, but to understand trade-offs and manage them: keeping the benefits of flood control, water supply and clean electricity while reducing harm to rivers and the species and communities that depend on them."
+      sections:
+        - "Fish passage :: Many fish migrate between rivers and the sea, or within river systems, to spawn and feed. Dams can block their path. Upstream passage uses fish ladders (a series of pools that fish climb), fish lifts or elevators, nature-like bypass channels and, on some rivers, collecting fish and trucking them around dams. Downstream passage is often harder: young fish moving downstream may pass through turbines, spillways or bypass systems, so screens, surface collectors, carefully managed spill and fish-friendly turbine designs are used to improve survival. Under the Federal Power Act, the Secretaries of Commerce and the Interior, through NOAA Fisheries and the U.S. Fish and Wildlife Service, can prescribe fishways that FERC must include in hydropower licenses."
+        - "Environmental flows :: The pattern of a river's flow, not just its volume, shapes its ecosystem. Floods move gravel and rebuild habitat, low flows concentrate fish, and seasonal timing cues spawning and migration. Dam operations can flatten these patterns or create rapid daily fluctuations when hydropower plants follow demand. Licenses and operating plans therefore set minimum flows, limits on how fast releases can change (ramping rates), and sometimes scheduled pulse flows that mimic natural events."
+        - "Water temperature :: Reservoirs often stratify in warm months, with warm water near the surface and cold water at depth. Releases from deep outlets can make rivers colder than they would naturally be, which can benefit cold-water species such as trout and salmon but alter native warm-water ecosystems; releases from the surface can do the opposite. Selective withdrawal structures let operators draw water from different depths to meet temperature targets, and managing cold-water storage through dry years is a key concern on some salmon rivers."
+        - "Dissolved oxygen and dissolved gas :: Water deep in a stratified reservoir can lose much of its dissolved oxygen as organic matter decays, and releasing it through turbines can lower oxygen levels downstream, stressing fish and other aquatic life. Operators use techniques such as turbine venting, aerating weirs, oxygen injection and reservoir mixing to raise oxygen levels. In the opposite direction, water plunging over spillways can become supersaturated with dissolved gases, which can harm fish; spillway design and spill management help control total dissolved gas."
+        - "Sediment :: Rivers carry sand, silt and gravel. A reservoir slows the water and traps much of this sediment, gradually filling the reservoir and starving the river downstream of the material that builds bars, beaches, deltas and spawning gravel. Sediment management approaches include flushing and sluicing through low-level outlets, bypass tunnels, dredging, and watershed measures to reduce erosion. Sediment is also a central question in dam removal, where released sediment must be managed so that it restores rather than harms downstream habitat."
+        - "Reservoir emissions: an open research area :: Hydropower generates electricity without burning fuel, but reservoirs can release greenhouse gases, especially methane, as flooded vegetation and organic matter washed in from the watershed decompose. Emissions vary widely depending on climate, reservoir age, depth, organic inputs and how water is released, and measuring them is difficult. Researchers and international bodies continue to develop methods for estimating these emissions, and results should be read as site-specific and uncertain rather than as a single number for all reservoirs."
+        - "Dam removal and river restoration :: Many dams in the United States are old, small and no longer serve their original purpose, such as powering mills. When repair costs are high, safety risks significant or environmental benefits large, owners and communities sometimes decide to remove a dam. The U.S. Geological Survey studies the physical and ecological responses to removal and maintains information about removals. Well-known projects include the removal of the Elwha River dams in Washington State and of four dams on the Klamath River in Oregon and California, both among the largest dam removals ever undertaken. Studies of removals show that rivers can respond quickly as sediment moves downstream and fish return, though outcomes depend on each site."
+        - "Invasive species :: Reservoirs and the infrastructure of dams can be affected by invasive species. Zebra and quagga mussels attach to intakes, trash racks, cooling water systems and pipes, raising maintenance costs and reducing performance. Invasive aquatic plants can clog intakes and affect recreation, and reservoirs can favour non-native fish. Prevention through boat inspection and cleaning, monitoring and early detection, and resistant coatings and treatment systems are the main responses."
+        - "Licensing conditions and environmental law :: Environmental requirements for dams come from several sources. For non-federal hydropower, FERC licenses must give equal consideration to power and non-power values such as fish and wildlife, recreation and environmental quality, a requirement added to the Federal Power Act by the Electric Consumers Protection Act of 1986. States issue Clean Water Act Section 401 water quality certifications whose conditions become part of the license. The Endangered Species Act requires federal agencies to consult on effects to listed species, and the National Environmental Policy Act requires environmental review of major federal actions. Federal dams operated by the Corps of Engineers and Reclamation follow their own authorisations, biological opinions and environmental compliance programmes."
+        - "Balancing purposes :: Every dam serves a set of purposes, and every operating decision involves trade-offs among them. Holding more water for summer recreation may reduce flood space; generating at peak hours may create rapid flow changes; releasing cold water for salmon may reduce water available later in the year. Good stewardship depends on clear objectives, sound science, monitoring and transparent decision making with the many interests that rely on a river."
+    sources: [noaa-fisheries, usfws-fish-passage, usgs-dam-removal, epa-cwa-401, ferc-hydropower, doe-wpto, doe-hydropower-vision, ornl-hydrosource, usace-hydropower, usbr-power, iha, applied-insight-editorial]
+    related: ["segment:hydropower", "concept:fish-ladder", "concept:minimum-flow", "concept:reservoir-sedimentation", "material:sediment", "technology:fish-friendly-turbines", "REGULATED_BY regulation:clean-water-act-section-401", "REGULATED_BY regulation:endangered-species-act", "REGULATED_BY regulation:national-environmental-policy-act", "regulation:federal-power-act", "safety:rehabilitation-and-removal", "org:noaa-fisheries", "org:usfws", "org:usgs", "org:epa", "category:environmental-and-river-organizations", "course:rivers-reservoirs-and-the-environment", "topic:environmental-engineering"]
+    last_verified: 2026-12-19

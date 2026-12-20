@@ -1,0 +1,349 @@
+# Sector-level and industry-level relationships only. No companies, facilities, locations,
+# quantities or operational dependency chains. Link widths in diagrams are NOT quantitative.
+# direction: to_primary   = the other sector supplies the Dams Sector (inbound dependency);
+#            from_primary = the Dams Sector supplies the other sector (outbound service).
+# evidence_status: documented = described in the cited public source;
+#                  widely_accepted = general industry knowledge, not tied to one citation;
+#                  illustrative = simplified teaching example.
+cross_sector:
+  - sector: energy
+    flows:
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "hydroelectric generation and grid services", description: "Hydropower plants at dams supply renewable electricity and flexible services such as load following, operating reserves, voltage support, inertia and black start capability for system restoration."}
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "energy storage through pumped storage", description: "Pumped storage projects store surplus electricity and return it when needed, helping balance supply and demand."}
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "cooling water and fuel transport", description: "Reservoirs supply cooling water to some thermal power plants, and navigable waterways carry coal and petroleum products by barge."}
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "electric power for operations", description: "Gates, pumps, locks, lighting, control systems and communications at dams depend on reliable station service and backup power."}
+    direct_dependencies: [Hydropower contributes renewable generation and flexibility to regional grids, Grid restoration plans rely on black start capable hydropower units in many regions, Dam operations depend on electric power and backup generation for gates and control systems]
+    indirect_dependencies: [Thermal power plants that draw cooling water from reservoirs, Barge delivery of fuels on locked rivers]
+    economic_significance: Hydropower is a long-established source of renewable electricity in the United States and a major source of grid flexibility; federal hydropower is marketed to public power utilities and cooperatives through the Power Marketing Administrations and TVA.
+    shared_infrastructure: [Transmission lines and substations, Control centres and telecommunications, Reservoirs used for both generation and cooling]
+    resilience_considerations: [Drought reduces hydropower output and can coincide with high demand, Loss of grid power at a dam must not prevent safe gate operation, Hydropower plants connected to the bulk power system may be subject to NERC CIP cybersecurity standards]
+    cooperation_opportunities: [Joint restoration planning and black start exercises with grid operators, Sharing of water forecasts between reservoir and grid operators, Coordinated cybersecurity information sharing across hydropower and electric utilities]
+    public_research: [doe-hydropower-vision, ornl-hydrosource, doe-wpto]
+    confidence: high
+    evidence_status: documented
+    sources: [cisa-dams-sector, eia-hydropower-explained, doe-wpto, doe-hydropower-vision, doe-pmas, nerc-cip]
+
+  - sector: water-and-wastewater
+    flows:
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "raw water storage and supply", description: "Reservoirs store water for municipal and industrial supply, providing a buffer through dry seasons and droughts."}
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "regulated river flows", description: "Releases from upstream dams help maintain river flows used by downstream water intakes and wastewater discharges."}
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "water quality data and coordination", description: "Water utilities share source water quality concerns that influence reservoir operations and watershed protection."}
+    direct_dependencies: [Many communities draw drinking water from reservoirs, Downstream intakes depend on regulated flows during dry periods]
+    indirect_dependencies: [Reservoir water quality affects treatment costs, Sediment and algal blooms in reservoirs affect treatment]
+    economic_significance: Storage reservoirs make reliable public water supply possible in many regions, especially where precipitation is seasonal or snowmelt-driven.
+    shared_infrastructure: [Reservoirs, intakes and conveyance systems, Watersheds and source water protection areas, Control systems from similar vendors]
+    resilience_considerations: [Drought planning requires coordination between reservoir operators and water utilities, Dam failure or emergency drawdown can interrupt water supply, Both sectors face similar operational technology cyber risks]
+    cooperation_opportunities: [Joint drought contingency planning, Source water protection partnerships, Shared OT security training and exercises]
+    public_research: [cisa-dams-sector, usgs-water]
+    confidence: high
+    evidence_status: documented
+    sources: [cisa-dams-sector, cisa-dams-ssp, cisa-sectors, usgs-water]
+
+  - sector: transportation-systems
+    flows:
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "navigable inland waterways", description: "Locks and dams maintain the pool depths that barges need, enabling bulk freight movement on inland rivers."}
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "flood protection for transport corridors", description: "Flood control reservoirs and levees reduce flooding of roads, railways, airports and ports."}
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "access routes and delivery of materials and equipment", description: "Dam construction, maintenance and emergency response depend on roads, rail and waterways to move people, heavy equipment and materials."}
+    direct_dependencies: [Barge freight on locked rivers depends on lock availability and pool levels, Transport infrastructure in floodplains benefits from flood risk reduction]
+    indirect_dependencies: [Roads and bridges across dam crests or downstream may be affected by dam operations or emergencies, Delivery of large replacement parts depends on heavy-haul routes]
+    economic_significance: Inland waterways are a low-cost route for bulk commodities such as grain, coal, petroleum, chemicals and aggregates, so lock reliability affects freight costs and supply chains.
+    shared_infrastructure: [Inland waterways and locks, Roads and bridges that cross dams, Ports and terminals]
+    resilience_considerations: [Unplanned lock closures and low water can halt barge traffic on whole river segments, Floods can close navigation and damage transport infrastructure, Evacuation routes must be considered in dam emergency planning]
+    cooperation_opportunities: [Advance notice and joint planning of lock maintenance closures with industry, Sharing of waterway condition information, Inclusion of transportation agencies in emergency action plan exercises]
+    public_research: [usace-navigation]
+    confidence: high
+    evidence_status: documented
+    sources: [cisa-dams-sector, cisa-dams-ssp, usace-navigation]
+
+  - sector: food-and-agriculture
+    flows:
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "irrigation water", description: "Storage and diversion dams supply water that irrigated agriculture depends on, particularly in the western United States."}
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "flood protection for farmland and barge transport of crops", description: "Flood control reduces crop losses, and inland waterways carry grain exports and fertilizer deliveries."}
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "farm ownership and operation of small dams", description: "Many small dams and ponds are owned and maintained by farmers and ranchers for livestock water and irrigation."}
+    direct_dependencies: [Irrigated crop production depends on reliable reservoir storage and canal deliveries, Grain export routes depend on locks and dams]
+    indirect_dependencies: [Agricultural runoff affects reservoir water quality and sedimentation, Food processing depends on water and power supplied with help from dams]
+    economic_significance: Reservoirs and diversions underpin irrigated agriculture in arid regions, and inland waterways carry a substantial share of grain moving to export ports.
+    shared_infrastructure: [Irrigation canals and diversion works, Watersheds, Inland waterways]
+    resilience_considerations: [Drought reduces irrigation allocations, Ageing small agricultural dams may have limited owner resources for safety upgrades, Lock outages during harvest affect grain movement]
+    cooperation_opportunities: [Watershed conservation to reduce sedimentation, Technical assistance for small private dam owners, Joint drought planning with irrigation districts]
+    public_research: [usbr-power, usace-navigation]
+    confidence: high
+    evidence_status: documented
+    sources: [cisa-dams-sector, cisa-sectors, usbr-power, usace-navigation, applied-insight-editorial]
+
+  - sector: emergency-services
+    flows:
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "flood risk reduction and early notification", description: "Dams and levees reduce flood risk, and owners notify emergency managers of developing dam emergencies under their emergency action plans."}
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "warning, evacuation and response", description: "Local emergency management, police, fire and rescue services warn and evacuate people downstream and support response during dam emergencies and floods."}
+    direct_dependencies: [Emergency action plans rely on local emergency managers to warn and evacuate the public, Emergency services rely on dam owners for timely notification and information]
+    indirect_dependencies: [Inundation maps inform local hazard mitigation and evacuation planning, Mutual aid supports response to large floods]
+    economic_significance: Effective preparedness reduces loss of life and the cost of disasters; dam emergency planning is a shared responsibility between owners and public safety agencies.
+    shared_infrastructure: [Emergency alert and warning systems, Public safety communications, Emergency operations centres]
+    resilience_considerations: [Notification lists and plans must be kept current, Communications may be degraded during floods and storms, Exercises reveal gaps in coordination]
+    cooperation_opportunities: [Regular emergency action plan exercises with local emergency managers, Sharing of inundation information with planners, Use of the Incident Command System in joint response]
+    public_research: [fema-dam-safety, fema-nims]
+    confidence: high
+    evidence_status: documented
+    sources: [cisa-dams-sector, fema-dam-safety, fema-dam-safety-publications, fema-nims, noaa-nws]
+
+  - sector: communications
+    flows:
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "telemetry, remote control and voice communications", description: "Dams rely on leased lines, radio, cellular, satellite and fiber links for remote monitoring, control, alarms and emergency notification."}
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "electricity and rights of way", description: "Hydropower contributes to the electricity that communications networks need, and dam and transmission corridors can host communications infrastructure."}
+    direct_dependencies: [Remote operation and monitoring depend on communications links, Emergency notification depends on working telephone and radio systems]
+    indirect_dependencies: [Communications equipment at remote dams depends on backup power, Public warning relies on broadcast and wireless alert systems]
+    economic_significance: Communications are an essential operating input for modern dam operations, enabling central control of multiple dams and faster emergency response.
+    shared_infrastructure: [Radio towers and fiber, Backup power systems, Emergency alert systems]
+    resilience_considerations: [Plan for safe local operation when communications are lost, Maintain redundant communication paths for alarms and notification, Secure remote communication links against unauthorised access]
+    cooperation_opportunities: [Priority service restoration planning with carriers, Including communications loss in emergency action plan exercises]
+    public_research: [cisa-dams-sector, nist-sp-800-82r3]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-dams-sector, cisa-sectors, nist-sp-800-82r3, applied-insight-editorial]
+
+  - sector: information-technology
+    flows:
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "control system software, hardware, cloud and security services", description: "Dam owners depend on IT products and services for SCADA and historian software, business systems, data analytics, cloud platforms and cybersecurity tools."}
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "electricity and water for data centres", description: "Hydropower and reservoir water supply contribute to the power and cooling water used by data centres in some regions."}
+    direct_dependencies: [SCADA, historian and engineering software are IT products, Monitoring and analytics increasingly use cloud and IIoT platforms]
+    indirect_dependencies: [Software supply chain security affects control systems, Vendor remote support requires secure access arrangements]
+    economic_significance: Digital technology is now integral to dam operations, monitoring and safety management, making IT supply chains a dependency of the sector.
+    shared_infrastructure: [Software and hardware vendors, Cloud services, Identity and access systems]
+    resilience_considerations: [Separate business IT and operational technology networks, Manage vendor and software supply chain risk, Keep offline backups of configurations and control logic]
+    cooperation_opportunities: [Secure-by-design products for industrial systems, Coordinated vulnerability disclosure, Threat information sharing]
+    public_research: [nist-csf-2, nist-sp-800-82r3, cisa-cpg]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-dams-sector, nist-csf-2, nist-sp-800-82r3, cisa-cpg, isa-62443]
+
+  - sector: critical-manufacturing
+    flows:
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "turbines, generators, gates, transformers and steel", description: "Hydraulic turbines, generators, large transformers, gates, valves, hoists and structural steel are produced by critical manufacturing industries."}
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "electricity, water and waterway transport", description: "Manufacturers rely on electricity, process water and barge transport supported by dams and locks."}
+    direct_dependencies: [Dam construction and rehabilitation depend on custom-engineered heavy equipment, Manufacturers use barge transport for raw materials and heavy components]
+    indirect_dependencies: [Long lead times for large turbines and transformers affect repair durations, Steel and copper markets affect project costs]
+    economic_significance: Hydropower modernisation and dam rehabilitation create demand for specialised heavy equipment with relatively few qualified suppliers.
+    shared_infrastructure: [Inland waterways for heavy-lift shipments, Electric power, Industrial automation suppliers]
+    resilience_considerations: [Identify equipment with long replacement lead times, Keep critical spares for major components, Qualify alternative suppliers where practical]
+    cooperation_opportunities: [Equipment supply planning for emergencies, Shared lessons on OT security, as both sectors use similar control systems]
+    public_research: [doe-wpto]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-dams-sector, cisa-sectors, doe-wpto, census-naics, applied-insight-editorial]
+
+  - sector: chemical
+    flows:
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "process water, hydropower, navigation and flood protection", description: "Dams, locks and levees provide process and cooling water, electricity, barge routes for bulk chemicals and fertilizers, and flood protection for riverside industrial areas."}
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "construction and maintenance materials", description: "Concrete admixtures, sealants, coatings, lubricants, hydraulic fluids and water treatment products are used to build and maintain dams, locks and hydropower plants."}
+    direct_dependencies: [Barge transport of chemicals and fertilizers relies on locks and managed river levels, Riverside plants rely on managed water supply and flood control]
+    indirect_dependencies: [Hydropower contributes to regional electricity supply, Coatings and admixtures affect the durability of concrete and steel]
+    economic_significance: Inland waterways are an important low-cost route for bulk chemicals and fertilizers, so lock and dam performance affects delivered cost and timing.
+    shared_infrastructure: [Inland waterways, Regional water resources]
+    resilience_considerations: [Plan for lock closures, droughts and floods that interrupt barge movements, Include flood and dam failure scenarios in industrial emergency plans downstream of dams]
+    cooperation_opportunities: [Sharing waterway condition information with shippers, Joint flood preparedness planning]
+    public_research: [cisa-sectors]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, cisa-dams-sector, usace-navigation, applied-insight-editorial]
+
+  - sector: nuclear
+    flows:
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "cooling water and regulated river levels", description: "Some nuclear power plants draw cooling water from reservoirs or regulated rivers whose levels and flows are influenced by dams."}
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "flood regulation and upstream dam safety information", description: "Upstream reservoirs moderate floods, and flood hazard evaluations for nuclear facilities located downstream consider the possibility of upstream dam failure, so dam safety information matters to them."}
+    direct_dependencies: [Cooling water supply for some plants depends on reservoir and river management]
+    indirect_dependencies: [Both sectors contribute to the same regional electric grids, Drought and high water temperatures can affect cooling for thermal plants]
+    economic_significance: The connection is specific to plants located on regulated rivers and reservoirs, but where it exists it links water management and dam safety to nuclear safety.
+    shared_infrastructure: [River systems and reservoirs, Transmission networks]
+    resilience_considerations: [Coordinate on flood forecasting and upstream dam emergencies, Consider low water and high temperature conditions during droughts]
+    cooperation_opportunities: [Sharing of flood and reservoir operations information, Inclusion of downstream critical facilities in dam emergency planning]
+    public_research: [cisa-sectors]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, cisa-dams-sector, applied-insight-editorial]
+
+  - sector: government-services-and-facilities
+    flows:
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "ownership, regulation, funding and research", description: "Federal, state and local governments own many dams, regulate dam safety, fund rehabilitation and research, and authorise federal water resources projects."}
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "public services to government facilities", description: "Government buildings and communities rely on water, power and flood protection provided with the help of dams and levees."}
+    direct_dependencies: [Federal agencies own and operate many large dams, State dam safety programmes regulate most non-federal dams, Rehabilitation grants support eligible high hazard dams]
+    indirect_dependencies: [Government data programmes such as the National Inventory of Dams support planning and research]
+    economic_significance: Government is both a major owner and the main regulator in the Dams Sector, so public budgets and programmes directly shape dam condition and safety.
+    shared_infrastructure: [Public lands and waters, Emergency management agencies, Public data systems]
+    resilience_considerations: [Programme funding and staffing affect inspection and rehabilitation rates, Continuity of government operations during floods]
+    cooperation_opportunities: [Federal-state partnerships in dam safety, Public-private information sharing through sector partnership councils]
+    public_research: [fema-dam-safety, usace-nid]
+    confidence: high
+    evidence_status: documented
+    sources: [cisa-dams-sector, cisa-dams-ssp, fema-dam-safety, fema-hhpd, usace-nid]
+
+  - sector: commercial-facilities
+    flows:
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "recreation, tourism and flood protection", description: "Reservoirs support marinas, resorts, campgrounds and tourism businesses, and flood risk reduction protects commercial districts."}
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "visitor services and public gathering places", description: "Visitor centres, concessions and recreation facilities at dams are operated with commercial partners and bring the public close to dams."}
+    direct_dependencies: [Recreation businesses depend on reservoir levels, Commercial areas in floodplains benefit from flood protection]
+    indirect_dependencies: [Public venues downstream of dams benefit from community emergency planning and notification]
+    economic_significance: Reservoir recreation supports local economies, while commercial development downstream of dams increases the consequences that dam safety programmes must consider.
+    shared_infrastructure: [Local roads and utilities, Public warning systems]
+    resilience_considerations: [Drought and low reservoir levels affect recreation businesses, Public safety near dams requires signage and warning, Downstream development can raise a dam's hazard potential]
+    cooperation_opportunities: [Public safety messaging around dams and low-head dams, Inclusion of large venues in emergency notification planning]
+    public_research: [cisa-sectors]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, cisa-dams-sector, usace-hydropower, applied-insight-editorial]
+
+  - sector: healthcare-and-public-health
+    flows:
+      - {direction: from_primary, type: SUPPLIES_CATEGORY, exchanged: "water, power and flood protection for health facilities", description: "Hospitals and public health services rely on safe water supply, electricity and protection from floods supported by dams and levees."}
+      - {direction: to_primary, type: SUPPLIES_CATEGORY, exchanged: "emergency medical and public health response", description: "Health systems provide medical care, mass care support and public health guidance during floods and dam emergencies."}
+    direct_dependencies: [Hospitals in floodplains or inundation zones need to be included in dam emergency planning]
+    indirect_dependencies: [Water quality in reservoirs affects public health through drinking water supply, Floods can damage health facilities and disrupt services]
+    economic_significance: The connection is mostly about public safety - protecting health facilities and preparing medical response for flood events.
+    shared_infrastructure: [Water and power utilities, Emergency communications]
+    resilience_considerations: [Identify critical health facilities on inundation maps, Plan for evacuation of patients in high-risk areas, Coordinate public health messaging after floods]
+    cooperation_opportunities: [Inclusion of hospitals and health departments in dam emergency exercises, Sharing of inundation information with health emergency planners]
+    public_research: [fema-dam-safety]
+    confidence: medium
+    evidence_status: widely_accepted
+    sources: [cisa-sectors, cisa-dams-sector, fema-dam-safety, applied-insight-editorial]
+
+supply_chain:
+  nodes:
+    # upstream: inputs to the dam lifecycle
+    - {key: water-resource, label: Water resource, layer: upstream, description: "River flow, precipitation and snowmelt captured, stored or diverted by dams; the basic resource of the sector."}
+    - {key: construction-materials, label: Construction materials, layer: upstream, description: "Cement and concrete, aggregates, earthfill and rockfill, filter sand and gravel, clay, riprap stone, grout and geosynthetics."}
+    - {key: steel-and-metals, label: Steel and metals, layer: upstream, description: "Reinforcing and structural steel for concrete, gates and penstocks; electrical steel and copper for generators and transformers."}
+    - {key: hydromechanical-equipment, label: Hydromechanical equipment, layer: upstream, description: "Turbines, generators, gates, valves, hoists, trash racks and cranes, often custom engineered."}
+    - {key: electrical-and-control-equipment, label: Electrical and control equipment, layer: upstream, description: "Transformers, switchgear, governors, excitation systems, PLCs, SCADA hardware, sensors and telemetry."}
+    - {key: electricity-supply, label: Electricity supply, layer: upstream, description: "Station service and backup power that operate gates, pumps, locks and control systems."}
+    # lifecycle: the stages of a dam project
+    - {key: planning-and-licensing, label: Planning and licensing, layer: lifecycle, description: "Purpose definition, feasibility, hydrology, environmental review, authorisation of federal projects and licensing or permitting of non-federal ones."}
+    - {key: design-and-engineering, label: Design and engineering, layer: lifecycle, description: "Civil, geotechnical, hydraulic, structural, mechanical and electrical design, with independent review."}
+    - {key: construction, label: Construction, layer: lifecycle, description: "Foundation preparation, river diversion, placement of embankment or concrete, installation of gates and equipment."}
+    - {key: commissioning-and-first-filling, label: Commissioning and first filling, layer: lifecycle, description: "Testing of equipment and controlled first filling of the reservoir with close monitoring."}
+    - {key: operations, label: Operations, layer: lifecycle, description: "Day-to-day management of reservoir levels, releases, generation and lockages within operating rules and license conditions."}
+    - {key: monitoring-and-inspection, label: Monitoring and inspection, layer: lifecycle, description: "Instrumentation, surveillance, routine and periodic inspections, and performance reviews."}
+    - {key: maintenance-and-rehabilitation, label: Maintenance and rehabilitation, layer: lifecycle, description: "Routine maintenance, equipment overhauls, modernisation and major rehabilitation to meet current standards."}
+    - {key: decommissioning-and-removal, label: Decommissioning and removal, layer: lifecycle, description: "Retirement, breaching or removal of dams that are unsafe, obsolete or uneconomic, with sediment and river restoration planning."}
+    # downstream: services delivered
+    - {key: electricity-grid, label: Electricity grid, layer: downstream, description: "Hydroelectric energy, storage and grid services delivered through transmission to utilities and customers."}
+    - {key: water-supply, label: Water supply, layer: downstream, description: "Raw water delivered to municipal and industrial water systems."}
+    - {key: irrigated-agriculture, label: Irrigated agriculture, layer: downstream, description: "Irrigation water delivered through canals and pipelines to farms."}
+    - {key: inland-navigation, label: Inland navigation, layer: downstream, description: "Navigable pools and lockage for commercial barges and recreational craft."}
+    - {key: flood-risk-reduction, label: Flood risk reduction, layer: downstream, description: "Reduced flood peaks and protected communities, farmland and infrastructure."}
+    - {key: recreation-and-tourism, label: Recreation and tourism, layer: downstream, description: "Boating, fishing, camping and tourism on reservoirs and project lands."}
+    - {key: river-ecosystems, label: River ecosystems, layer: downstream, description: "Downstream rivers and habitats shaped by releases, fish passage and restoration."}
+    # supporting: enablers across the lifecycle
+    - {key: regulators-and-safety-agencies, label: Regulators and safety agencies, layer: supporting, description: "State dam safety programmes, FERC, FEMA's National Dam Safety Program, federal owner agencies' safety programmes, MSHA and EPA."}
+    - {key: environmental-agencies, label: Environmental and resource agencies, layer: supporting, description: "State water quality agencies, NOAA Fisheries, the U.S. Fish and Wildlife Service and others that set environmental conditions."}
+    - {key: grid-operators-and-power-marketing, label: Grid operators and power marketing, layer: supporting, description: "Balancing authorities, transmission operators, organised markets and the federal Power Marketing Administrations."}
+    - {key: emergency-management, label: Emergency management, layer: supporting, description: "Local, state and federal emergency managers, the National Weather Service and first responders."}
+    - {key: digital-and-ot-systems, label: Digital and OT systems, layer: supporting, description: "SCADA, telemetry, communications, business IT and cybersecurity services."}
+    - {key: workforce, label: Workforce, layer: supporting, description: "Operators, engineers, technicians, inspectors, hydrologists, environmental scientists and contractors."}
+    - {key: finance-and-insurance, label: Finance and insurance, layer: supporting, description: "Public appropriations, grants, utility rates, bonds, private capital and insurance."}
+    - {key: research-and-data, label: Research and data, layer: supporting, description: "National laboratories, universities, federal science agencies and public data such as the National Inventory of Dams."}
+
+  links:
+    # upstream -> lifecycle
+    - {from: water-resource, to: planning-and-licensing, exchanged: "hydrologic data and water rights", description: "Streamflow records, flood hydrology and water rights define what a project can do and what floods it must pass.", confidence: high, evidence_status: widely_accepted, sources: [usgs-water, fema-dam-safety-publications]}
+    - {from: water-resource, to: operations, exchanged: "inflow to the reservoir", description: "Inflow from rain and snowmelt is the input that operators store, release or pass through turbines.", confidence: high, evidence_status: widely_accepted, sources: [eia-hydropower-explained]}
+    - {from: construction-materials, to: construction, exchanged: "concrete, earthfill, rockfill, filters and riprap", description: "Dams are built from large volumes of local and processed materials whose quality is critical to safety.", confidence: high, evidence_status: widely_accepted, sources: [usbr-design-standards]}
+    - {from: construction-materials, to: maintenance-and-rehabilitation, exchanged: "repair materials", description: "Rehabilitation uses concrete, grout, filter materials, riprap and geosynthetics.", confidence: high, evidence_status: widely_accepted, sources: [usbr-design-standards]}
+    - {from: steel-and-metals, to: construction, exchanged: "reinforcing and structural steel", description: "Steel reinforces concrete and forms gates, penstocks and structural elements.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: hydromechanical-equipment, to: construction, exchanged: "turbines, generators and gates", description: "Hydromechanical equipment is installed during construction of powerhouses, spillways and outlets.", confidence: high, evidence_status: widely_accepted, sources: [doe-wpto]}
+    - {from: hydromechanical-equipment, to: maintenance-and-rehabilitation, exchanged: "replacement runners, rewinds and gate refurbishment", description: "Modernisation replaces or refurbishes turbines, generators and gates, often with long lead times.", confidence: high, evidence_status: widely_accepted, sources: [doe-wpto, doe-hydropower-vision]}
+    - {from: electrical-and-control-equipment, to: commissioning-and-first-filling, exchanged: "controls and instrumentation", description: "Control systems, protection and instrumentation are tested and calibrated during commissioning.", confidence: high, evidence_status: illustrative, sources: [applied-insight-editorial]}
+    - {from: electrical-and-control-equipment, to: operations, exchanged: "SCADA, governors and protection", description: "Electrical and control equipment lets operators run units and gates safely.", confidence: high, evidence_status: documented, sources: [nist-sp-800-82r3, cisa-dams-sector]}
+    - {from: electricity-supply, to: operations, exchanged: "station service and backup power", description: "Gates, pumps, locks and controls need reliable power, with backup generation for emergencies.", confidence: high, evidence_status: widely_accepted, sources: [cisa-dams-sector]}
+    # lifecycle -> lifecycle
+    - {from: planning-and-licensing, to: design-and-engineering, exchanged: "project purposes, criteria and conditions", description: "Authorisation and license conditions set purposes, design criteria and environmental requirements for design.", confidence: high, evidence_status: documented, sources: [ferc-hydropower, ferc-engineering-guidelines]}
+    - {from: design-and-engineering, to: construction, exchanged: "drawings, specifications and quality requirements", description: "Construction follows approved designs, with engineering oversight of foundations and materials.", confidence: high, evidence_status: widely_accepted, sources: [fema-dam-safety-publications]}
+    - {from: construction, to: commissioning-and-first-filling, exchanged: "completed works", description: "Completed works are tested and the reservoir filled gradually while performance is monitored.", confidence: high, evidence_status: widely_accepted, sources: [fema-dam-safety-publications]}
+    - {from: commissioning-and-first-filling, to: operations, exchanged: "project in service", description: "Once performance is confirmed, the project enters routine operation under its operating rules.", confidence: high, evidence_status: illustrative, sources: [applied-insight-editorial]}
+    - {from: operations, to: monitoring-and-inspection, exchanged: "operating data and observations", description: "Operating records and surveillance feed the monitoring and inspection programme.", confidence: high, evidence_status: documented, sources: [fema-dam-safety, ferc-dam-safety]}
+    - {from: monitoring-and-inspection, to: maintenance-and-rehabilitation, exchanged: "findings and recommendations", description: "Inspection findings and monitoring trends drive maintenance, investigations and rehabilitation.", confidence: high, evidence_status: documented, sources: [fema-dam-safety, ferc-dam-safety, usace-dam-safety]}
+    - {from: maintenance-and-rehabilitation, to: operations, exchanged: "restored or upgraded capability", description: "Repairs and upgrades return equipment and structures to service, sometimes with new capabilities.", confidence: high, evidence_status: illustrative, sources: [applied-insight-editorial]}
+    - {from: monitoring-and-inspection, to: decommissioning-and-removal, exchanged: "evidence for removal decisions", description: "Where deficiencies are severe or a dam no longer serves its purpose, evaluations can lead to decommissioning or removal.", confidence: medium, evidence_status: documented, sources: [usgs-dam-removal, fema-dam-safety]}
+    - {from: maintenance-and-rehabilitation, to: planning-and-licensing, exchanged: "relicensing and major modification", description: "Major modifications and relicensing bring a project back through planning and regulatory review.", confidence: medium, evidence_status: documented, sources: [ferc-hydropower]}
+    # lifecycle -> downstream
+    - {from: operations, to: electricity-grid, exchanged: "energy, storage and grid services", description: "Hydropower and pumped storage operations deliver energy, reserves, regulation and black start capability.", confidence: high, evidence_status: documented, sources: [eia-hydropower-explained, doe-hydropower-vision]}
+    - {from: operations, to: water-supply, exchanged: "stored and released raw water", description: "Reservoir operations deliver raw water to municipal and industrial systems.", confidence: high, evidence_status: documented, sources: [cisa-dams-sector]}
+    - {from: operations, to: irrigated-agriculture, exchanged: "irrigation deliveries", description: "Storage and diversion dams deliver water to irrigation canals and districts.", confidence: high, evidence_status: documented, sources: [usbr-power, cisa-dams-sector]}
+    - {from: operations, to: inland-navigation, exchanged: "pool levels and lockage", description: "Lock and dam operations maintain navigable depths and pass vessels.", confidence: high, evidence_status: documented, sources: [usace-navigation]}
+    - {from: operations, to: flood-risk-reduction, exchanged: "flood storage and controlled releases", description: "Flood control operations store floodwater and release it at safe rates.", confidence: high, evidence_status: documented, sources: [cisa-dams-sector, usace-levee-safety]}
+    - {from: operations, to: recreation-and-tourism, exchanged: "reservoir levels and recreational releases", description: "Operations influence reservoir levels and scheduled releases used for recreation.", confidence: medium, evidence_status: widely_accepted, sources: [ferc-hydropower]}
+    - {from: operations, to: river-ecosystems, exchanged: "environmental flows, temperature and fish passage", description: "Releases, ramping limits, water quality management and fish passage shape downstream river ecosystems.", confidence: high, evidence_status: documented, sources: [noaa-fisheries, usfws-fish-passage, epa-cwa-401]}
+    - {from: decommissioning-and-removal, to: river-ecosystems, exchanged: "restored river connectivity and sediment transport", description: "Dam removal reconnects rivers and restores sediment transport, with outcomes studied by federal scientists.", confidence: high, evidence_status: documented, sources: [usgs-dam-removal]}
+    # supporting -> lifecycle
+    - {from: regulators-and-safety-agencies, to: planning-and-licensing, exchanged: "licenses, permits and authorisations", description: "FERC licenses non-federal hydropower; states permit dams under state law; Congress authorises federal projects.", confidence: high, evidence_status: documented, sources: [ferc-hydropower, fema-dam-safety, uscode-fpa]}
+    - {from: regulators-and-safety-agencies, to: design-and-engineering, exchanged: "design criteria and guidelines", description: "Federal guidelines, FERC Engineering Guidelines and state rules set design and review criteria.", confidence: high, evidence_status: documented, sources: [fema-dam-safety-publications, ferc-engineering-guidelines]}
+    - {from: regulators-and-safety-agencies, to: monitoring-and-inspection, exchanged: "inspection requirements and oversight", description: "Regulators require and perform inspections and review owner monitoring programmes.", confidence: high, evidence_status: documented, sources: [ecfr-18-12, fema-dam-safety, msha, epa-ccr]}
+    - {from: environmental-agencies, to: planning-and-licensing, exchanged: "water quality certification, fishway prescriptions and consultation", description: "Section 401 certifications, fishway prescriptions and endangered species consultation shape license conditions.", confidence: high, evidence_status: documented, sources: [epa-cwa-401, noaa-fisheries, usfws-fish-passage, epa-esa]}
+    - {from: environmental-agencies, to: operations, exchanged: "flow, temperature and passage requirements", description: "Environmental conditions are implemented through day-to-day operating constraints.", confidence: high, evidence_status: documented, sources: [noaa-fisheries, epa-cwa-401]}
+    - {from: grid-operators-and-power-marketing, to: operations, exchanged: "dispatch instructions and market signals", description: "Grid operators and power marketers schedule hydropower within water and environmental constraints.", confidence: high, evidence_status: documented, sources: [doe-pmas, eia-hydropower-explained]}
+    - {from: emergency-management, to: operations, exchanged: "emergency coordination", description: "Emergency action plans link owners with emergency managers and the National Weather Service for warning and evacuation.", confidence: high, evidence_status: documented, sources: [fema-dam-safety-publications, noaa-nws]}
+    - {from: digital-and-ot-systems, to: operations, exchanged: "control, telemetry and communications", description: "SCADA, telemetry and communications support remote operation, alarms and data collection.", confidence: high, evidence_status: documented, sources: [nist-sp-800-82r3, cisa-dams-sector]}
+    - {from: digital-and-ot-systems, to: monitoring-and-inspection, exchanged: "automated monitoring and data management", description: "Automated instrumentation and data systems support surveillance and performance evaluation.", confidence: medium, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: workforce, to: operations, exchanged: "operators and technicians", description: "Safe operation depends on trained operators who can also operate equipment manually when needed.", confidence: high, evidence_status: widely_accepted, sources: [cisa-dams-sector]}
+    - {from: workforce, to: design-and-engineering, exchanged: "dam engineers and specialists", description: "Design and review rely on specialised civil, geotechnical, hydraulic and electrical engineers.", confidence: high, evidence_status: widely_accepted, sources: [asdso, ussd]}
+    - {from: finance-and-insurance, to: maintenance-and-rehabilitation, exchanged: "funding for repairs and upgrades", description: "Public budgets, grants such as the HHPD programme, utility rates and private capital fund rehabilitation.", confidence: high, evidence_status: documented, sources: [fema-hhpd, asce-infrastructure]}
+    - {from: finance-and-insurance, to: construction, exchanged: "capital for new projects", description: "Appropriations, bonds and private finance fund new construction and major modifications.", confidence: medium, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: research-and-data, to: planning-and-licensing, exchanged: "resource assessments and public data", description: "National laboratory resource assessments and public inventories inform planning and licensing.", confidence: medium, evidence_status: documented, sources: [ornl-hydrosource, usace-nid]}
+    - {from: research-and-data, to: monitoring-and-inspection, exchanged: "methods and lessons learned", description: "Research and case studies of incidents improve monitoring and inspection practice.", confidence: medium, evidence_status: documented, sources: [asdso-lessons, npdp, usbr-risk]}
+
+  strategies:
+    - slug: critical-spares
+      name: Critical spare parts
+      summary: Keeping or securing access to replacement parts for equipment with long lead times, such as turbine components, generator windings, large transformers and gate hoists.
+      details:
+        how_it_helps: Repair time at a dam or powerhouse is often set by the delivery time of one custom-engineered component. Holding that part, or sharing spares across a fleet, can turn many months of outage into days or weeks.
+        trade_offs: [Spares tie up capital, Stored parts need preservation and periodic checks, Custom equipment may not be interchangeable between units]
+      sources: [doe-wpto, applied-insight-editorial]
+    - slug: manual-operation-capability
+      name: Manual and local operation capability
+      summary: Ensuring that gates, valves and units can be operated locally and safely if power, communications or control systems are lost.
+      details:
+        how_it_helps: Floods, outages and cyber incidents can all disrupt remote control. Trained staff with procedures, site access and backup power can keep a dam safe while systems are restored.
+        trade_offs: [Requires staff to be available and trained, Remote sites may be hard to reach during storms, Procedures must be practised regularly to remain effective]
+      sources: [cisa-dams-sector, nist-sp-800-82r3]
+    - slug: backup-power-and-communications
+      name: Backup power and redundant communications
+      summary: Providing standby generation for gates and controls and more than one communication path for alarms and notifications.
+      details:
+        how_it_helps: Dam emergencies often occur during storms that also disrupt power and communications. Redundant supplies keep critical functions such as spillway gates and emergency notification working.
+        trade_offs: [Generators and batteries need fuel, testing and maintenance, Redundant links add cost and must also be secured]
+      sources: [cisa-dams-sector, fema-dam-safety-publications]
+    - slug: supplier-diversification
+      name: Supplier and contractor diversification
+      summary: Maintaining relationships with more than one qualified supplier, manufacturer and specialised contractor for critical equipment and services.
+      details:
+        how_it_helps: The market for large hydromechanical equipment and specialised dam construction has relatively few qualified providers. Pre-qualified alternatives reduce delays when one is unavailable.
+        trade_offs: [Qualification takes time and engineering review, Splitting work can raise costs, Suppliers may share upstream dependencies such as steel or electrical components]
+      sources: [doe-wpto, applied-insight-editorial]
+    - slug: asset-management-and-planned-rehabilitation
+      name: Asset management and planned rehabilitation
+      summary: Using condition assessments, risk information and life-cycle planning to schedule maintenance and rehabilitation before failures occur.
+      details:
+        how_it_helps: Planned work can be scheduled during low-demand or low-flow periods, with materials and contractors arranged in advance, which is safer and less disruptive than emergency repair.
+        trade_offs: [Requires sustained funding and data, Planned outages reduce generation or navigation availability, Risk-based priorities may defer lower-ranked needs]
+      sources: [usbr-risk, fema-dam-safety, asce-infrastructure]
+    - slug: emergency-materials-and-mutual-aid
+      name: Emergency materials and mutual aid
+      summary: Pre-arranging stockpiles of materials, equipment and contractor support, and mutual aid with other owners and agencies, for emergency repairs and flood fighting.
+      details:
+        how_it_helps: When a dam shows signs of distress, rapid access to materials such as riprap, filter material and pumps, and to equipment and crews, can stop a problem from becoming a failure.
+        trade_offs: [Stockpiles need space and upkeep, Agreements must be kept current, Shared resources may be in demand everywhere during a regional flood]
+      sources: [fema-dam-safety-publications, applied-insight-editorial]
+    - slug: workforce-succession
+      name: Workforce succession and knowledge retention
+      summary: Training new staff, documenting procedures and project history, and transferring knowledge from experienced operators and engineers.
+      details:
+        how_it_helps: Dams have long lives and unique histories. Retaining knowledge of past behaviour, repairs and operating practices supports safe decisions and faster recovery.
+        trade_offs: [Training takes time from experienced staff, Documentation must be maintained, Specialised skills are in demand across the industry]
+      sources: [asdso, ussd, applied-insight-editorial]
+    - slug: information-sharing-and-coordination
+      name: Information sharing and coordination
+      summary: Sharing timely information on forecasts, reservoir conditions, lock closures, equipment needs and threats among owners, grid operators, shippers, utilities and emergency managers.
+      details:
+        how_it_helps: Early information gives everyone more time to act - for example, shippers can reroute cargo before a lock closure, utilities can prepare for low water, and emergency managers can stage resources ahead of a flood.
+        trade_offs: [Requires trust and agreed rules on sensitive information, Shared data must be protected, Information alone does not create capacity]
+      sources: [cisa-dams-sector, cisa-dams-ssp, usace-navigation]

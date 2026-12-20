@@ -1,0 +1,850 @@
+# Publicly documented organisations active in the U.S. Dams Sector: federal owners and regulators, power marketing
+# administrations, national laboratories, research programmes and professional bodies. Profiles hold only name,
+# website, headquarters country, type and broad publicly described roles. No financial figures, no rankings, no
+# individual staff, and no commentary on any organisation's security or safety posture. `parent` is set only where
+# the parent is in this catalogue and the relationship is certain.
+table: organizations
+sources:
+  - {slug: usace-home, name: U.S. Army Corps of Engineers, publisher: U.S. Army Corps of Engineers, url: "https://www.usace.army.mil/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usbr-home, name: Bureau of Reclamation, publisher: Bureau of Reclamation, url: "https://www.usbr.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ferc-home, name: Federal Energy Regulatory Commission, publisher: Federal Energy Regulatory Commission, url: "https://www.ferc.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: doe-home, name: U.S. Department of Energy, publisher: U.S. Department of Energy, url: "https://www.energy.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ornl-home, name: Oak Ridge National Laboratory, publisher: Oak Ridge National Laboratory, url: "https://www.ornl.gov/", license: Public website, access_method: manual}
+  - {slug: pnnl-home, name: Pacific Northwest National Laboratory, publisher: Pacific Northwest National Laboratory, url: "https://www.pnnl.gov/", license: Public website, access_method: manual}
+  - {slug: usgs-home, name: U.S. Geological Survey, publisher: U.S. Geological Survey, url: "https://www.usgs.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: noaa-home, name: National Oceanic and Atmospheric Administration, publisher: National Oceanic and Atmospheric Administration, url: "https://www.noaa.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: bpa-home, name: Bonneville Power Administration, publisher: Bonneville Power Administration, url: "https://www.bpa.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: wapa-home, name: Western Area Power Administration, publisher: Western Area Power Administration, url: "https://www.wapa.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-home, name: U.S. Environmental Protection Agency, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usfws-home, name: U.S. Fish and Wildlife Service, publisher: U.S. Fish and Wildlife Service, url: "https://www.fws.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usda-nrcs-home, name: Natural Resources Conservation Service, publisher: U.S. Department of Agriculture, url: "https://www.nrcs.usda.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nerc-home, name: North American Electric Reliability Corporation, publisher: NERC, url: "https://www.nerc.com/", license: Public website, access_method: manual}
+  - {slug: epri-home, name: Electric Power Research Institute, publisher: EPRI, url: "https://www.epri.com/", license: Public website, access_method: manual}
+  - {slug: asce-home, name: American Society of Civil Engineers, publisher: ASCE, url: "https://www.asce.org/", license: Public website, access_method: manual}
+  - {slug: fema-home, name: Federal Emergency Management Agency, publisher: Federal Emergency Management Agency, url: "https://www.fema.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: hrf-home, name: Hydro Research Foundation, publisher: Hydro Research Foundation, url: "https://www.hydrofoundation.org/", license: Public website, access_method: manual}
+  - {slug: cisa-home, name: Cybersecurity and Infrastructure Security Agency, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/", license: U.S. Government work (public domain), access_method: manual}
+items:
+  - slug: usace
+    name: U.S. Army Corps of Engineers (USACE)
+    category: Federal owners and operators
+    summary: The largest federal owner and operator of dams in the United States. Its Civil Works programme builds and operates dams, locks and levees for flood risk management, navigation, hydropower, water supply, recreation and ecosystem restoration, and it maintains the National Inventory of Dams.
+    website: https://www.usace.army.mil/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Federal owners and operators, Regulators and safety agencies, Engineering and design, Research and academia]
+      product_families:
+        - Flood risk management reservoirs and levee systems
+        - Inland navigation locks and dams
+        - Federal hydropower generation (marketed by the power marketing administrations)
+        - Water supply storage and recreation areas
+        - National Inventory of Dams and National Levee Database
+      research_areas:
+        - Risk-informed dam and levee safety (with the Bureau of Reclamation)
+        - Hydrologic engineering and modelling software through its Hydrologic Engineering Center
+        - Coastal, hydraulic and geotechnical research through its Engineer Research and Development Center
+      sustainability: "USACE operates under an environmental operating framework and includes ecosystem restoration as a Civil Works mission, including fish passage, river restoration and environmental flow projects."
+      safety_commitments: "Runs a risk-informed Dam Safety Program and Levee Safety Program for its own structures, using Dam Safety Action Classification to prioritise risk reduction."
+      educational_resources:
+        - https://www.usace.army.mil/Missions/Civil-Works/Dam-Safety-Program/
+        - https://www.usace.army.mil/Missions/Civil-Works/Levee-Safety-Program/
+        - https://nid.sec.usace.army.mil/
+        - https://www.publications.usace.army.mil/
+    sources: [usace-home, usace-dam-safety, usace-nid]
+    related: ["category:federal-owners-operators", "regulation:usace-er-1110-2-1156", "regulation:best-practices-risk-analysis", "segment:flood-risk-reduction", "segment:navigation", "facility:navigation-lock-and-dam", "org:usbr", "sector:dams"]
+    last_verified: 2026-12-19
+
+  - slug: usbr
+    name: Bureau of Reclamation
+    category: Federal owners and operators
+    summary: A U.S. Department of the Interior agency that built and operates major dams, reservoirs and canals in the 17 western states. It is a major wholesale water supplier and one of the largest hydropower producers in the country.
+    website: https://www.usbr.gov/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Federal owners and operators, Hydropower producers, Engineering and design, Research and academia]
+      product_families:
+        - Irrigation and municipal water supply storage and delivery
+        - Federal hydropower generation (marketed mainly by WAPA and BPA)
+        - Flood risk reduction and river operations
+        - Design standards and technical publications
+      research_areas:
+        - Dam safety risk analysis and best practices
+        - Hydraulics, concrete and materials laboratories at its Technical Service Center
+        - Water conservation and drought resilience
+      sustainability: "Works on water conservation, drought response, fish and wildlife programmes and river restoration within its project areas."
+      safety_commitments: "Operates a Dam Safety Program under the Reclamation Safety of Dams Act, with periodic examinations, risk analysis and safety-of-dams modifications."
+      educational_resources:
+        - https://www.usbr.gov/ssle/damsafety/
+        - https://www.usbr.gov/damsafety/risk/methodology.html
+        - https://www.usbr.gov/power/
+        - https://www.usbr.gov/tsc/techreferences/
+    sources: [usbr-home, usbr-dam-safety, usbr-power]
+    related: ["category:federal-owners-operators", "regulation:reclamation-safety-of-dams-act", "regulation:best-practices-risk-analysis", "segment:water-supply-and-irrigation", "segment:hydropower", "org:usace", "org:wapa", "incident:teton-dam-1976"]
+    last_verified: 2026-12-19
+
+  - slug: tva
+    name: Tennessee Valley Authority (TVA)
+    category: Federal owners and operators
+    summary: A federally owned corporation created in 1933 that manages the Tennessee River system's dams and reservoirs for flood control, navigation, power generation, water supply and recreation, and supplies electricity across a seven-state region.
+    website: https://www.tva.com/
+    hq_country: United States
+    org_type: Federally owned corporation
+    parent: null
+    details:
+      industry_categories: [Federal owners and operators, Hydropower producers, Power marketing and grid]
+      product_families:
+        - Integrated river system operations (flood control, navigation, recreation)
+        - Conventional hydropower and pumped storage generation
+        - Wholesale electricity to local power companies
+        - Economic development and natural resource stewardship
+      research_areas:
+        - Reservoir operations and river forecasting
+        - Power system reliability
+      sustainability: "Manages public lands and reservoirs in the Tennessee Valley and runs natural resource and water quality programmes."
+      safety_commitments: "Operates a dam safety programme for its dams and was involved in the response to and clean-up of the 2008 Kingston coal ash spill at one of its fossil plants."
+      educational_resources:
+        - https://www.tva.com/
+    sources: [tva]
+    related: ["category:federal-owners-operators", "category:hydropower-producers", "segment:hydropower", "segment:pumped-storage", "incident:kingston-coal-ash-2008", "sector:energy"]
+    last_verified: 2026-12-19
+
+  - slug: ferc
+    name: Federal Energy Regulatory Commission (FERC)
+    category: Regulators and safety agencies
+    summary: An independent federal commission that licenses and inspects non-federal hydropower projects under the Federal Power Act. Its Division of Dam Safety and Inspections oversees the safety of the dams at those projects; it also regulates interstate electricity and approves NERC reliability standards.
+    website: https://www.ferc.gov/
+    hq_country: United States
+    org_type: Federal agency (independent regulatory commission)
+    parent: null
+    details:
+      industry_categories: [Regulators and safety agencies, Hydropower producers]
+      product_families:
+        - Hydropower licences, relicensing and exemptions
+        - Dam safety inspections and engineering reviews (18 CFR Part 12)
+        - Engineering Guidelines for the Evaluation of Hydropower Projects
+        - Approval of mandatory electric reliability standards, including NERC CIP
+      research_areas:
+        - Risk-informed decision-making for dam safety
+      sustainability: "Licensing decisions must give equal consideration to power and non-power values, including fish and wildlife, recreation and environmental quality."
+      safety_commitments: "Inspects licensed hydropower dams, reviews independent consultant reports and emergency action plans, and publishes engineering guidelines."
+      educational_resources:
+        - https://www.ferc.gov/dam-safety-and-inspections
+        - https://www.ferc.gov/industries-data/hydropower
+        - https://www.ferc.gov/industries-data/hydropower/dam-safety-and-inspections/eng-guidelines
+    sources: [ferc-home, ferc-dam-safety, ferc-hydropower]
+    related: ["category:regulators-and-safety-agencies", "regulation:federal-power-act", "regulation:ferc-part-12", "regulation:ferc-engineering-guidelines", "regulation:nerc-cip", "org:nerc", "segment:hydropower"]
+    last_verified: 2026-12-19
+
+  - slug: fema
+    name: Federal Emergency Management Agency (FEMA)
+    category: Regulators and safety agencies
+    summary: The Department of Homeland Security agency that leads the National Dam Safety Program, supporting state dam safety programmes, publishing the Federal Guidelines for Dam Safety and administering the High Hazard Potential Dams rehabilitation grants. It also leads national emergency management.
+    website: https://www.fema.gov/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Regulators and safety agencies, Emergency management]
+      product_families:
+        - National Dam Safety Program grants, training and technical assistance
+        - Federal Guidelines for Dam Safety publications (P-93, P-64, P-94 and others)
+        - Rehabilitation of High Hazard Potential Dams grants
+        - Disaster response, recovery and hazard mitigation programmes
+        - National Incident Management System
+      research_areas:
+        - Dam safety research priorities set with the Interagency Committee on Dam Safety
+        - Risk communication and public awareness of dam risk
+      sustainability: "Hazard mitigation programmes encourage communities to reduce flood risk, including risk below dams."
+      safety_commitments: "Chairs the Interagency Committee on Dam Safety and supports the National Dam Safety Review Board."
+      educational_resources:
+        - https://www.fema.gov/emergency-managers/risk-management/dam-safety
+        - https://www.fema.gov/emergency-managers/risk-management/dam-safety/publications
+        - https://www.fema.gov/emergency-managers/nims
+    sources: [fema-home, fema-dam-safety, fema-hhpd]
+    related: ["category:regulators-and-safety-agencies", "category:emergency-management", "regulation:national-dam-safety-program-act", "regulation:federal-guidelines-for-dam-safety", "regulation:hhpd-grant-program", "org:state-dam-safety-programs", "sector:emergency-services"]
+    last_verified: 2026-12-19
+
+  - slug: cisa
+    name: Cybersecurity and Infrastructure Security Agency (CISA)
+    category: Regulators and safety agencies
+    summary: The Department of Homeland Security agency that leads national efforts to reduce risk to cyber and physical infrastructure. CISA is the Sector Risk Management Agency for the Dams Sector and publishes sector resources, ICS security guidance and the Cross-Sector Cybersecurity Performance Goals.
+    website: https://www.cisa.gov/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Regulators and safety agencies, Emergency management]
+      product_families:
+        - Dams Sector resources and sector-specific planning
+        - Industrial control system advisories and guidance
+        - Cross-Sector Cybersecurity Performance Goals
+        - Known Exploited Vulnerabilities catalogue
+        - Voluntary assessments, exercises and training
+      research_areas:
+        - Operational technology security
+        - Cross-sector dependencies and resilience
+      sustainability: null
+      safety_commitments: "Works voluntarily with dam owners and operators, the Dams Sector Coordinating Council and government partners on security and resilience."
+      educational_resources:
+        - https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/dams-sector
+        - https://www.cisa.gov/topics/industrial-control-systems
+        - https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
+        - https://www.cisa.gov/stopransomware
+    sources: [cisa-home, cisa-dams-sector, cisa-dams-ssp, cisa-cpg]
+    related: ["category:regulators-and-safety-agencies", "regulation:cisa-cpg", "control:threat-information-sharing", "control:tabletop-and-joint-exercises", "guidance:cross-sector-coordination", "sector:dams"]
+    last_verified: 2026-12-19
+
+  - slug: doe
+    name: U.S. Department of Energy (DOE)
+    category: Research and academia
+    summary: The federal department responsible for energy policy and research. It funds hydropower and marine energy research through its Water Power Technologies Office, oversees the national laboratories, and houses the four federal power marketing administrations that sell power from federal dams.
+    website: https://www.energy.gov/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Research and academia, Power marketing and grid]
+      product_families:
+        - Hydropower and pumped storage research funding
+        - National laboratory system
+        - Federal power marketing administrations
+        - Energy sector cybersecurity programmes
+      research_areas:
+        - Hydropower technology, grid integration and pumped storage
+        - Energy sector resilience and cybersecurity
+      sustainability: "Research programmes address environmental performance of hydropower, including fish passage and water quality."
+      safety_commitments: null
+      educational_resources:
+        - https://www.energy.gov/eere/water/water-power-technologies-office
+        - https://www.energy.gov/power-marketing-administrations
+        - https://www.energy.gov/cmei/water/new-vision-united-states-hydropower
+    sources: [doe-home, doe-wpto, doe-pmas]
+    related: ["category:research-and-academia", "category:power-marketing-and-grid", "org:doe-wpto", "org:bpa", "org:wapa", "org:ornl", "org:pnnl", "sector:energy"]
+    last_verified: 2026-12-19
+
+  - slug: doe-wpto
+    name: DOE Water Power Technologies Office (WPTO)
+    category: Research and academia
+    summary: The DOE office that funds research, development and analysis on hydropower and marine energy, including new hydropower technologies, pumped storage, fish-friendly designs and the role of hydropower in the electric grid. It sponsored the 2016 Hydropower Vision report.
+    website: https://www.energy.gov/eere/water/water-power-technologies-office
+    hq_country: United States
+    org_type: Federal agency office
+    parent: doe
+    details:
+      industry_categories: [Research and academia, Hydropower producers]
+      product_families:
+        - Research funding opportunities and prizes
+        - Hydropower market and technology reports
+        - Hydropower Vision (2016)
+      research_areas:
+        - Low-head, conduit and non-powered dam hydropower
+        - Pumped storage hydropower and hybrid systems
+        - Environmental performance and fish passage
+        - Grid value and flexibility of hydropower
+        - Hydropower cybersecurity and digitalisation
+      sustainability: "Supports research to reduce environmental effects of hydropower and to quantify its role in a low-carbon grid."
+      safety_commitments: null
+      educational_resources:
+        - https://www.energy.gov/eere/water/water-power-technologies-office
+        - https://www.energy.gov/cmei/water/new-vision-united-states-hydropower
+    sources: [doe-wpto, doe-hydropower-vision]
+    related: ["org:doe", "org:ornl", "org:pnnl", "technology:fish-friendly-turbines", "technology:low-head-and-conduit-hydropower", "technology:closed-loop-pumped-storage", "segment:hydropower", "category:research-and-academia"]
+    last_verified: 2026-12-19
+
+  - slug: ornl
+    name: Oak Ridge National Laboratory (ORNL)
+    category: Research and academia
+    summary: A DOE national laboratory in Tennessee whose water power research includes HydroSource, a public data portal on U.S. hydropower assets, environmental effects and resource potential.
+    website: https://www.ornl.gov/
+    hq_country: United States
+    org_type: National laboratory
+    parent: doe
+    details:
+      industry_categories: [Research and academia]
+      product_families:
+        - HydroSource data portal
+        - Hydropower resource assessments and fleet datasets
+      research_areas:
+        - Hydropower fleet characterisation and resource potential at non-powered dams and new stream reaches
+        - Environmental science for hydropower
+        - Hydropower and grid systems analysis
+      sustainability: "Research on environmental performance of hydropower and river systems."
+      safety_commitments: null
+      educational_resources:
+        - https://hydrosource.ornl.gov/
+    sources: [ornl-home, ornl-hydrosource]
+    related: ["org:doe", "org:doe-wpto", "org:pnnl", "category:research-and-academia", "segment:hydropower", "segment:environmental-stewardship"]
+    last_verified: 2026-12-19
+
+  - slug: pnnl
+    name: Pacific Northwest National Laboratory (PNNL)
+    category: Research and academia
+    summary: A DOE national laboratory in Washington State that conducts research on hydropower and its environmental effects - including fish passage and fish-friendly turbine evaluation - as well as grid integration and energy cybersecurity.
+    website: https://www.pnnl.gov/
+    hq_country: United States
+    org_type: National laboratory
+    parent: doe
+    details:
+      industry_categories: [Research and academia]
+      product_families:
+        - Hydropower environmental research and tools
+        - Grid and energy systems analysis
+      research_areas:
+        - Fish passage and fish survival through hydropower facilities
+        - Hydropower operations and grid flexibility
+        - Operational technology cybersecurity for energy systems
+      sustainability: "Studies ways to reduce the effects of hydropower on fish and river ecosystems."
+      safety_commitments: null
+      educational_resources:
+        - https://www.pnnl.gov/
+    sources: [pnnl-home, doe-wpto]
+    related: ["org:doe", "org:doe-wpto", "org:ornl", "technology:fish-friendly-turbines", "segment:environmental-stewardship", "category:research-and-academia"]
+    last_verified: 2026-12-19
+
+  - slug: usgs
+    name: U.S. Geological Survey (USGS)
+    category: Research and academia
+    summary: The Department of the Interior's science agency. It operates the national streamgage network that dam operators and flood forecasters rely on, studies floods, sediment and earthquakes, and leads research on the effects of dam removal.
+    website: https://www.usgs.gov/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Research and academia, Environmental and river organizations]
+      product_families:
+        - Streamflow and water level monitoring data
+        - Earthquake hazard information and seismic hazard maps
+        - Dam Removal Information Portal and dam removal science
+        - Sediment and water quality studies
+      research_areas:
+        - Flood hydrology and streamflow statistics
+        - Sediment transport and reservoir sedimentation
+        - River response to dam removal
+        - Earthquake science
+      sustainability: "Provides scientific information for river restoration and water resource management."
+      safety_commitments: null
+      educational_resources:
+        - https://www.usgs.gov/mission-areas/water-resources
+        - https://www.usgs.gov/software/dam-removal-information-portal-drip
+    sources: [usgs-home, usgs-water, usgs-dam-removal]
+    related: ["category:research-and-academia", "technology:hydrologic-forecasting", "safety:seismic-safety", "safety:rehabilitation-and-removal", "concept:reservoir-sedimentation", "org:noaa"]
+    last_verified: 2026-12-19
+
+  - slug: noaa
+    name: National Oceanic and Atmospheric Administration (NOAA)
+    category: Emergency management
+    summary: The Department of Commerce agency for weather, oceans and fisheries. Its National Weather Service issues flood forecasts and warnings, and its River Forecast Centers produce river forecasts used by reservoir operators and emergency managers.
+    website: https://www.noaa.gov/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Emergency management, Research and academia]
+      product_families:
+        - Weather, flood and flash flood forecasts and warnings
+        - River forecasts from River Forecast Centers
+        - Precipitation frequency estimates used in hydrologic design
+      research_areas:
+        - Hydrologic and atmospheric modelling
+        - Extreme precipitation and climate
+      sustainability: "NOAA Fisheries, part of NOAA, protects marine and anadromous fish affected by dams."
+      safety_commitments: "Issues public warnings, including flash flood warnings associated with dam failure when notified."
+      educational_resources:
+        - https://www.weather.gov/
+    sources: [noaa-home, noaa-nws]
+    related: ["org:noaa-fisheries", "org:usgs", "technology:hydrologic-forecasting", "technology:flood-early-warning-systems", "guidance:warning-and-notification", "category:emergency-management"]
+    last_verified: 2026-12-19
+
+  - slug: bpa
+    name: Bonneville Power Administration (BPA)
+    category: Power marketing and grid
+    summary: A federal power marketing administration in the Pacific Northwest that markets wholesale power from the federal dams of the Columbia River system, operated by USACE and Reclamation, and operates a large share of the region's high-voltage transmission.
+    website: https://www.bpa.gov/
+    hq_country: United States
+    org_type: Federal power marketing administration
+    parent: doe
+    details:
+      industry_categories: [Power marketing and grid]
+      product_families:
+        - Wholesale marketing of federal hydropower
+        - High-voltage transmission
+        - Fish and wildlife mitigation funding in the Columbia River Basin
+      research_areas:
+        - Hydro system operations and grid integration
+      sustainability: "Funds a large fish and wildlife programme to mitigate the effects of the federal hydropower system on Columbia River Basin fish and wildlife."
+      safety_commitments: null
+      educational_resources:
+        - https://www.bpa.gov/
+        - https://www.energy.gov/power-marketing-administrations
+    sources: [bpa-home, doe-pmas]
+    related: ["org:doe", "org:usace", "org:usbr", "category:power-marketing-and-grid", "segment:hydropower", "segment:environmental-stewardship", "sector:energy"]
+    last_verified: 2026-12-19
+
+  - slug: wapa
+    name: Western Area Power Administration (WAPA)
+    category: Power marketing and grid
+    summary: A federal power marketing administration that markets and transmits hydropower from federal dams - mainly Reclamation and USACE projects - across a large part of the central and western United States.
+    website: https://www.wapa.gov/
+    hq_country: United States
+    org_type: Federal power marketing administration
+    parent: doe
+    details:
+      industry_categories: [Power marketing and grid]
+      product_families:
+        - Wholesale marketing of federal hydropower
+        - High-voltage transmission
+      research_areas: []
+      sustainability: null
+      safety_commitments: null
+      educational_resources:
+        - https://www.wapa.gov/
+        - https://www.energy.gov/power-marketing-administrations
+    sources: [wapa-home, doe-pmas]
+    related: ["org:doe", "org:usbr", "org:usace", "category:power-marketing-and-grid", "segment:hydropower", "sector:energy"]
+    last_verified: 2026-12-19
+
+  - slug: swpa
+    name: Southwestern Power Administration (SWPA)
+    category: Power marketing and grid
+    summary: A federal power marketing administration that markets hydropower from USACE multipurpose dams in several south-central states.
+    website: https://www.energy.gov/swpa
+    hq_country: United States
+    org_type: Federal power marketing administration
+    parent: doe
+    details:
+      industry_categories: [Power marketing and grid]
+      product_families:
+        - Wholesale marketing of federal hydropower from USACE projects
+        - Transmission
+      research_areas: []
+      sustainability: null
+      safety_commitments: null
+      educational_resources:
+        - https://www.energy.gov/power-marketing-administrations
+    sources: [doe-pmas]
+    related: ["org:doe", "org:usace", "org:sepa", "category:power-marketing-and-grid", "segment:hydropower"]
+    last_verified: 2026-12-19
+
+  - slug: sepa
+    name: Southeastern Power Administration (SEPA)
+    category: Power marketing and grid
+    summary: A federal power marketing administration that markets hydropower from USACE dams in the southeastern United States. Unlike the other PMAs it does not own transmission lines and relies on other utilities to deliver power.
+    website: https://www.energy.gov/sepa
+    hq_country: United States
+    org_type: Federal power marketing administration
+    parent: doe
+    details:
+      industry_categories: [Power marketing and grid]
+      product_families:
+        - Wholesale marketing of federal hydropower from USACE projects
+      research_areas: []
+      sustainability: null
+      safety_commitments: null
+      educational_resources:
+        - https://www.energy.gov/power-marketing-administrations
+    sources: [doe-pmas]
+    related: ["org:doe", "org:usace", "org:swpa", "category:power-marketing-and-grid", "segment:hydropower"]
+    last_verified: 2026-12-19
+
+  - slug: epa
+    name: U.S. Environmental Protection Agency (EPA)
+    category: Regulators and safety agencies
+    summary: The federal environmental regulator. For dams it is most relevant through the Clean Water Act (including section 401 water quality certification), its review role under NEPA, and the Coal Combustion Residuals rule governing coal ash impoundments.
+    website: https://www.epa.gov/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Regulators and safety agencies, Environmental and river organizations]
+      product_families:
+        - Clean Water Act programmes and section 401 rules
+        - Coal Combustion Residuals regulations
+        - Drinking water programmes for systems that own reservoirs
+      research_areas:
+        - Water quality science
+      sustainability: "Sets national water quality frameworks that shape reservoir and downstream water quality management."
+      safety_commitments: "The CCR rule includes structural integrity, inspection and emergency action plan requirements for coal ash impoundments."
+      educational_resources:
+        - https://www.epa.gov/cwa-401
+        - https://www.epa.gov/coalash
+    sources: [epa-home, epa-cwa-401, epa-ccr]
+    related: ["regulation:clean-water-act-section-401", "regulation:epa-ccr-rule", "regulation:national-environmental-policy-act", "facility:coal-combustion-residual-impoundment", "category:regulators-and-safety-agencies", "sector:water-and-wastewater"]
+    last_verified: 2026-12-19
+
+  - slug: usfws
+    name: U.S. Fish and Wildlife Service (USFWS)
+    category: Environmental and river organizations
+    summary: The Department of the Interior agency that administers the Endangered Species Act for most freshwater and terrestrial species, consults on dam projects, provides fish and wildlife recommendations in hydropower licensing and runs the National Fish Passage Program.
+    website: https://www.fws.gov/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Environmental and river organizations, Regulators and safety agencies]
+      product_families:
+        - Endangered Species Act consultation
+        - Fish passage project funding and technical assistance
+        - Fishway prescriptions and recommendations in hydropower licensing
+        - National fish hatcheries
+      research_areas:
+        - Fish passage engineering
+        - Freshwater species conservation
+      sustainability: "Removes or bypasses barriers such as obsolete dams and culverts to reconnect rivers for fish and wildlife."
+      safety_commitments: null
+      educational_resources:
+        - https://www.fws.gov/program/national-fish-passage
+    sources: [usfws-home, usfws-fish-passage]
+    related: ["regulation:endangered-species-act", "regulation:federal-power-act", "org:noaa-fisheries", "concept:fish-ladder", "segment:environmental-stewardship", "category:environmental-and-river-organizations"]
+    last_verified: 2026-12-19
+
+  - slug: noaa-fisheries
+    name: NOAA Fisheries (National Marine Fisheries Service)
+    category: Environmental and river organizations
+    summary: The NOAA office responsible for marine and anadromous species such as salmon, steelhead and sturgeon. It consults under the Endangered Species Act on dam operations and can prescribe fishways in hydropower licensing.
+    website: https://www.fisheries.noaa.gov/
+    hq_country: United States
+    org_type: Federal agency office
+    parent: noaa
+    details:
+      industry_categories: [Environmental and river organizations, Regulators and safety agencies]
+      product_families:
+        - Endangered Species Act consultations and biological opinions
+        - Fishway prescriptions and recommendations in hydropower licensing
+        - Habitat restoration programmes
+      research_areas:
+        - Salmon and steelhead survival and passage
+        - River habitat restoration
+      sustainability: "Works to recover salmon and other migratory fish, including through fish passage improvements and dam removals."
+      safety_commitments: null
+      educational_resources:
+        - https://www.fisheries.noaa.gov/
+    sources: [noaa-fisheries]
+    related: ["org:noaa", "org:usfws", "regulation:endangered-species-act", "regulation:federal-power-act", "segment:environmental-stewardship", "concept:fish-ladder"]
+    last_verified: 2026-12-19
+
+  - slug: usda-nrcs
+    name: USDA Natural Resources Conservation Service (NRCS)
+    category: Federal owners and operators
+    summary: A U.S. Department of Agriculture agency that has helped local sponsors plan and build thousands of small watershed flood control dams under its watershed programmes, and now helps rehabilitate those ageing dams.
+    website: https://www.nrcs.usda.gov/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Federal owners and operators, Engineering and design]
+      product_families:
+        - Watershed protection and flood prevention programmes
+        - Watershed rehabilitation of ageing dams
+        - Conservation engineering standards and technical assistance
+      research_areas:
+        - Small dam design and rehabilitation
+        - Soil and water conservation
+      sustainability: "Watershed projects combine flood protection with soil conservation, water supply and habitat benefits."
+      safety_commitments: "Provides technical and financial assistance to local sponsors to bring ageing watershed dams up to current safety standards."
+      educational_resources:
+        - https://www.nrcs.usda.gov/
+    sources: [usda-nrcs-home]
+    related: ["facility:flood-detention-dam", "facility:farm-pond-dam", "safety:rehabilitation-and-removal", "guidance:aging-infrastructure", "category:state-and-local-owners", "sector:food-and-agriculture"]
+    last_verified: 2026-12-19
+
+  - slug: msha
+    name: Mine Safety and Health Administration (MSHA)
+    category: Regulators and safety agencies
+    summary: The U.S. Department of Labor agency that enforces mine safety law, including standards for impoundments and refuse piles at coal and metal and nonmetal mines.
+    website: https://www.msha.gov/
+    hq_country: United States
+    org_type: Federal agency
+    parent: null
+    details:
+      industry_categories: [Regulators and safety agencies]
+      product_families:
+        - Mine impoundment and refuse pile standards
+        - Engineering plan review and inspections
+        - Training and technical support
+      research_areas:
+        - Impoundment design and stability review
+      sustainability: null
+      safety_commitments: "Reviews impoundment designs and inspects mines for compliance with safety standards."
+      educational_resources:
+        - https://www.msha.gov/
+    sources: [msha]
+    related: ["regulation:msha-impoundment-standards", "facility:mine-tailings-dam", "incident:buffalo-creek-1972", "segment:mine-tailings-and-industrial-impoundments", "category:regulators-and-safety-agencies"]
+    last_verified: 2026-12-19
+
+  - slug: nerc
+    name: North American Electric Reliability Corporation (NERC)
+    category: Power marketing and grid
+    summary: A not-for-profit international regulatory authority, certified by FERC as the Electric Reliability Organization for the United States, that develops and enforces reliability standards - including the CIP cybersecurity standards - for the bulk power system.
+    website: https://www.nerc.com/
+    hq_country: United States
+    org_type: Electric reliability organisation (not-for-profit)
+    parent: null
+    details:
+      industry_categories: [Power marketing and grid, Regulators and safety agencies]
+      product_families:
+        - Reliability standards, including Critical Infrastructure Protection (CIP)
+        - Reliability assessments
+        - Electricity Information Sharing and Analysis Center (E-ISAC)
+      research_areas:
+        - Bulk power system reliability and resilience
+      sustainability: null
+      safety_commitments: "Enforces mandatory reliability standards with its regional entities."
+      educational_resources:
+        - https://www.nerc.com/pa/Stand/Pages/ReliabilityStandards.aspx
+    sources: [nerc-home, nerc-cip]
+    related: ["regulation:nerc-cip", "org:ferc", "control:threat-information-sharing", "category:power-marketing-and-grid", "sector:energy"]
+    last_verified: 2026-12-19
+
+  - slug: asdso
+    name: Association of State Dam Safety Officials (ASDSO)
+    category: Professional associations
+    summary: A national non-profit that supports state dam safety programmes and the wider dam safety community through training, conferences, policy advocacy, public awareness and its lessons-learned case studies on dam failures and incidents.
+    website: https://damsafety.org/
+    hq_country: United States
+    org_type: Professional association
+    parent: null
+    details:
+      industry_categories: [Professional associations, Regulators and safety agencies]
+      product_families:
+        - Training courses, webinars and conferences
+        - Lessons Learned from Dam Incidents and Failures website
+        - State dam safety programme information and policy resources
+        - Public awareness materials for dam owners and communities
+      research_areas:
+        - Dam failure and incident case studies
+        - State programme performance
+      sustainability: null
+      safety_commitments: "Promotes improvement of dam safety through state programmes, owner education and lessons learned."
+      educational_resources:
+        - https://damsafety.org/
+        - https://damfailures.org/
+    sources: [asdso, asdso-lessons]
+    related: ["org:state-dam-safety-programs", "org:ussd", "regulation:state-dam-safety-laws", "safety:owner-responsibilities", "category:professional-associations", "course:dam-safety-programs-explained"]
+    last_verified: 2026-12-19
+
+  - slug: ussd
+    name: United States Society on Dams (USSD)
+    category: Professional associations
+    summary: The U.S. professional society for dam and levee engineering and the U.S. national committee of the International Commission on Large Dams, offering technical committees, conferences and publications.
+    website: https://www.ussdams.org/
+    hq_country: United States
+    org_type: Professional association
+    parent: null
+    details:
+      industry_categories: [Professional associations, Engineering and design]
+      product_families:
+        - Technical committee publications and white papers
+        - Annual conference and workshops
+        - Professional networking for dam engineers and owners
+      research_areas:
+        - Dam and levee engineering practice
+        - Hydropower and environmental issues of dams
+      sustainability: "Technical committees address environmental and social aspects of dams alongside engineering."
+      safety_commitments: null
+      educational_resources:
+        - https://www.ussdams.org/
+    sources: [ussd]
+    related: ["org:icold", "org:asdso", "org:asce", "category:professional-associations", "topic:dam-fundamentals"]
+    last_verified: 2026-12-19
+
+  - slug: icold
+    name: International Commission on Large Dams (ICOLD)
+    category: Professional associations
+    summary: An international non-governmental organisation, founded in 1928, that brings together national committees from many countries to share knowledge on the planning, design, construction, operation and safety of dams, and maintains the World Register of Dams.
+    website: https://www.icold-cigb.org/
+    hq_country: France
+    org_type: International organisation
+    parent: null
+    details:
+      industry_categories: [Professional associations, Research and academia]
+      product_families:
+        - Technical bulletins
+        - World Register of Dams
+        - World congresses and annual meetings
+      research_areas:
+        - Dam safety, design and construction practice
+        - Environmental and social aspects of dams
+        - Tailings dams
+      sustainability: "Bulletins address the environmental and social aspects of dams and reservoirs."
+      safety_commitments: null
+      educational_resources:
+        - https://www.icold-cigb.org/
+    sources: [icold]
+    related: ["org:ussd", "org:iha", "category:professional-associations", "facility:mine-tailings-dam", "topic:dam-fundamentals"]
+    last_verified: 2026-12-19
+
+  - slug: nha
+    name: National Hydropower Association (NHA)
+    category: Professional associations
+    summary: The U.S. trade association for the hydropower, pumped storage and marine energy industries, representing owners, developers, manufacturers and service providers.
+    website: https://www.hydro.org/
+    hq_country: United States
+    org_type: Trade association
+    parent: null
+    details:
+      industry_categories: [Professional associations, Hydropower producers]
+      product_families:
+        - Policy advocacy on hydropower licensing and incentives
+        - Industry events and councils
+        - Industry reports on hydropower and pumped storage
+      research_areas:
+        - Pumped storage market development
+        - Hydropower licensing policy
+      sustainability: "Promotes hydropower as a renewable resource and supports industry stewardship practices."
+      safety_commitments: null
+      educational_resources:
+        - https://www.hydro.org/
+    sources: [nha]
+    related: ["org:iha", "category:hydropower-producers", "category:professional-associations", "segment:hydropower", "segment:pumped-storage"]
+    last_verified: 2026-12-19
+
+  - slug: iha
+    name: International Hydropower Association (IHA)
+    category: Professional associations
+    summary: A global non-profit membership association for the hydropower sector, based in London, that publishes industry status information and sustainability guidance and promotes sustainable hydropower development.
+    website: https://www.hydropower.org/
+    hq_country: United Kingdom
+    org_type: International organisation
+    parent: null
+    details:
+      industry_categories: [Professional associations, Hydropower producers]
+      product_families:
+        - Annual world hydropower status outlook
+        - Sustainability tools and standards for hydropower projects
+        - World Hydropower Congress
+      research_areas:
+        - Hydropower sustainability assessment
+        - Pumped storage and grid flexibility
+      sustainability: "Leads development of international sustainability assessment and certification tools for hydropower projects."
+      safety_commitments: null
+      educational_resources:
+        - https://www.hydropower.org/
+    sources: [iha]
+    related: ["org:nha", "org:icold", "category:professional-associations", "segment:hydropower", "segment:environmental-stewardship"]
+    last_verified: 2026-12-19
+
+  - slug: npdp-stanford
+    name: National Performance of Dams Program (Stanford University)
+    category: Research and academia
+    summary: A research programme at Stanford University that collects and archives information on dam incidents and failures and on the performance of dams, as a resource for engineers and researchers.
+    website: https://npdp.stanford.edu/
+    hq_country: United States
+    org_type: Research programme
+    parent: null
+    details:
+      industry_categories: [Research and academia]
+      product_families:
+        - Dam incident and failure archives
+        - Dam performance information
+      research_areas:
+        - Dam performance and failure history
+      sustainability: null
+      safety_commitments: null
+      educational_resources:
+        - https://npdp.stanford.edu/
+    sources: [npdp]
+    related: ["org:asdso", "category:research-and-academia", "safety:performance-monitoring", "course:how-dams-work-and-fail"]
+    last_verified: 2026-12-19
+
+  - slug: epri
+    name: Electric Power Research Institute (EPRI)
+    category: Research and academia
+    summary: An independent, non-profit energy research institute funded largely by electric utilities. Its research includes hydropower operations and maintenance, fish protection and the cybersecurity of utility control systems.
+    website: https://www.epri.com/
+    hq_country: United States
+    org_type: Nonprofit research institute
+    parent: null
+    details:
+      industry_categories: [Research and academia]
+      product_families:
+        - Collaborative research programmes for utilities
+        - Technical reports and guidelines
+      research_areas:
+        - Hydropower asset management and condition assessment
+        - Fish protection and passage at hydropower plants
+        - Cybersecurity of power generation control systems
+      sustainability: "Environmental research on the effects of power generation on aquatic life."
+      safety_commitments: null
+      educational_resources:
+        - https://www.epri.com/
+    sources: [epri-home]
+    related: ["category:research-and-academia", "segment:hydropower", "technology:fish-friendly-turbines", "control:ot-monitoring-and-anomaly-detection", "sector:energy"]
+    last_verified: 2026-12-19
+
+  - slug: asce
+    name: American Society of Civil Engineers (ASCE)
+    category: Professional associations
+    summary: The national professional society for civil engineers. It publishes engineering journals and standards and the Report Card for America's Infrastructure, which grades dams and levees among other infrastructure categories.
+    website: https://www.asce.org/
+    hq_country: United States
+    org_type: Professional association
+    parent: null
+    details:
+      industry_categories: [Professional associations, Engineering and design]
+      product_families:
+        - Report Card for America's Infrastructure
+        - Technical journals and standards
+        - Continuing education for engineers
+      research_areas:
+        - Geotechnical, hydraulic and structural engineering through its institutes
+      sustainability: "Promotes sustainable infrastructure practices for civil engineers."
+      safety_commitments: "Its code of ethics places public safety, health and welfare first."
+      educational_resources:
+        - https://infrastructurereportcard.org/
+        - https://www.asce.org/
+    sources: [asce-home, asce-infrastructure]
+    related: ["org:ussd", "category:professional-associations", "category:engineering-and-design", "guidance:aging-infrastructure", "industry:541330"]
+    last_verified: 2026-12-19
+
+  - slug: hydro-research-foundation
+    name: Hydro Research Foundation
+    category: Research and academia
+    summary: A U.S. non-profit that supports hydropower and water power workforce development and research, chiefly through fellowships and programmes for students and early-career researchers.
+    website: https://www.hydrofoundation.org/
+    hq_country: United States
+    org_type: Nonprofit research foundation
+    parent: null
+    details:
+      industry_categories: [Research and academia]
+      product_families:
+        - Research fellowships and student programmes
+        - Workforce development initiatives
+      research_areas:
+        - Hydropower research by graduate students and early-career researchers
+      sustainability: null
+      safety_commitments: null
+      educational_resources:
+        - https://www.hydrofoundation.org/
+    sources: [hrf-home]
+    related: ["guidance:workforce-development", "category:research-and-academia", "segment:hydropower", "org:doe-wpto"]
+    last_verified: 2026-12-19
+
+  - slug: state-dam-safety-programs
+    name: State dam safety programmes (collective profile)
+    category: Regulators and safety agencies
+    summary: A collective profile of the state agencies that regulate most U.S. dams. Usually housed in a state natural resources, environmental or water agency, they permit, inspect and enforce safety requirements for dams under state jurisdiction and support owners and emergency managers.
+    website: https://damsafety.org/
+    hq_country: United States
+    org_type: State government agencies (collective)
+    parent: null
+    details:
+      industry_categories: [Regulators and safety agencies, State and local owners, Emergency management]
+      product_families:
+        - Construction, modification and removal permits
+        - Periodic state inspections and inspection reports to owners
+        - Hazard potential classification
+        - Emergency action plan review and exercise support
+        - Enforcement actions and emergency orders
+      research_areas: []
+      sustainability: "Many programmes also review dam removal and river restoration projects."
+      safety_commitments: "Regulate dams under state jurisdiction; resources and authority vary greatly between states. Many receive assistance through FEMA's National Dam Safety Program."
+      educational_resources:
+        - https://damsafety.org/
+        - https://www.fema.gov/emergency-managers/risk-management/dam-safety
+    sources: [asdso, fema-dam-safety]
+    related: ["regulation:state-dam-safety-laws", "regulation:national-dam-safety-program-act", "regulation:hhpd-grant-program", "org:asdso", "org:fema", "category:regulators-and-safety-agencies", "industry:924110"]
+    last_verified: 2026-12-19

@@ -1,0 +1,741 @@
+# Learning Academy courses for the Dams Intelligence Atlas. Educational and defensive only.
+# No statistics are stated in course text: learners are pointed to the dashboards, where every figure carries
+# its source, reference date and limitations.
+table: learning_courses
+items:
+  # ------------------------------------------------------------------ BEGINNER
+  - slug: dams-101
+    name: "Dams 101: the Dams Sector explained"
+    category: Beginner
+    level: beginner
+    summary: A first look at what dams are, what they are built for, who owns and regulates them, and why the United States treats dams, levees and related structures as critical infrastructure.
+    details:
+      objectives:
+        - Explain what a dam is and name the main purposes dams serve
+        - Describe what the Dams Sector includes beyond dams themselves, such as levees, locks and tailings impoundments
+        - Identify the main kinds of dam owners and the agencies involved in safety, security and regulation
+        - Explain why dams are interdependent with energy, water, transportation, agriculture and emergency services
+        - Describe the National Inventory of Dams and what it does and does not tell you
+      further_reading: [cisa-dams-sector, cisa-dams-ssp, usace-nid, fema-dam-safety, asdso]
+    sources: [cisa-dams-sector, cisa-dams-ssp, cisa-sectors, usace-nid, fema-dam-safety, asdso]
+    related: ["sector:dams", "segment:hydropower", "segment:flood-risk-reduction", "segment:water-supply-and-irrigation", "topic:dam-fundamentals", "org:cisa", "org:usace"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: what-is-a-dam
+        title: What is a dam?
+        body:
+          - "A dam is a barrier built across a river or stream, or around a basin, to hold back water or other materials. The body of water it creates is called a reservoir or impoundment. Dams range from small farm ponds held back by a few metres of earth to massive concrete structures hundreds of feet tall."
+          - "Most dams are built for one or more purposes: storing water for drinking or irrigation, reducing floods, generating electricity, keeping rivers deep enough for barges, providing recreation, or holding back mine waste and industrial by-products. A dam that serves several purposes is called a multipurpose project, and operating it means balancing those purposes against one another."
+          - "Every dam includes more than the wall you see. Spillways safely pass floodwater around or over the dam. Outlet works release water in a controlled way. Intakes lead water to turbines or water supply pipes. Instruments measure water levels, seepage and movement. Gates, valves and control systems allow operators to manage flows."
+          - "Dams are usually grouped by the material they are made from. Embankment dams are built of compacted earth or rock and are the most common type in the United States. Concrete dams include gravity dams that resist the water with their weight, arch dams that transfer the load into the canyon walls, and buttress dams supported by a series of braces. The Encyclopedia section of this Atlas explains each type."
+        key_terms:
+          - {term: Dam, definition: "A barrier that impounds or diverts water, or holds back other materials such as mine tailings."}
+          - {term: Reservoir, definition: "The body of water stored behind a dam."}
+          - {term: Spillway, definition: "A structure that safely passes excess water, especially floodwater, past a dam."}
+          - {term: Multipurpose project, definition: "A dam and reservoir operated for several purposes at once, such as flood control, water supply, hydropower and recreation."}
+        see_also: [/encyclopedia, /facilities, /segments/water-supply-and-irrigation]
+      - slug: the-dams-sector
+        title: What the Dams Sector includes
+        body:
+          - "The Dams Sector is one of the 16 critical infrastructure sectors defined by United States national policy. It includes dams, navigation locks, levees, hurricane and storm surge barriers, mine tailings and industrial waste impoundments, and other similar water retention and control facilities."
+          - "The Cybersecurity and Infrastructure Security Agency (CISA) is the Sector Risk Management Agency for the Dams Sector. CISA works with owners and operators, federal agencies, states and industry associations to share information about risks and good practices for security and resilience. CISA's Dams Sector-Specific Plan describes this partnership."
+          - "Dams are owned by a very wide range of organisations. Federal agencies such as the U.S. Army Corps of Engineers, the Bureau of Reclamation and the Tennessee Valley Authority own many of the largest dams. States, cities, water districts, utilities and levee districts own others. A very large share of dams in the United States are privately owned, including by farmers, homeowners associations, companies and individuals."
+          - "Safety regulation is shared. State dam safety programmes regulate most non-federal dams. The Federal Energy Regulatory Commission oversees the safety of dams at non-federal hydropower projects it licenses. Federal agencies are responsible for the safety of the dams they own. The Federal Emergency Management Agency leads the National Dam Safety Program, which supports states and promotes good practice."
+        key_terms:
+          - {term: Sector Risk Management Agency, definition: "The federal agency that leads security and resilience coordination for a critical infrastructure sector. For the Dams Sector, this is CISA."}
+          - {term: Owner, definition: "The organisation or person legally responsible for a dam and for its safe operation and maintenance."}
+          - {term: State dam safety programme, definition: "A state government office that regulates the design, construction, inspection and emergency planning of non-federal dams under state law."}
+        see_also: [/overview, /organizations, /ecosystem, /regulations]
+      - slug: why-dams-are-critical
+        title: Why dams are critical infrastructure
+        body:
+          - "Dams deliver services that whole regions depend on: electricity, drinking water, irrigation water, flood protection and navigable rivers. Losing one of these services, even temporarily, can affect communities and industries far from the dam itself."
+          - "Dams also hold back enormous amounts of stored energy in the form of water. If a dam fails, the sudden release can cause loss of life and severe damage downstream. That is why dam safety programmes classify dams by the consequences of failure, not by their size alone."
+          - "The Dams Sector is deeply interconnected with other sectors. Hydropower supports the electric grid (Energy Sector). Reservoirs supply water utilities (Water and Wastewater Systems Sector). Locks and dams carry barge traffic (Transportation Systems Sector). Irrigation supports farms (Food and Agriculture Sector). In turn, dams rely on electricity, communications and information technology to operate."
+          - "Because so many dams are privately owned and many are small or old, maintaining a safe and resilient Dams Sector depends on partnerships, public awareness, adequate funding and skilled people, not only on regulation."
+        key_terms:
+          - {term: Interdependency, definition: "A two-way reliance between sectors, where each needs goods or services from the other."}
+          - {term: Consequence, definition: "The harm that would result if an event happened, such as the loss of life and damage that would follow a dam failure."}
+        see_also: [/cross-sector, /graph, /dam-safety]
+      - slug: the-national-inventory-of-dams
+        title: The National Inventory of Dams
+        body:
+          - "The U.S. Army Corps of Engineers maintains the National Inventory of Dams (NID), a database of dams in the United States and its territories compiled with states and federal agencies. Dams are included if they meet criteria based on their hazard potential or their size: all high and significant hazard potential dams, plus low hazard potential dams that are at least 25 feet high and store more than 15 acre-feet, or are at least 6 feet high and store at least 50 acre-feet."
+          - "The NID records characteristics such as purpose, owner type, dam type, height, storage and year completed. This Atlas uses only the summary statistics the NID publishes for the nation and for states, never records of individual dams. The Statistics dashboard shows those summaries with their retrieval date."
+          - "An inventory count says nothing about whether dams are safe or in good condition. It reflects which dams meet the listing criteria and the quality of the data reported by states and agencies. Many very small dams are not listed at all."
+        key_terms:
+          - {term: National Inventory of Dams, definition: "The federal inventory of dams that meet hazard or size criteria, maintained by the U.S. Army Corps of Engineers."}
+          - {term: Acre-foot, definition: "A volume of water that would cover one acre to a depth of one foot."}
+        see_also: [/statistics, /atlas, /data]
+    quiz:
+      - q: Which agency is the Sector Risk Management Agency for the Dams Sector?
+        options: [The Federal Energy Regulatory Commission, The Cybersecurity and Infrastructure Security Agency, The Environmental Protection Agency, The Department of Agriculture]
+        answer: 1
+        explain: CISA is the Sector Risk Management Agency for the Dams Sector and leads its security and resilience partnership.
+      - q: Which of these is part of the Dams Sector as well as dams?
+        options: [Oil refineries, Navigation locks and levees, Airports, Telecommunications towers]
+        answer: 1
+        explain: The sector includes locks, levees, storm surge barriers and tailings impoundments as well as dams.
+      - q: Who regulates the safety of most non-federal dams in the United States?
+        options: [State dam safety programmes, The Department of Defense, The National Weather Service, Local fire departments]
+        answer: 0
+        explain: State dam safety programmes regulate most non-federal dams; FERC oversees dams at the non-federal hydropower projects it licenses.
+      - q: What does a count of dams in the National Inventory of Dams tell you about their safety?
+        options: [It shows how many dams are unsafe, It shows how many dams have failed, Nothing on its own; it is a listing count, It shows how many dams have hydropower]
+        answer: 2
+        explain: An inventory count reflects listing criteria and data reporting, not condition or safety.
+      - q: Which dam type is built from compacted soil or rock and is the most common type in the United States?
+        options: [Arch dam, Buttress dam, Embankment dam, Concrete gravity dam]
+        answer: 2
+        explain: Embankment dams, made of earthfill or rockfill, are the most common type.
+      - q: Why do dam safety programmes classify dams by hazard potential rather than by size alone?
+        options: [Because small dams never fail, Because what matters most is the harm a failure would cause downstream, Because size cannot be measured, Because federal law forbids size classes]
+        answer: 1
+        explain: Hazard potential is based on the consequences of failure, which depend on what lies downstream, not only on how big the dam is.
+
+  - slug: hydropower-fundamentals
+    name: Hydropower fundamentals
+    category: Beginner
+    level: beginner
+    summary: How water becomes electricity, the main types of hydropower plants, the services hydropower provides to the electric grid, and how hydropower is owned, licensed and marketed in the United States.
+    details:
+      objectives:
+        - Explain how head and flow determine the power a hydropower plant can produce
+        - Distinguish storage, run-of-river and pumped storage hydropower
+        - Match common turbine types to the heads and flows they suit
+        - Describe grid services such as load following, reserves, inertia and black start
+        - Describe the roles of FERC, the federal owners and the Power Marketing Administrations
+      further_reading: [eia-hydropower-explained, doe-wpto, doe-hydropower-vision, ferc-hydropower, doe-pmas, ornl-hydrosource]
+    sources: [eia-hydropower-explained, doe-wpto, doe-hydropower-vision, ferc-hydropower, doe-pmas, usace-hydropower, usbr-power, tva]
+    related: ["segment:hydropower", "segment:pumped-storage", "topic:hydropower-equipment", "concept:hydraulic-head", "concept:capacity-factor", "concept:francis-turbine", "org:doe-wpto"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: from-water-to-wire
+        title: From water to wire
+        body:
+          - "Water held at a height has potential energy. A hydropower plant lets that water flow down through a penstock or tunnel to a turbine. The moving water spins the turbine, which turns a generator, which produces electricity. Transformers raise the voltage so the power can travel over transmission lines."
+          - "The power a plant can produce depends on two quantities. Head is the vertical height the water falls. Flow is the volume of water passing through the turbine each second. In simple terms, power is proportional to head multiplied by flow, reduced by the efficiency of the turbine and generator. A plant can make the same power with a small flow and a high head or a large flow and a low head."
+          - "Turbines are matched to site conditions. Pelton wheels, in which jets of water strike buckets on a wheel, suit very high heads. Francis turbines, in which water flows inward through a spiral case and guide vanes, cover a wide range of medium heads and are the most widely used type. Kaplan and other propeller turbines suit low heads and large flows, and their adjustable blades keep efficiency high as flow changes."
+          - "A governor controls the turbine by adjusting the wicket gates or nozzles that admit water, keeping the unit at the right speed and output. An excitation system controls the generator's magnetic field and therefore its voltage and reactive power. Protection systems trip the unit safely if something goes wrong."
+        key_terms:
+          - {term: Head, definition: "The vertical distance between the water surface upstream and the turbine outlet or tailwater, which determines the energy available per unit of water."}
+          - {term: Penstock, definition: "A pipe or tunnel that carries water under pressure from the intake to the turbine."}
+          - {term: Governor, definition: "The control system that regulates turbine speed and output by adjusting the flow of water."}
+          - {term: Tailrace, definition: "The channel that carries water away from the turbines back to the river."}
+        see_also: [/hydropower, /encyclopedia, /technology]
+      - slug: types-of-hydropower
+        title: Storage, run-of-river and pumped storage
+        body:
+          - "Storage, or impoundment, hydropower uses a dam to hold water in a reservoir and releases it through turbines when power is needed. Storage lets the plant generate at the times when electricity is most valuable, within limits set by flood control, water supply, recreation and environmental requirements."
+          - "Run-of-river, or diversion, hydropower uses the natural flow of a river with little or no storage. Output rises and falls with streamflow. Some run-of-river plants sit at low dams; others divert part of the river through a canal or penstock to a powerhouse downstream."
+          - "Pumped storage hydropower moves water between an upper and a lower reservoir. It pumps water uphill when electricity is plentiful and generates when it is needed. Because some energy is lost in each cycle, pumped storage uses more electricity than it produces, but it provides valuable storage and flexibility. Closed-loop projects are not continuously connected to a natural river."
+          - "Hydropower can also be added to existing infrastructure. Most dams in the United States have no generating equipment because they were built for other purposes. Adding turbines to suitable non-powered dams, or to irrigation canals and water pipelines, can produce electricity without building new dams, although each site has to be evaluated for feasibility, safety and environmental effects."
+        key_terms:
+          - {term: Run-of-river, definition: "A hydropower plant that uses the river's natural flow with little or no storage."}
+          - {term: Pumped storage, definition: "A hydropower plant that stores energy by pumping water to an upper reservoir and generates by releasing it."}
+          - {term: Non-powered dam, definition: "An existing dam that has no hydropower generating equipment."}
+        see_also: [/segments/pumped-storage, /facilities, /emerging-tech]
+      - slug: hydropower-and-the-grid
+        title: Hydropower and the grid
+        body:
+          - "The grid must balance supply and demand every moment. Many hydropower units can change their output quickly, so they are used to follow changing demand, to regulate frequency and to hold operating reserves that respond if another generator or transmission line trips."
+          - "Large hydropower generators are synchronous machines with heavy rotating parts. Their spinning mass provides inertia, which slows how fast grid frequency changes after a disturbance and gives control systems time to act."
+          - "After a widespread blackout, the grid has to be restarted from generators that can start without outside power. Many hydropower units need only a small local power supply to open gates and begin generating, so they are often designated black start resources in restoration plans."
+          - "Capacity factor compares the energy a plant actually produced over a period with what it would have produced running at full rated output the whole time. Hydropower capacity factors vary from year to year with water availability and with how the plant is used; a plant used mainly for peaking will have a lower capacity factor by design."
+        key_terms:
+          - {term: Black start, definition: "The ability of a generating unit to start without power from the grid, used to restore the system after a blackout."}
+          - {term: Operating reserves, definition: "Generating capacity held ready to respond quickly to sudden changes or outages."}
+          - {term: Capacity factor, definition: "Actual energy produced divided by the energy that would be produced running at rated capacity for the whole period."}
+          - {term: Inertia, definition: "Resistance of large rotating machines to changes in speed, which helps stabilise grid frequency."}
+        see_also: [/hydropower, /cross-sector, /statistics]
+      - slug: owning-licensing-and-marketing
+        title: Who owns, licenses and markets hydropower
+        body:
+          - "Non-federal hydropower projects, owned by utilities, public power entities, irrigation districts and independent producers, are licensed by the Federal Energy Regulatory Commission under the Federal Power Act for terms of up to 50 years. The license sets operating conditions, including environmental and recreation measures, and FERC also oversees the safety of the dams at licensed projects."
+          - "Licensing brings in other laws: a state water quality certification under Clean Water Act Section 401, fishway prescriptions from federal resource agencies, consultation under the Endangered Species Act and environmental review under the National Environmental Policy Act. Relicensing an existing project can take many years and involves many stakeholders."
+          - "Federal hydropower plants are owned and operated by the U.S. Army Corps of Engineers, the Bureau of Reclamation and the Tennessee Valley Authority. They are authorised by Congress as part of multipurpose projects rather than licensed by FERC."
+          - "Power from Corps and Reclamation plants is sold by the Department of Energy's Power Marketing Administrations: Bonneville, Western Area, Southwestern and Southeastern. They give preference to public bodies and cooperatives and set rates to recover costs. TVA markets the power from its own plants."
+        key_terms:
+          - {term: FERC license, definition: "Authorisation from the Federal Energy Regulatory Commission to build and operate a non-federal hydropower project under set conditions."}
+          - {term: Power Marketing Administration, definition: "A federal agency within the Department of Energy that markets electricity from federal hydropower projects."}
+          - {term: Relicensing, definition: "The process of obtaining a new license for an existing hydropower project when its current license expires."}
+        see_also: [/regulations, /organizations, /environment]
+    quiz:
+      - q: Which two quantities mainly determine how much power a hydropower plant can produce?
+        options: [Head and flow, Reservoir area and dam age, Turbine colour and weight, Transmission voltage and frequency]
+        answer: 0
+        explain: Power is proportional to the height the water falls (head) times the flow through the turbine, reduced by efficiency.
+      - q: Which turbine type is best suited to very high heads?
+        options: [Kaplan, Propeller, Pelton wheel, Bulb]
+        answer: 2
+        explain: Pelton wheels use high-velocity jets and suit very high heads; Kaplan and propeller turbines suit low heads.
+      - q: Why does a pumped storage plant consume more electricity than it generates?
+        options: [It is poorly designed, Some energy is lost as heat and friction in each pumping and generating cycle, It must power the dam lights, It only operates in winter]
+        answer: 1
+        explain: Losses in pumps, turbines, motors and generators mean only part of the pumping energy is returned. Its value lies in storage and grid services.
+      - q: What does black start capability mean?
+        options: [The plant only runs at night, The unit can start without power from the grid, The plant uses coal for start-up, The unit can only start after inspection]
+        answer: 1
+        explain: Black start units help restore the grid after a widespread blackout.
+      - q: Which body licenses non-federal hydropower projects?
+        options: [The Federal Energy Regulatory Commission, The Bureau of Labor Statistics, The National Weather Service, The Mine Safety and Health Administration]
+        answer: 0
+        explain: FERC licenses non-federal hydropower under the Federal Power Act and oversees the safety of their dams.
+      - q: Which agencies market most power from Corps of Engineers and Reclamation hydropower plants?
+        options: [State public utility commissions, The Power Marketing Administrations, Private electricity retailers, The Tennessee Valley Authority]
+        answer: 1
+        explain: Bonneville, Western Area, Southwestern and Southeastern Power Administrations market federal hydropower outside the TVA region.
+      - q: A peaking hydropower plant has a low capacity factor. What is the best interpretation?
+        options: [It must be broken, It is operated mainly at high-demand times by design, It has no water, It is not connected to the grid]
+        answer: 1
+        explain: Peaking plants deliberately run only part of the time, so a lower capacity factor reflects how they are used.
+
+  - slug: rivers-reservoirs-and-the-environment
+    name: Rivers, reservoirs and the environment
+    category: Beginner
+    level: beginner
+    summary: How dams change rivers, and how fish passage, environmental flows, water quality management, sediment management, dam removal and licensing conditions help balance human needs with healthy rivers.
+    details:
+      objectives:
+        - Describe the main ways dams change flow, temperature, oxygen, sediment and fish movement
+        - Explain how upstream and downstream fish passage work
+        - Explain why environmental flows and ramping limits matter
+        - Describe why reservoir greenhouse gas emissions are an open research area
+        - Describe the laws that bring environmental conditions into dam operations and the role of dam removal
+      further_reading: [noaa-fisheries, usfws-fish-passage, usgs-dam-removal, epa-cwa-401, doe-wpto, ferc-hydropower]
+    sources: [noaa-fisheries, usfws-fish-passage, usgs-dam-removal, epa-cwa-401, ferc-hydropower, doe-wpto, epa-esa]
+    related: ["segment:environmental-stewardship", "topic:environmental-engineering", "concept:fish-ladder", "concept:minimum-flow", "concept:reservoir-sedimentation", "technology:fish-friendly-turbines", "regulation:clean-water-act-section-401"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: how-dams-change-rivers
+        title: How dams change rivers
+        body:
+          - "A free-flowing river moves water, sediment, nutrients, wood and living things downstream, and allows fish to travel both ways. A dam interrupts these movements. Upstream, a moving river becomes a lake-like reservoir. Downstream, the timing, amount and temperature of flow change, and less sediment arrives."
+          - "Reservoirs often stratify in warm months: warm, lighter water floats on top of colder, denser water. Deep water can lose dissolved oxygen as organic matter decays. What leaves the dam depends on the depth the water is drawn from, so dam releases can be colder or warmer, and lower or higher in oxygen, than the natural river would be."
+          - "The effects of a dam depend on its size, location and operation. A small run-of-river structure changes the river differently from a large storage reservoir, and a hydropower plant that follows daily demand can cause rapid flow changes downstream. Understanding these differences is the starting point for good stewardship."
+        key_terms:
+          - {term: Stratification, definition: "Layering of a reservoir into warm surface water and cold deep water with limited mixing between them."}
+          - {term: Dissolved oxygen, definition: "Oxygen dissolved in water, needed by fish and other aquatic life."}
+          - {term: Flow regime, definition: "The natural pattern of a river's flow over time, including floods, low flows and their seasonal timing."}
+        see_also: [/environment, /encyclopedia]
+      - slug: fish-passage
+        title: Fish passage
+        body:
+          - "Many fish, such as salmon, shad, river herring, sturgeon and American eel, migrate along rivers to spawn or feed. Dams can block their path. Restoring passage is one of the most important environmental measures at dams."
+          - "Upstream passage helps adult fish get past a dam. Fish ladders are stepped pools or channels that fish can swim and leap up. Fish lifts raise fish in a hopper. Nature-like fishways imitate a natural stream around the dam. On some rivers, fish are collected and trucked around dams."
+          - "Downstream passage helps young fish and adults return downstream. Screens keep fish out of turbine intakes and guide them to bypass channels. Surface collectors attract fish that travel near the surface. Spill releases water over the dam to carry fish past turbines, and fish-friendly turbine designs aim to reduce injury for fish that do pass through."
+          - "Under the Federal Power Act, NOAA Fisheries and the U.S. Fish and Wildlife Service can prescribe fishways that must be included in hydropower licenses. The Fish and Wildlife Service's National Fish Passage Program also helps partners remove or bypass barriers."
+        key_terms:
+          - {term: Fish ladder, definition: "A series of pools or a sloped channel that lets fish move upstream past a dam."}
+          - {term: Fish screen, definition: "A barrier that keeps fish out of water intakes and guides them to a safe bypass."}
+          - {term: Anadromous fish, definition: "Fish that hatch in fresh water, migrate to the sea to grow, and return to fresh water to spawn, such as salmon."}
+        see_also: [/environment, /emerging-tech, /organizations]
+      - slug: flows-water-quality-and-sediment
+        title: Flows, water quality and sediment
+        body:
+          - "Environmental flows are releases designed to support the river ecosystem. They include minimum flows that keep habitat wet, limits on how quickly releases can change (ramping rates), and sometimes pulse flows that mimic natural floods to move gravel or cue fish migration."
+          - "Operators manage temperature with selective withdrawal structures that draw water from different depths. They raise dissolved oxygen with turbine venting, aerating weirs, oxygen injection or reservoir mixing. Water plunging over spillways can become supersaturated with dissolved gas, which can harm fish, so spill is managed and spillways can be designed to limit it."
+          - "Reservoirs trap sediment, slowly losing storage and depriving the downstream river of sand and gravel. Sediment management includes flushing and sluicing through low-level outlets, bypass tunnels, dredging and reducing erosion in the watershed."
+          - "Reservoirs can also emit greenhouse gases, particularly methane, as organic material decomposes. Emissions vary greatly between reservoirs and are hard to measure, so this is an active research area and estimates should be treated as site-specific and uncertain."
+        key_terms:
+          - {term: Environmental flow, definition: "A planned pattern of river flow released to sustain ecosystems and the services they provide."}
+          - {term: Ramping rate, definition: "How quickly releases from a dam are allowed to increase or decrease."}
+          - {term: Total dissolved gas, definition: "The amount of gas dissolved in water; supersaturation below spillways can harm fish."}
+          - {term: Reservoir sedimentation, definition: "Gradual filling of a reservoir with sediment carried by the river."}
+        see_also: [/environment, /encyclopedia, /research]
+      - slug: removal-restoration-and-law
+        title: Dam removal, restoration and environmental law
+        body:
+          - "Some dams no longer serve their original purpose, cost more to repair than they are worth, or pose safety risks. Removing them can restore fish passage and natural river processes. Most removals in the United States involve small, old dams, but large projects such as the Elwha River dams in Washington State and four dams on the Klamath River in Oregon and California show what is possible at scale."
+          - "The U.S. Geological Survey studies how rivers respond to dam removal, especially how stored sediment moves downstream. Planning for sediment, protecting water supply intakes and monitoring fish recovery are key parts of a removal project."
+          - "Several laws bring environmental conditions into dam operations. FERC must give equal consideration to power and environmental values when licensing hydropower. States issue Clean Water Act Section 401 water quality certifications whose conditions become part of a license. The Endangered Species Act requires federal agencies to consult on effects to listed species. The National Environmental Policy Act requires environmental review of major federal actions."
+          - "Invasive species are an ongoing challenge. Zebra and quagga mussels foul intakes and pipes, and invasive plants and fish can spread through reservoirs. Boat inspection, cleaning programmes and early detection are important prevention measures."
+        key_terms:
+          - {term: Dam removal, definition: "Deliberate demolition of a dam, usually to restore a river, remove a safety hazard or avoid repair costs."}
+          - {term: Section 401 certification, definition: "A state or tribal certification that a federally licensed or permitted activity will comply with water quality standards."}
+          - {term: Invasive species, definition: "Non-native species that cause economic or environmental harm."}
+        see_also: [/environment, /regulations, /dam-safety]
+    quiz:
+      - q: Why can water released from deep in a reservoir be low in dissolved oxygen?
+        options: [Turbines remove oxygen, Decaying organic matter uses up oxygen in deep water that does not mix with the surface, Fish breathe it all, Sunlight destroys oxygen]
+        answer: 1
+        explain: In a stratified reservoir, deep water is cut off from the surface and decomposition consumes oxygen.
+      - q: What is a fish ladder?
+        options: [A downstream turbine screen, A series of pools or channel that lets fish move upstream past a dam, A ladder used by maintenance staff, A type of spillway gate]
+        answer: 1
+        explain: Fish ladders provide upstream passage by letting fish swim and leap through stepped pools.
+      - q: What does a ramping rate limit control?
+        options: [How fast releases from a dam can change, The speed of boats on a reservoir, The slope of the spillway, The rate of sediment dredging]
+        answer: 0
+        explain: Ramping limits reduce stranding of fish and erosion caused by rapid changes in flow.
+      - q: How should estimates of greenhouse gas emissions from reservoirs be treated?
+        options: [As one fixed number for all reservoirs, As zero because hydropower burns no fuel, As site-specific and uncertain, an active research area, As always larger than coal plants]
+        answer: 2
+        explain: Emissions vary widely by climate, age, depth and organic inputs, and measurement methods are still developing.
+      - q: Which law provides the water quality certification that states issue for hydropower licenses?
+        options: [The Clean Water Act Section 401, The Endangered Species Act, The Federal Power Act Section 18, The National Dam Safety Program Act]
+        answer: 0
+        explain: Section 401 certifications ensure federally licensed activities meet state water quality standards.
+      - q: Which agency studies how rivers respond to dam removal, including sediment movement?
+        options: [The U.S. Geological Survey, The Federal Aviation Administration, The Census Bureau, The Mine Safety and Health Administration]
+        answer: 0
+        explain: USGS research and its dam removal information resources document the physical and ecological responses to removals.
+
+  # ------------------------------------------------------------------ INTERMEDIATE
+  - slug: how-dams-work-and-fail
+    name: How dams work and how they fail
+    category: Intermediate
+    level: intermediate
+    summary: The engineering behind embankment and concrete dams, the main ways dams can fail, and what famous historical failures teach about design, monitoring and oversight.
+    details:
+      objectives:
+        - Explain how embankment and concrete dams resist the forces of water
+        - Describe the purpose of spillways, outlets, filters, drains and instrumentation
+        - Describe the main failure modes - overtopping, internal erosion, structural and foundation failure, and seismic effects - at a conceptual level
+        - Summarise the documented lessons of several historical dam failures
+        - Explain how monitoring and inspection detect problems early
+      further_reading: [asdso-lessons, fema-dam-safety-publications, usbr-design-standards, usace-dam-safety, npdp]
+    sources: [asdso-lessons, asdso, fema-dam-safety, fema-dam-safety-publications, usbr-dam-safety, usace-dam-safety, npdp]
+    related: ["topic:embankment-engineering", "topic:concrete-dam-engineering", "safety:internal-erosion-and-seepage", "safety:overtopping-protection", "incident:teton-dam-1976", "incident:st-francis-dam-1928", "incident:oroville-spillway-2017"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: forces-on-a-dam
+        title: Forces on a dam and how dams resist them
+        body:
+          - "Water pushes horizontally on a dam with a force that increases with depth. Water also seeps into and under the dam, creating uplift pressure that pushes upward on the base of concrete dams and raising pore pressures inside embankments. Dams must also withstand earthquakes, ice, temperature changes, waves and the passage of floods."
+          - "Embankment dams resist water with their mass and broad shape. Most have a low-permeability zone, such as a clay core or an upstream membrane, to limit seepage, and zones of carefully graded sand and gravel that act as filters and drains. Filters let water pass while holding soil particles in place, which is the key defence against internal erosion."
+          - "Concrete gravity dams resist water with their weight. Arch dams curve upstream and transfer the water load into the canyon walls, so they rely heavily on the strength of the rock abutments. Buttress dams use a sloping upstream face supported by a series of buttresses. In all concrete dams, drainage systems and grout curtains in the foundation control uplift and seepage."
+          - "Spillways are the safety valves of a dam. They must be able to pass very large floods without the dam being overtopped. Outlet works allow controlled releases and, importantly, allow the reservoir to be lowered in an emergency or for repairs."
+        key_terms:
+          - {term: Uplift pressure, definition: "Upward water pressure acting on the base of a dam or within its foundation."}
+          - {term: Filter, definition: "A zone of graded granular material that allows seepage water to pass while preventing the movement of soil particles."}
+          - {term: Abutment, definition: "The valley side or canyon wall against which the end of a dam rests."}
+          - {term: Grout curtain, definition: "A barrier created by injecting grout into the foundation rock to reduce seepage."}
+        see_also: [/encyclopedia, /materials, /facilities]
+      - slug: failure-modes
+        title: How dams fail
+        body:
+          - "Overtopping happens when water flows over a dam that was not designed for it. For embankment dams, this can rapidly erode the downstream slope and lead to a breach. Overtopping is usually caused by floods that exceed spillway capacity, blocked or malfunctioning spillways or gates, or settlement that lowers the crest. Dam safety literature identifies overtopping as one of the leading causes of embankment dam failures."
+          - "Internal erosion, sometimes called piping, happens when seepage carries soil particles out of an embankment or its foundation, gradually forming a pathway that can enlarge rapidly. Signs include muddy seepage, sinkholes, wet areas and increasing flows from drains. Well-designed filters and drains are the primary defence, and internal erosion is also identified as a leading cause of embankment failures."
+          - "Structural and foundation failures include sliding or overturning of concrete dams, weak or eroding foundations and abutments, failure of spillway structures, and deterioration of concrete or steel. Earthquakes can cause cracking, settlement or, in susceptible soils, liquefaction that weakens an embankment."
+          - "Most failures develop through a sequence of events rather than a single cause. Dam safety engineers use potential failure mode analysis to think through how each sequence could start, progress and be detected, so that monitoring and maintenance can intervene early."
+        key_terms:
+          - {term: Overtopping, definition: "Flow of water over the crest of a dam not designed to be overtopped."}
+          - {term: Internal erosion, definition: "Movement of soil particles by seepage within or beneath a dam, which can lead to failure if uncontrolled."}
+          - {term: Liquefaction, definition: "Loss of strength in saturated loose soils during earthquake shaking."}
+          - {term: Potential failure mode, definition: "A specific sequence of events by which a dam could fail, used to guide monitoring and risk reduction."}
+        see_also: [/dam-safety, /encyclopedia, /incidents]
+      - slug: lessons-from-history
+        title: Lessons from historical failures
+        body:
+          - "The 1889 failure of the South Fork Dam above Johnstown, Pennsylvania, during heavy rain, is one of the deadliest dam failures in United States history. It is remembered for what it showed about maintenance, spillway capacity and responsibility for an ageing private dam."
+          - "The St. Francis Dam in California failed in 1928 shortly after its reservoir filled. Investigations pointed to the geology of its foundation and abutments. The disaster led California to strengthen state oversight of dam safety and is still taught as a lesson in geology and independent review."
+          - "The Teton Dam in Idaho failed in 1976 during first filling through internal erosion in its foundation and embankment. The failure and its investigations helped drive federal dam safety reforms, including the Federal Guidelines for Dam Safety issued in 1979."
+          - "In 2017, damage to the service spillway at Oroville Dam in California, followed by erosion below the emergency spillway, led to a large evacuation. The independent forensic review emphasised that spillway condition, organisational and regulatory factors all contributed, and that dam safety depends on looking beyond routine inspection. In 2020, heavy rainfall led to the failure of the Edenville Dam in Michigan and the overtopping and breach of the Sanford Dam downstream, highlighting spillway capacity and regulatory oversight."
+        key_terms:
+          - {term: First filling, definition: "The initial filling of a new reservoir, a period when undetected weaknesses are most likely to show."}
+          - {term: Forensic investigation, definition: "An independent study after a failure or incident to determine its causes and lessons."}
+        see_also: [/incidents, /dam-safety, /regulations]
+      - slug: watching-a-dam
+        title: How monitoring catches problems early
+        body:
+          - "Dams are monitored with instruments that measure the quantities linked to their failure modes: piezometers measure water pressure inside embankments and foundations; weirs and flow meters measure seepage; settlement monuments and survey points track movement; inclinometers detect sliding; and reservoir and tailwater gauges record levels."
+          - "Instrument readings are only useful if someone looks at them, compares them with expected behaviour and acts on changes. Many owners set threshold values that trigger closer evaluation. Automated systems can collect data continuously and send alerts, but they do not replace engineering judgement."
+          - "Visual inspection remains essential. Trained inspectors look for cracks, wet areas, sinkholes, erosion, vegetation and animal burrows on embankments, deteriorating concrete, and problems with gates and spillways. Routine inspections by owners are supplemented by periodic formal inspections by engineers and regulators."
+        key_terms:
+          - {term: Piezometer, definition: "An instrument that measures water pressure in soil or rock."}
+          - {term: Seepage, definition: "Water moving slowly through or beneath a dam."}
+          - {term: Threshold value, definition: "A pre-set instrument reading that, if exceeded, prompts evaluation or action."}
+        see_also: [/technology, /dam-safety, /encyclopedia]
+    quiz:
+      - q: What is the main purpose of filters in an embankment dam?
+        options: [To clean the drinking water, To let seepage pass while holding soil particles in place, To make the dam heavier, To slow the spillway flow]
+        answer: 1
+        explain: Filters prevent internal erosion by stopping soil particles from being carried away by seepage.
+      - q: Which failure mode involves seepage carrying soil particles out of an embankment?
+        options: [Overtopping, Internal erosion, Sliding, Cavitation]
+        answer: 1
+        explain: Internal erosion, or piping, is the progressive removal of soil by seepage.
+      - q: What commonly causes overtopping of an embankment dam?
+        options: [Floods exceeding spillway capacity or spillway blockage, Too much concrete, Excess filter material, Low reservoir levels]
+        answer: 0
+        explain: Overtopping usually results from floods larger than the spillway can pass, or from spillway problems or crest settlement.
+      - q: The 1976 failure of which dam during first filling helped prompt the 1979 Federal Guidelines for Dam Safety?
+        options: [Oroville Dam, Teton Dam, Edenville Dam, Hoover Dam]
+        answer: 1
+        explain: The Teton Dam failure in Idaho was a turning point for federal dam safety practice.
+      - q: Which instrument measures water pressure inside an embankment?
+        options: [Inclinometer, Piezometer, Settlement monument, Anemometer]
+        answer: 1
+        explain: Piezometers measure pore water pressure, a key indicator of seepage conditions.
+      - q: How do arch dams mainly resist the water load?
+        options: [By their weight alone, By transferring the load into the canyon walls, By anchoring to the reservoir floor, By floating]
+        answer: 1
+        explain: Arch dams curve upstream and carry load into strong rock abutments.
+      - q: Why is potential failure mode analysis useful?
+        options: [It predicts the exact date of failure, It helps identify how failures could develop so monitoring and actions can intervene early, It replaces inspections, It sets electricity prices]
+        answer: 1
+        explain: Thinking through failure sequences helps target monitoring, maintenance and risk reduction.
+
+  - slug: emergency-action-planning
+    name: Emergency action planning for dams
+    category: Intermediate
+    level: intermediate
+    summary: How dam owners and emergency managers prepare for dam emergencies through emergency action plans, inundation mapping, notification, exercises and coordination with communities downstream.
+    details:
+      objectives:
+        - Explain the purpose and main contents of a dam emergency action plan
+        - Describe how inundation maps are used and their limitations
+        - Describe the roles of owners, emergency managers, forecasters and the public in a dam emergency
+        - Explain why exercises and plan updates matter
+        - Describe how emergency planning connects to the National Incident Management System
+      further_reading: [fema-dam-safety-publications, fema-dam-safety, fema-nims, ferc-dam-safety, noaa-nws, asdso]
+    sources: [fema-dam-safety, fema-dam-safety-publications, fema-nims, fema-preparedness, ferc-dam-safety, noaa-nws, asdso]
+    related: ["safety:emergency-action-plans", "regulation:fema-p64-emergency-action-planning", "concept:inundation-map", "concept:emergency-action-plan", "guidance:eap-exercises", "guidance:warning-and-notification", "guidance:evacuation-coordination"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: what-is-an-eap
+        title: What an emergency action plan is
+        body:
+          - "An emergency action plan (EAP) is a formal document that identifies potential emergency conditions at a dam and sets out the actions to take to reduce loss of life and property damage. It tells the owner what to watch for, who to call, in what order, and what to do while help is on the way."
+          - "Federal guidance, in particular FEMA P-64 on emergency action planning for dams, describes the recommended contents of an EAP. Typical elements include notification flowcharts, a description of how emergencies are detected and classified, roles and responsibilities, preparedness actions, inundation maps, and procedures for ending the emergency and following up."
+          - "EAPs are generally expected for high hazard potential dams and are recommended or required for significant hazard dams under many state programmes and federal agency policies. FERC requires EAPs for licensed hydropower projects unless it grants an exemption because no one would be at risk."
+          - "An EAP is only effective if the people named in it know it exists, have the current version, and have practised it. Contact details change, and new development downstream changes who is at risk."
+        key_terms:
+          - {term: Emergency action plan, definition: "A plan that identifies potential emergency conditions at a dam and the actions to reduce loss of life and property damage."}
+          - {term: Notification flowchart, definition: "A chart in an EAP showing who must be notified, by whom and in what order during each type of emergency."}
+        see_also: [/emergency, /dam-safety, /regulations]
+      - slug: inundation-mapping
+        title: Inundation maps and downstream consequences
+        body:
+          - "An inundation map shows the area that would be flooded if a dam failed or released very large flows. It is produced from a dam breach analysis, which estimates how a breach would form and routes the resulting flood wave downstream using hydraulic models."
+          - "Emergency managers use inundation maps to plan evacuation zones and routes, identify critical facilities such as hospitals and schools at risk, and decide who needs to receive warnings. Arrival time of the flood wave is as important as its depth, because it tells planners how much warning time people would have."
+          - "Inundation maps carry uncertainty. Breach size, timing, reservoir level and downstream conditions are all estimated. Maps should be read as planning tools, not as exact predictions. Some inundation information is considered sensitive and is shared with emergency planners rather than published in full."
+        key_terms:
+          - {term: Inundation map, definition: "A map showing the area expected to be flooded by a dam failure or large release."}
+          - {term: Dam breach analysis, definition: "An engineering study estimating how a dam might breach and the resulting downstream flood."}
+          - {term: Flood wave arrival time, definition: "The time between a breach and the arrival of floodwater at a downstream location."}
+        see_also: [/emergency, /encyclopedia, /simulation]
+      - slug: warning-and-response
+        title: Warning, notification and response
+        body:
+          - "In a dam emergency, the owner's first responsibilities are to recognise the problem, classify its severity according to the EAP, take any immediate actions to reduce the danger, and notify emergency managers and, where appropriate, the National Weather Service. Local emergency managers are responsible for warning and evacuating the public."
+          - "The National Weather Service can issue flash flood warnings for dam failures and helps spread warnings through its systems. Public warning may also use emergency alert systems, sirens, wireless emergency alerts, media and door-to-door notification."
+          - "Response is organised using the National Incident Management System and the Incident Command System, so that owners, emergency managers, police, fire services and others can work together under a common structure. Clear, early communication with the public is essential, including when the danger has passed."
+        key_terms:
+          - {term: Incident Command System, definition: "A standardised structure for managing emergency response, part of the National Incident Management System."}
+          - {term: Emergency classification, definition: "The EAP process of deciding how serious a developing situation is, which determines the notifications and actions required."}
+        see_also: [/emergency, /resilience]
+      - slug: exercising-and-maintaining-the-plan
+        title: Exercising and maintaining the plan
+        body:
+          - "Exercises turn a document into a capability. Common types include orientation seminars, drills that test one function such as calling the notification list, tabletop exercises in which participants talk through a scenario, and functional or full-scale exercises that simulate a real response."
+          - "After each exercise or real event, participants review what worked and what did not and update the plan. Many programmes expect owners to review and update EAP contact information at least annually and to hold periodic exercises with local emergency managers."
+          - "Owners should also consider events that affect their ability to respond, such as loss of power, communications or control systems, or a large flood that cuts off access roads. Planning for these conditions connects emergency action planning with resilience and cybersecurity planning."
+        key_terms:
+          - {term: Tabletop exercise, definition: "A discussion-based exercise in which participants talk through their responses to a scenario."}
+          - {term: After-action review, definition: "A structured review of an exercise or event to identify lessons and improvements."}
+        see_also: [/emergency, /resilience, /cyber-defense]
+    quiz:
+      - q: What is the main purpose of a dam emergency action plan?
+        options: [To set electricity prices, To identify emergency conditions and actions that reduce loss of life and property damage, To schedule recreation events, To record the dam's construction history]
+        answer: 1
+        explain: An EAP sets out what to watch for, who to notify and what to do to reduce harm.
+      - q: Which FEMA publication provides federal guidance on emergency action planning for dams?
+        options: [FEMA P-64, FEMA P-94, NIST SP 800-82, ISO 22301]
+        answer: 0
+        explain: FEMA P-64 covers emergency action planning for dams; FEMA P-94 covers selecting inflow design floods.
+      - q: Who is usually responsible for warning and evacuating the public in a dam emergency?
+        options: [The dam's turbine manufacturer, Local emergency managers, The reservoir's boaters, The Census Bureau]
+        answer: 1
+        explain: Owners detect, classify and notify; local emergency management agencies warn and evacuate the public.
+      - q: Why is flood wave arrival time important on an inundation map?
+        options: [It sets the dam's height, It shows how much warning time people downstream would have, It determines power output, It is required for tax purposes]
+        answer: 1
+        explain: Arrival time tells planners how quickly warnings and evacuations must happen.
+      - q: What kind of exercise involves participants talking through a scenario without deploying resources?
+        options: [Full-scale exercise, Tabletop exercise, Drill, Functional exercise]
+        answer: 1
+        explain: Tabletop exercises are discussion-based.
+      - q: How should inundation maps be read?
+        options: [As exact predictions of a future flood, As planning tools with uncertainty, As property boundary maps, As maps of the reservoir only]
+        answer: 1
+        explain: Breach parameters and conditions are estimated, so maps support planning rather than predict precisely.
+
+  - slug: ot-cybersecurity-for-dams
+    name: Operational technology cybersecurity for dams
+    category: Intermediate
+    level: intermediate
+    summary: A defensive introduction to the control systems that operate dams, locks and hydropower plants, the categories of cyber risk they face, and the frameworks and practices that protect them while keeping safe manual operation available.
+    details:
+      objectives:
+        - Describe the operational technology used at dams and how it differs from business IT
+        - Explain threat categories affecting dam control systems at a conceptual level
+        - Apply core defensive practices such as asset inventory, segmentation, secure remote access and monitoring
+        - Explain the role of manual operation fallback and safety-first incident response
+        - Map dam cybersecurity to NIST CSF 2.0, NIST SP 800-82, ISA/IEC 62443, CISA CPGs and NERC CIP
+      further_reading: [cisa-dams-sector, nist-sp-800-82r3, nist-csf-2, cisa-cpg, isa-62443, nerc-cip, mitre-attack-ics]
+    sources: [cisa-dams-sector, cisa-ics, nist-sp-800-82r3, nist-csf-2, cisa-cpg, isa-62443, nerc-cip, doj-2016-iran-indictment]
+    related: ["technology:scada-systems", "technology:plc-controllers", "control:network-segmentation", "control:secure-remote-access", "control:manual-operation-fallback", "threat:internet-exposed-ot", "regulation:nist-sp-800-82r3", "incident:bowman-avenue-dam-intrusion-2013"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: control-systems-at-dams
+        title: Control systems at dams
+        body:
+          - "Operational technology (OT) is the hardware and software that monitors and controls physical equipment. At dams this includes supervisory control and data acquisition (SCADA) systems, programmable logic controllers (PLCs) and remote terminal units (RTUs) that operate gates and valves, turbine governors and generator excitation systems, human-machine interfaces in control rooms, data historians, and the instrumentation and telemetry that report water levels and dam behaviour."
+          - "Many dams are operated remotely from central control centres, sometimes far from the site, over private networks, leased lines, radio or cellular links. Remote operation brings efficiency and faster response, but each connection is also a pathway that must be protected."
+          - "OT differs from business IT in important ways. Availability and safe operation come first. Equipment may stay in service for decades and cannot always be patched or rebooted on demand. Changes must be tested carefully because a mistake can move physical equipment. Security measures must be designed so that they never prevent operators from taking safe action."
+        key_terms:
+          - {term: Operational technology, definition: "Systems that monitor and control physical processes and equipment, such as gates, turbines and pumps."}
+          - {term: SCADA, definition: "Supervisory control and data acquisition: systems that gather data from and send commands to remote equipment."}
+          - {term: PLC, definition: "Programmable logic controller: a rugged industrial computer that controls equipment based on inputs and programmed logic."}
+        see_also: [/technology, /cyber]
+      - slug: threat-categories
+        title: Understanding the threat landscape
+        body:
+          - "Cyber risks to dams can be described in broad categories. Ransomware and other criminal activity mostly targets business IT but can disrupt operations if IT and OT are poorly separated. Phishing and stolen credentials give intruders a foothold. Exposed or poorly secured remote access and internet-facing devices are a recurring concern for industrial systems across sectors. Legacy equipment with known weaknesses, supply chain compromises, insider misuse and misconfiguration add further risk."
+          - "Government advisories have described state-sponsored activity targeting industrial control systems in critical infrastructure, including water and energy systems. Defenders do not need to know attackers' methods in detail to act: the same foundational controls reduce risk across most threat categories."
+          - "A frequently cited public case is the 2013 intrusion into the control system of a small flood control dam in Rye Brook, New York. In 2016 the U.S. Department of Justice announced charges against Iranian individuals that included this intrusion. The case is studied as a reminder that small, seemingly low-profile systems can be reached when they are connected to the internet, and that asset owners need to know what is connected."
+          - "Consequences can include loss of visibility, loss of control, manipulation of data that operators rely on, and disruption of power generation or business operations. Physical safety design, such as mechanical limits, independent protection and the ability to operate locally, limits the consequences of a cyber incident."
+        key_terms:
+          - {term: Threat category, definition: "A broad class of threat, such as ransomware or insider misuse, used to plan defences."}
+          - {term: Attack surface, definition: "The set of points where an unauthorised user could try to access or affect a system."}
+        see_also: [/cyber, /incidents, /cyber-defense]
+      - slug: foundational-defences
+        title: Foundational defences
+        body:
+          - "Know what you have. An accurate inventory of OT assets, their software versions and their network connections is the foundation of every other control."
+          - "Separate networks. Network segmentation divides systems into zones, such as business IT, a demilitarised zone for shared services, control centre networks and field device networks, with controlled conduits between them. This limits how far an intrusion in one area can spread."
+          - "Secure access. Remote access should go through approved, monitored gateways with multi-factor authentication, should be granted only to people who need it, and should be removed when no longer needed. Default passwords must be changed and shared accounts minimised."
+          - "Watch and maintain. Collect and review logs, monitor OT network traffic for unusual activity, manage vulnerabilities and patches in a way that respects operational testing, control removable media, and keep tested offline backups of configurations and logic. Security awareness training helps every staff member recognise phishing and report concerns."
+        key_terms:
+          - {term: Network segmentation, definition: "Dividing a network into zones with controlled connections to limit the spread of an intrusion."}
+          - {term: Multi-factor authentication, definition: "Requiring two or more independent proofs of identity before granting access."}
+          - {term: Zones and conduits, definition: "The ISA/IEC 62443 approach of grouping assets with similar security needs and controlling communication between groups."}
+        see_also: [/cyber-defense, /technology, /assessment]
+      - slug: response-recovery-and-frameworks
+        title: Response, recovery and frameworks
+        body:
+          - "Incident response at a dam puts safety first. Plans should define how operators recognise a possible cyber incident, when to move to manual or local operation, who to notify (including dam safety staff, management, CISA and law enforcement), and how to preserve evidence without compromising safe operation."
+          - "Manual operation fallback means staff can operate gates and equipment locally if remote control or monitoring is lost or untrustworthy. It requires trained staff, procedures, site access and periodic practice. It is one of the most important resilience measures for any automated dam."
+          - "Several frameworks guide dam cybersecurity. The NIST Cybersecurity Framework 2.0 organises activities into Govern, Identify, Protect, Detect, Respond and Recover. NIST SP 800-82 Rev. 3 is guidance for OT security. The ISA/IEC 62443 series sets out zones, conduits and security levels for industrial systems. CISA's Cross-Sector Cybersecurity Performance Goals offer a prioritised baseline. Hydropower facilities that are part of the bulk electric system may be subject to mandatory NERC CIP standards depending on their size and role."
+          - "Joint exercises that include operators, IT staff, dam safety engineers and emergency managers test whether cyber, safety and emergency plans work together. Sharing threat information through government and sector partnerships helps owners learn from each other."
+        key_terms:
+          - {term: Manual operation fallback, definition: "The ability to operate equipment locally and safely without relying on automated or remote control systems."}
+          - {term: NIST CSF 2.0, definition: "A voluntary framework that organises cybersecurity outcomes into six functions: Govern, Identify, Protect, Detect, Respond and Recover."}
+          - {term: NERC CIP, definition: "Mandatory cybersecurity reliability standards for the bulk electric system in North America."}
+        see_also: [/cyber-defense, /regulations, /emergency, /assessment]
+    quiz:
+      - q: What comes first in operational technology security at a dam?
+        options: [Data confidentiality above all, Availability and safe operation, Fastest possible patching regardless of testing, Eliminating all manual controls]
+        answer: 1
+        explain: OT security is designed to protect safe and reliable operation and must never stop operators from acting safely.
+      - q: Which practice divides systems into zones with controlled connections?
+        options: [Network segmentation, Password reuse, Flat networking, Removable media sharing]
+        answer: 0
+        explain: Segmentation limits how far an intrusion can spread.
+      - q: Why is manual operation fallback important?
+        options: [It removes the need for staff, It lets staff operate equipment safely if remote control or monitoring is lost or untrustworthy, It speeds up internet connections, It is required for recreation]
+        answer: 1
+        explain: Local manual operation is a key resilience measure when automated systems cannot be trusted.
+      - q: What is the foundation of most other OT security controls?
+        options: [An accurate asset inventory, A larger control room, A new logo, Higher turbine output]
+        answer: 0
+        explain: You cannot protect systems and connections you do not know you have.
+      - q: Which framework organises outcomes into Govern, Identify, Protect, Detect, Respond and Recover?
+        options: [ISA/IEC 62443, NIST Cybersecurity Framework 2.0, FEMA P-64, ISO 22301]
+        answer: 1
+        explain: NIST CSF 2.0 added the Govern function to the original five.
+      - q: What lesson is commonly drawn from the 2013 intrusion into a small flood control dam's control system?
+        options: [Only large dams are ever targeted, Small, low-profile systems connected to the internet can still be reached, Cyber incidents cannot affect dams, Manual controls should be removed]
+        answer: 1
+        explain: The case highlights the importance of knowing what is connected and limiting internet exposure for any system.
+      - q: Which standards may be mandatory for hydropower facilities that are part of the bulk electric system?
+        options: [NERC CIP, ISO 9001, FEMA P-94, NIST SP 800-61]
+        answer: 0
+        explain: NERC CIP standards apply to bulk electric system assets depending on their size and role.
+
+  - slug: reading-dam-statistics
+    name: Reading dam statistics responsibly
+    category: Intermediate
+    level: intermediate
+    summary: How to read the official statistics shown in this Atlas - dam inventory summaries, hydropower capacity and generation, and industry employment - with their sources, reference dates and limitations.
+    details:
+      objectives:
+        - Identify the official source, reference period and unit of each statistic
+        - Explain what National Inventory of Dams summaries can and cannot tell you
+        - Distinguish nameplate capacity, summer capacity and net generation
+        - Explain why pumped storage net generation is usually negative and why hydro output varies by year
+        - Explain why QCEW and County Business Patterns figures should not be mixed and how suppression works
+      further_reading: [usace-nid, eia-electricity-state, bls-qcew, census-cbp, census-naics, eia-hydropower-explained]
+    sources: [usace-nid, eia-electricity-state, bls-qcew, census-cbp, census-naics, eia-hydropower-explained]
+    related: ["industry:221111", "industry:237990", "industry:221310", "concept:capacity-factor", "concept:hazard-potential", "segment:hydropower"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: provenance-first
+        title: Provenance first
+        body:
+          - "Every number in this Atlas comes with its source, the period it describes, the date it was retrieved and notes on its limitations. Before using a figure, check all four. A number without a source and a date cannot be trusted or compared."
+          - "Official statistics are produced for specific purposes and with specific definitions. A count of dams, a measure of generating capacity and an employment figure each answer a different question. Comparing numbers from different sources or periods without understanding their definitions leads to wrong conclusions."
+          - "State is the finest geography used in this Atlas. Statistics are shown for the nation and for states only, never for individual dams. Where a source suppresses a value to protect confidentiality, the Atlas shows it as suppressed rather than estimating it."
+        key_terms:
+          - {term: Provenance, definition: "The record of where a figure came from, including source, reference period, retrieval date and method."}
+          - {term: Reference period, definition: "The time period a statistic describes, such as a calendar year."}
+          - {term: Suppression, definition: "Withholding a published value, usually to protect the confidentiality of individual businesses."}
+        see_also: [/statistics, /data, /reports]
+      - slug: inventory-statistics
+        title: Dam inventory statistics
+        body:
+          - "National Inventory of Dams summaries count dams by characteristics such as primary purpose, owner type, dam type, height class and period of completion. They also report an average age. These figures describe the inventory, not the condition or safety of dams."
+          - "The inventory includes dams that meet hazard or size criteria, so many small dams are not listed. Totals can change as states improve their data, add newly identified dams or remove ones that no longer exist, so a change in the count does not necessarily mean dams were built or removed."
+          - "Average age is computed from completion years and excludes dams without a recorded year. Age alone does not indicate condition: many old dams are well maintained and many have been modified or rehabilitated since construction."
+        key_terms:
+          - {term: Primary purpose, definition: "The main reason a dam was built, such as flood risk reduction, water supply, recreation or hydropower, as recorded in the inventory."}
+          - {term: Owner type, definition: "The category of a dam's owner, such as federal, state, local government, public utility or private."}
+        see_also: [/statistics, /atlas, /inventory]
+      - slug: energy-statistics
+        title: Hydropower capacity and generation statistics
+        body:
+          - "Nameplate capacity is the maximum rated output of generators as designated by the manufacturer. Net summer capacity is the output the equipment can supply to the grid at the summer peak. Both are measures of capability, not of how much electricity is actually produced."
+          - "Net generation is the electricity produced minus what the plant itself uses, reported in megawatthours. Conventional hydropower generation changes from year to year with water availability, so a dry year can show lower output without any change in the fleet. Compare several years, and consider precipitation and snowpack, before drawing conclusions."
+          - "Pumped storage plants consume more electricity for pumping than they produce, so their net generation is usually negative. This is expected: their role is to store energy and provide grid services. Statistics on the number of hydropower plants count power plants, not dams; many dams have no plant and some plants use water from several dams."
+        key_terms:
+          - {term: Nameplate capacity, definition: "Maximum rated output of a generator under manufacturer-specified conditions."}
+          - {term: Net generation, definition: "Gross electricity generated minus electricity used at the plant."}
+          - {term: Megawatthour, definition: "A unit of energy equal to one megawatt of power sustained for one hour."}
+        see_also: [/statistics, /hydropower, /economy]
+      - slug: economic-statistics
+        title: Industry and employment statistics
+        body:
+          - "No single industry code covers the Dams Sector. The Atlas uses NAICS codes that official statistics can measure, such as 221111 Hydroelectric Power Generation, 221310 Water Supply and Irrigation Systems and 237990 Other Heavy and Civil Engineering Construction. Some of these are much broader than dams, so they provide context rather than a direct measure of the sector."
+          - "The Quarterly Census of Employment and Wages (QCEW) from the Bureau of Labor Statistics and County Business Patterns (CBP) from the Census Bureau both count establishments and employment, but with different scope and methods; CBP, for example, excludes most government employment. Never mix the two in a single trend."
+          - "Many hydropower workers of federal agencies and large utilities are classified outside NAICS 221111, so industry employment figures understate the full workforce. Values may be suppressed for confidentiality, and CBP values may include noise infusion. Dollar figures are nominal unless stated otherwise."
+        key_terms:
+          - {term: NAICS, definition: "The North American Industry Classification System used by statistical agencies to classify businesses by activity."}
+          - {term: Establishment, definition: "A single physical location where business is conducted."}
+          - {term: Nominal dollars, definition: "Dollar values not adjusted for inflation."}
+        see_also: [/economy, /statistics, /data]
+    quiz:
+      - q: What four things should you check before using a statistic in this Atlas?
+        options: [Colour, font, size and position, Source, reference period, retrieval date and limitations, Author, price, rating and popularity, None; all numbers are interchangeable]
+        answer: 1
+        explain: Provenance information tells you what a number means and whether it can be compared.
+      - q: Why can a state's count of inventoried dams change from one year to the next without any dams being built?
+        options: [Because the numbers are random, Because inventory data are updated and corrected by states and agencies, Because dams move, Because counts are estimated by satellites only]
+        answer: 1
+        explain: Data improvements, newly identified dams and removals of records all change counts.
+      - q: Why is pumped storage net generation usually negative?
+        options: [It is a reporting error, Pumping consumes more electricity than generation produces, The plants are closed, It is counted as coal]
+        answer: 1
+        explain: Pumped storage is a net consumer of electricity because of cycle losses; its value is in storage and grid services.
+      - q: What is the difference between nameplate capacity and net generation?
+        options: [There is none, Capacity is capability; net generation is electricity actually produced minus plant use, Net generation is always larger, Capacity is measured in megawatthours]
+        answer: 1
+        explain: Capacity is measured in megawatts and describes capability; generation in megawatthours describes output.
+      - q: Why should QCEW and County Business Patterns figures not be mixed in one trend?
+        options: [They have different scope and methods, One is always wrong, They use different currencies, They cover different countries]
+        answer: 0
+        explain: The programmes differ in coverage and methods, including CBP's exclusion of most government employment.
+      - q: A dry year shows lower hydropower generation in a state. What is the most careful interpretation?
+        options: [Plants were removed, Generation varies with water availability, so check several years and water conditions, Hydropower is no longer used, The data must be wrong]
+        answer: 1
+        explain: Hydro output follows precipitation and runoff; one year does not show a trend.
+
+  # ------------------------------------------------------------------ ADVANCED
+  - slug: dam-safety-programs-explained
+    name: Dam safety programmes explained
+    category: Advanced
+    level: advanced
+    summary: How federal and state dam safety programmes work - hazard potential classification, inspections, potential failure mode analysis, risk-informed decision making, hydrologic and seismic adequacy, and the shared responsibilities of owners and regulators.
+    details:
+      objectives:
+        - Describe the structure of dam safety oversight in the United States, including the National Dam Safety Program
+        - Apply the high, significant and low hazard potential classifications correctly
+        - Explain inspection programmes, potential failure mode analysis and performance monitoring
+        - Explain the concepts of risk-informed decision making and tolerable risk at a conceptual level
+        - Describe how inflow design floods and seismic evaluations are used to judge adequacy
+      further_reading: [fema-dam-safety-publications, usbr-risk, ferc-engineering-guidelines, ecfr-18-12, usace-dam-safety, usbr-dam-safety, asdso]
+    sources: [fema-dam-safety, fema-dam-safety-publications, uscode-ndspa, ferc-dam-safety, ferc-engineering-guidelines, ecfr-18-12, usace-dam-safety, usbr-dam-safety, usbr-risk, asdso, fema-hhpd]
+    related: ["safety:dam-safety-programs", "safety:hazard-potential-classification", "safety:potential-failure-mode-analysis", "safety:risk-informed-decision-making", "regulation:national-dam-safety-program-act", "regulation:federal-guidelines-for-dam-safety", "regulation:ferc-part-12", "regulation:best-practices-risk-analysis"]
+    last_verified: 2026-12-19
+    modules:
+      - slug: who-oversees-dam-safety
+        title: Who oversees dam safety
+        body:
+          - "Dam safety in the United States is a shared system. The owner is always responsible for the safety of a dam. Regulators set standards, review designs, inspect and enforce. Federal agencies that own dams, such as the U.S. Army Corps of Engineers, the Bureau of Reclamation and the Tennessee Valley Authority, run their own dam safety programmes."
+          - "State dam safety programmes regulate most non-federal dams under state law, with differing authority, staffing and requirements from state to state. The Federal Energy Regulatory Commission regulates the safety of dams at the non-federal hydropower projects it licenses, under its regulations in 18 CFR Part 12 and its Engineering Guidelines."
+          - "The National Dam Safety Program, led by FEMA under the National Dam Safety Program Act, supports state programmes with grants, training and research, and promotes the Federal Guidelines for Dam Safety. FEMA also administers the Rehabilitation of High Hazard Potential Dams grant programme, created by the Water Infrastructure Improvements for the Nation (WIIN) Act of 2016, which helps eligible non-federal dams."
+          - "Professional organisations such as the Association of State Dam Safety Officials and the United States Society on Dams support training, guidance and the sharing of lessons."
+        key_terms:
+          - {term: National Dam Safety Program, definition: "The federal programme, led by FEMA, that supports state dam safety programmes and promotes good dam safety practice."}
+          - {term: 18 CFR Part 12, definition: "FERC regulations on the safety of water power projects and project works."}
+          - {term: HHPD grant programme, definition: "A FEMA programme providing assistance to rehabilitate eligible high hazard potential dams."}
+        see_also: [/dam-safety, /regulations, /organizations]
+      - slug: hazard-potential-classification
+        title: Hazard potential classification
+        body:
+          - "Hazard potential classification describes the consequences that would result if a dam failed or was misoperated. It does not describe the dam's condition or how likely it is to fail. A dam in excellent condition can be high hazard potential, and a dam in poor condition can be low hazard potential."
+          - "Under the Federal Guidelines for Dam Safety, a high hazard potential dam is one whose failure or misoperation would probably cause loss of human life. A significant hazard potential dam is one whose failure would probably not cause loss of life but could cause economic loss, environmental damage, disruption of lifeline facilities or other significant impacts. A low hazard potential dam is one whose failure would probably not cause loss of life and would cause low economic and environmental losses, mainly limited to the owner's property."
+          - "Classification can change over time. When homes, roads or businesses are built downstream, a low hazard potential dam can become significant or high hazard potential, which can bring new requirements for spillway capacity, emergency action plans and inspections. Communicating this to owners and local planners is an important part of dam safety."
+        key_terms:
+          - {term: Hazard potential, definition: "A classification of the probable consequences of a dam's failure or misoperation: high, significant or low."}
+          - {term: Hazard creep, definition: "An informal term for increases in hazard potential caused by new development downstream of a dam."}
+          - {term: Lifeline facilities, definition: "Essential services such as power, water, communications and transportation routes."}
+        see_also: [/dam-safety, /encyclopedia, /statistics]
+      - slug: inspection-pfma-and-monitoring
+        title: Inspections, failure mode analysis and monitoring
+        body:
+          - "Dam safety programmes combine routine inspections by owners with periodic formal inspections by qualified engineers and regulators. FERC's Part 12 programme, for example, requires periodic independent consultant inspections at certain high and significant hazard dams. Inspection findings drive maintenance, investigations and repairs."
+          - "Potential failure mode analysis (PFMA) is a structured team exercise that identifies how a specific dam could fail, what would have to happen for each failure sequence to develop, and how it could be detected or prevented. The results guide monitoring plans, inspection focus and risk reduction."
+          - "A performance monitoring programme links each significant failure mode to the observations and instrument readings that would reveal it, sets expected ranges and thresholds, and defines who reviews the data and how often. Periodic reviews compare actual performance with expectations."
+        key_terms:
+          - {term: PFMA, definition: "Potential failure mode analysis: a structured identification and evaluation of the ways a dam could fail."}
+          - {term: Independent consultant inspection, definition: "A periodic inspection by an engineer independent of the owner, as required for certain FERC-regulated dams."}
+          - {term: Performance monitoring, definition: "Systematic collection and evaluation of observations and instrument data to confirm a dam is behaving as expected."}
+        see_also: [/dam-safety, /technology, /encyclopedia]
+      - slug: risk-informed-decisions-and-adequacy
+        title: Risk-informed decisions, floods and earthquakes
+        body:
+          - "Traditional dam safety relied on standards-based criteria such as required spillway capacity and factors of safety. Risk-informed decision making adds estimates of the likelihood of failure and its consequences, so owners and regulators can compare risks across dams, prioritise investments and judge whether risk is tolerable."
+          - "The Bureau of Reclamation and the U.S. Army Corps of Engineers jointly publish Best Practices in Dam and Levee Safety Risk Analysis, which describes methods for estimating failure probabilities and consequences. FERC has also developed risk-informed guidance. Risk estimates carry uncertainty and support, rather than replace, engineering judgement."
+          - "Hydrologic adequacy asks whether a dam can safely pass the inflow design flood selected for it. For many high hazard dams, the design flood is based on the probable maximum flood, the largest flood considered reasonably possible at a site. FEMA P-94 provides federal guidance on selecting and accommodating inflow design floods."
+          - "Seismic safety asks whether a dam can withstand the ground shaking that could occur at its site. Evaluations consider the seismic hazard, the response of the dam and its foundation, and the potential for liquefaction or damage to gates and appurtenant structures. Where adequacy is lacking, options include structural modification, operating restrictions such as lowered reservoir levels, or in some cases removal."
+        key_terms:
+          - {term: Risk-informed decision making, definition: "Using estimates of the likelihood and consequences of failure, alongside standards and judgement, to make dam safety decisions."}
+          - {term: Probable maximum flood, definition: "The largest flood that could reasonably be expected at a site, derived from the probable maximum precipitation."}
+          - {term: Inflow design flood, definition: "The flood a dam and its spillway are designed to pass safely."}
+          - {term: Tolerable risk, definition: "A level of risk that society is willing to live with to secure benefits, provided it is properly managed and reduced where practical."}
+        see_also: [/dam-safety, /regulations, /simulation, /encyclopedia]
+    quiz:
+      - q: What does a high hazard potential classification describe?
+        options: [The dam is in poor condition, Failure or misoperation would probably cause loss of human life, The dam is very tall, The dam will fail soon]
+        answer: 1
+        explain: Hazard potential describes consequences, not condition or likelihood of failure.
+      - q: Which agency leads the National Dam Safety Program?
+        options: [FEMA, FERC, EPA, MSHA]
+        answer: 0
+        explain: FEMA leads the National Dam Safety Program under the National Dam Safety Program Act.
+      - q: Where are FERC's dam safety regulations found?
+        options: [18 CFR Part 12, 40 CFR Part 257, 30 CFR Part 77, 49 CFR Part 172]
+        answer: 0
+        explain: 18 CFR Part 12 covers the safety of water power projects and project works.
+      - q: What does a potential failure mode analysis produce?
+        options: [An electricity price forecast, An understanding of how a specific dam could fail and how failure sequences could be detected or prevented, A recreation plan, A tax assessment]
+        answer: 1
+        explain: PFMA results guide monitoring, inspection and risk reduction.
+      - q: How can a low hazard potential dam become a high hazard potential dam without any change to the dam?
+        options: [By ageing, By development downstream that puts people at risk, By changing its owner, By adding hydropower]
+        answer: 1
+        explain: Classification follows downstream consequences, which change as land is developed.
+      - q: Which FEMA publication provides guidance on selecting inflow design floods?
+        options: [FEMA P-94, FEMA P-64, NIST SP 800-82, FEMA P-1000]
+        answer: 0
+        explain: FEMA P-94 covers selecting and accommodating inflow design floods for dams.
+      - q: Which statement best describes risk-informed decision making?
+        options: [It replaces engineering judgement with a single number, It uses likelihood and consequence estimates alongside standards and judgement to prioritise action, It ignores consequences, It applies only to levees]
+        answer: 1
+        explain: Risk estimates are uncertain and support, rather than replace, judgement and standards.
+      - q: Which law created the Rehabilitation of High Hazard Potential Dams grant programme?
+        options: [The WIIN Act of 2016, The Federal Power Act, The Clean Water Act, The Endangered Species Act]
+        answer: 0
+        explain: The Water Infrastructure Improvements for the Nation Act of 2016 established the HHPD grant programme administered by FEMA.

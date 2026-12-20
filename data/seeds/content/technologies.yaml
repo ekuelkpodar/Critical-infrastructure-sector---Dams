@@ -1,0 +1,969 @@
+table: technologies
+sources:
+  - {slug: fema-ipaws, name: "Integrated Public Alert and Warning System (IPAWS)", publisher: "Federal Emergency Management Agency", url: "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system", license: "Public domain (U.S. Government work)", access_method: manual}
+items:
+  # ---------------------------------------------------------------- Control systems
+  - slug: scada-systems
+    name: Supervisory control and data acquisition (SCADA)
+    category: Control systems
+    summary: SCADA systems let operators watch and supervise equipment spread across a dam, a powerhouse or a whole river system from a central control room. They gather readings from the field, display them, raise alarms and send operator commands back out to gates, pumps and generating units.
+    details:
+      layer: ot
+      what_it_does: Collects measurements such as reservoir level, gate position, flow, unit output and equipment status from controllers and remote terminal units, presents them on operator screens, stores them for later review and relays supervisory commands such as gate setpoints or unit start and stop requests.
+      why_it_matters: Many owners operate several dams, often in remote places, with small teams. SCADA makes it possible to coordinate releases, generation and flood operations across a basin and to notice abnormal conditions quickly, which matters for both public safety and reliable power.
+      role_at_dams: Acts as the supervisory layer for reservoir operations, spillway and outlet gate control, hydropower unit dispatch and alarm management. Large federal and utility owners frequently run regional or system-wide control centres that supervise multiple projects, while local staff retain control at the site.
+      related_systems:
+        - Programmable logic controllers and remote terminal units that execute local control
+        - Human-machine interface operator stations
+        - Data historians that store operating records
+        - Telemetry links such as radio, fibre, leased lines or satellite
+        - Energy management systems and grid operators that send generation instructions
+      safety_considerations: SCADA supervises equipment whose wrong operation can change downstream river flows or reservoir levels. Commands should be bounded by local interlocks and operating limits, operators need clear procedures for loss of SCADA visibility, and the ability to operate gates and units locally and manually must be preserved and exercised.
+      defensive_practices:
+        - Keep an authorised inventory of SCADA servers, workstations, field devices and communication paths
+        - Separate SCADA networks from business networks and control every connection between them
+        - Broker and log all remote access, with multifactor authentication
+        - Keep tested, offline copies of SCADA configurations, displays and databases
+        - Route changes through configuration and change management with operations and dam safety review
+        - Rehearse operations during loss of SCADA, including local and manual control
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security
+        - ISA/IEC 62443 series on industrial automation and control system security
+        - CISA Industrial Control Systems resources
+        - NERC CIP Reliability Standards where the facility is part of the bulk electric system
+    sources: [nist-sp-800-82r3, isa-62443, cisa-ics, cisa-dams-sector]
+    related:
+      - technology:plc-controllers
+      - technology:rtu-telemetry
+      - technology:hmi-operator-stations
+      - technology:gate-control-systems
+      - "PROTECTED_BY control:network-segmentation"
+      - "PROTECTED_BY control:secure-remote-access"
+      - "PROTECTED_BY control:manual-operation-fallback"
+      - "GUIDED_BY regulation:nist-sp-800-82r3"
+    last_verified: 2026-12-19
+
+  - slug: plc-controllers
+    name: Programmable logic controllers (PLCs)
+    category: Control systems
+    summary: A programmable logic controller is a rugged industrial computer that reads sensors and drives equipment according to stored logic. At dams, PLCs run gate hoists, unit start-up sequences, pumps, drainage systems and many auxiliary systems.
+    details:
+      layer: ot
+      what_it_does: Repeatedly scans its inputs (switches, position transmitters, level sensors), executes control logic written by engineers and sets its outputs (motor starters, valves, hydraulic pumps, indicators) within fractions of a second.
+      why_it_matters: PLCs are where control decisions physically happen. Their logic encodes permissives, interlocks and sequences that keep equipment within design limits, so the integrity of that logic directly affects safe and reliable operation.
+      role_at_dams: Common uses include spillway and outlet gate control, hydropower unit sequencing, cooling water, sump and drainage pumps, fish passage facilities, lock operation at navigation dams and station service switching. They usually report to a SCADA system while retaining local control capability.
+      related_systems:
+        - SCADA and HMI systems that supervise them
+        - Engineering workstations used to program them
+        - Field instruments, limit switches and position encoders
+        - Motor control centres and hydraulic power units
+      safety_considerations: Changes to PLC logic can alter how gates or units respond to commands and fault conditions. Logic changes should follow engineering review, testing and management of change, and safety-relevant protections should not depend solely on logic that can be remotely modified.
+      defensive_practices:
+        - Record PLC models, firmware versions and logic versions in the asset inventory
+        - Use controller run/program key switches or equivalent protections where available
+        - Restrict which workstations can communicate with PLCs and log programming activity
+        - Store verified copies of logic offline and compare running logic against them periodically
+        - Plan firmware updates with the vendor and operations during maintenance windows
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443-4-2 component security requirements (summary)
+        - CISA Industrial Control Systems resources and advisories
+    sources: [nist-sp-800-82r3, isa-62443, cisa-ics]
+    related:
+      - technology:scada-systems
+      - technology:engineering-workstations
+      - technology:gate-control-systems
+      - technology:turbine-governor-control
+      - "PROTECTED_BY control:configuration-and-change-management"
+      - "PROTECTED_BY control:asset-inventory"
+      - "PROTECTED_BY control:backup-and-recovery"
+      - threat:legacy-ot-vulnerabilities
+    last_verified: 2026-12-19
+
+  - slug: rtu-telemetry
+    name: Remote terminal units and telemetry
+    category: Control systems
+    summary: Remote terminal units (RTUs) are field devices that collect data and execute commands at remote sites and send that information back to a control centre over telemetry links. They are the eyes and hands of SCADA at dams, gauging stations and remote gates.
+    details:
+      layer: ot
+      what_it_does: Gathers readings from local sensors, stores them if communication is lost, transmits them on a schedule or on change, and executes commands received from the master station. Telemetry links may use licensed radio, cellular, fibre, microwave, leased lines or satellite.
+      why_it_matters: Dams and their monitoring points are often far from staffed facilities. Reliable telemetry provides the timely reservoir, rainfall and gate data that operators and forecasters need, especially during floods when conditions change quickly.
+      role_at_dams: Used at unstaffed dams, remote spillway gates, upstream and downstream gauging sites, rain gauges and instrumentation huts. Many dam safety monitoring and early warning systems depend on RTUs or data loggers reporting through telemetry.
+      related_systems:
+        - SCADA master stations and front-end processors
+        - Automated dam monitoring data loggers
+        - Hydrologic forecasting and flood early warning systems
+        - Communication networks operated by the owner or by carriers
+      safety_considerations: Loss of telemetry can blind operators at exactly the wrong time. Owners should define what operators do when data stop arriving, provide redundant paths for critical points and ensure local devices fail to a safe, predictable state.
+      defensive_practices:
+        - Inventory every remote site, device and communication path, including carrier-provided links
+        - Prefer authenticated and encrypted telemetry protocols where equipment supports them
+        - Physically secure remote enclosures and monitor them for tampering
+        - Monitor for loss of communication and implausible data, and alarm on both
+        - Maintain redundant communication paths for safety-critical data
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+        - CISA Cross-Sector Cybersecurity Performance Goals
+    sources: [nist-sp-800-82r3, isa-62443, cisa-cpg]
+    related:
+      - technology:scada-systems
+      - technology:automated-dam-monitoring
+      - technology:flood-early-warning-systems
+      - technology:industrial-network-infrastructure
+      - threat:sensor-data-integrity
+      - "PROTECTED_BY control:physical-protection-of-control-systems"
+      - "PROTECTED_BY control:ot-monitoring-and-anomaly-detection"
+    last_verified: 2026-12-19
+
+  - slug: hmi-operator-stations
+    name: Human-machine interface (HMI) operator stations
+    category: Control systems
+    summary: HMI stations are the screens and consoles through which operators see the state of a dam or powerhouse and issue commands. Good HMI design helps people understand what is happening and act correctly under pressure.
+    details:
+      layer: ot
+      what_it_does: Displays process graphics, trends, alarms and equipment status, and accepts operator actions such as acknowledging alarms, changing gate setpoints or starting a generating unit.
+      why_it_matters: Operators make release and generation decisions based on what the HMI shows them. Clear displays, well-managed alarms and trustworthy data reduce the chance of error, especially during floods or equipment problems.
+      role_at_dams: Found in powerhouse control rooms, regional control centres, gate control houses and sometimes as local panels next to equipment. Many owners keep both a central HMI and local control panels so equipment can still be operated if central systems are unavailable.
+      related_systems:
+        - SCADA servers and PLCs
+        - Alarm management systems
+        - Data historians for trends
+        - Operating procedures and emergency action plans used alongside the displays
+      safety_considerations: An HMI that shows wrong or stale information can lead to wrong actions. Operators should be trained to cross-check critical readings against independent indicators and to recognise when displayed data may not be reliable.
+      defensive_practices:
+        - Restrict HMI stations to operational use only, with no email or general web browsing
+        - Use individual operator accounts where the platform supports them, and lock down local administrative rights
+        - Apply application allowlisting where vendor-supported
+        - Physically protect control rooms and consoles
+        - Include loss of HMI and misleading display scenarios in operator training
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+        - ISA-18.2 alarm management (summary)
+    sources: [nist-sp-800-82r3, isa-62443, cisa-ics]
+    related:
+      - technology:scada-systems
+      - technology:data-historians
+      - technology:plc-controllers
+      - "PROTECTED_BY control:physical-protection-of-control-systems"
+      - "PROTECTED_BY control:privileged-access-management"
+      - "PROTECTED_BY control:manual-operation-fallback"
+      - threat:sensor-data-integrity
+    last_verified: 2026-12-19
+
+  - slug: data-historians
+    name: Data historians
+    category: Control systems
+    summary: A data historian is a database designed to store large volumes of time-stamped operating data, such as reservoir elevations, flows, gate openings and unit output, so that engineers, operators and planners can analyse what happened and when.
+    details:
+      layer: cross
+      what_it_does: Continuously records values from SCADA and monitoring systems, compresses and stores them for years, and serves trends and reports to users and other applications.
+      why_it_matters: Long operating records support dam safety performance evaluation, regulatory reporting, water accounting, maintenance planning and investigation of incidents. Historians are also one of the most common bridges between OT and business networks.
+      role_at_dams: Holds the operating history used in periodic dam safety reviews, generation reporting, environmental compliance records such as minimum flow releases and water-quality monitoring, and post-flood analysis.
+      related_systems:
+        - SCADA and automated monitoring systems that feed it
+        - Corporate reporting, analytics and cloud platforms that consume its data
+        - Hydrologic forecasting and reservoir modelling tools
+      safety_considerations: Historian data inform safety decisions and long-term assessments of dam behaviour. Data integrity matters as much as availability, and historian connectivity should never create a path from business networks into control networks.
+      defensive_practices:
+        - Place business-facing historian copies in a demilitarised zone between IT and OT
+        - Prefer one-way or tightly restricted data flows from OT outward
+        - Protect historian accounts and limit write access
+        - Back up historian data and verify that restores work
+        - Monitor for unexpected data edits or gaps
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3 (IT/OT boundary architectures)
+        - ISA/IEC 62443 zones and conduits concept
+    sources: [nist-sp-800-82r3, isa-62443]
+    related:
+      - technology:scada-systems
+      - technology:corporate-it-systems
+      - technology:cloud-and-iiot-platforms
+      - technology:automated-dam-monitoring
+      - "PROTECTED_BY control:network-segmentation"
+      - "PROTECTED_BY control:backup-and-recovery"
+      - threat:sensor-data-integrity
+    last_verified: 2026-12-19
+
+  - slug: engineering-workstations
+    name: Engineering workstations
+    category: Control systems
+    summary: Engineering workstations are the computers used by control engineers and technicians to configure, program, troubleshoot and maintain PLCs, SCADA, governors, excitation systems and protective relays.
+    details:
+      layer: ot
+      what_it_does: Runs vendor software that can download logic, change configurations and settings, read diagnostics and update firmware on control and protection equipment.
+      why_it_matters: Because they can change how control equipment behaves, engineering workstations are among the most powerful and sensitive assets in an OT environment. Portable laptops used by staff and contractors deserve particular care.
+      role_at_dams: Used for commissioning and maintaining generating unit controls, gate controls, relay settings and monitoring systems, often by both owner staff and vendor or integrator personnel.
+      related_systems:
+        - PLCs, governors, excitation systems and protective relays
+        - SCADA servers and configuration databases
+        - Remote access gateways used by vendors
+        - Removable media and transient devices
+      safety_considerations: An incorrect or unauthorised download from an engineering workstation can change interlocks, limits or sequences. Changes should be planned, reviewed and tested, with the ability to restore the previous known-good configuration.
+      defensive_practices:
+        - Dedicate engineering workstations to OT work and keep them off the internet
+        - Control and scan removable media and transient laptops before connection
+        - Require individual accounts and record who made which change
+        - Keep vendor software and project files under version control with offline backups
+        - Store portable engineering laptops securely when not in use
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+        - CISA Industrial Control Systems resources
+    sources: [nist-sp-800-82r3, isa-62443, cisa-ics]
+    related:
+      - technology:plc-controllers
+      - technology:generator-excitation-protection
+      - technology:remote-access-gateways
+      - "PROTECTED_BY control:removable-media-control"
+      - "PROTECTED_BY control:configuration-and-change-management"
+      - "PROTECTED_BY control:privileged-access-management"
+      - threat:supply-chain-compromise
+    last_verified: 2026-12-19
+
+  - slug: gate-control-systems
+    name: Spillway and outlet gate control systems
+    category: Control systems
+    summary: Gate control systems operate the large gates and valves that release water through spillways and outlet works. They combine motors or hydraulic cylinders, position sensors, local control panels and, often, remote supervisory control.
+    details:
+      layer: ot
+      what_it_does: Raises, lowers and holds radial (Tainter) gates, vertical lift gates, crest gates and outlet valves to target positions, with limit switches, interlocks and position feedback so operators know how much water is being released.
+      why_it_matters: Spillway and outlet gates are how a dam passes floods safely and how owners deliver water for downstream users, the environment and power generation. Gates that fail to open when needed, or open when they should not, can have serious consequences upstream and downstream.
+      role_at_dams: Central to flood operations, reservoir regulation under rule curves, environmental flow releases and drawdowns for maintenance or emergencies. Owners typically maintain local manual operation and backup power for critical gates.
+      related_systems:
+        - PLCs and local control panels
+        - SCADA and HMI for remote supervision
+        - Backup generators and hoist power supplies
+        - Reservoir level and tailwater instrumentation
+        - Emergency action plans that rely on gate operations
+      safety_considerations: Gate reliability is a dam safety issue. Dam safety programmes expect gates to be inspected, exercised and maintained, with redundant power and the ability to operate them locally. Any automation or remote control must preserve local and manual capability and respect operating limits on rates of change.
+      defensive_practices:
+        - Treat gate controls as the most critical OT assets in risk assessments
+        - Isolate gate control networks from business systems and tightly limit remote command capability
+        - Require local confirmation or interlocks for significant remote gate movements where practical
+        - Exercise local and manual gate operation regularly
+        - Protect gate control houses and panels physically
+      standards_and_resources:
+        - FERC Engineering Guidelines (spillway gate reliability discussions)
+        - USACE dam safety program guidance
+        - NIST SP 800-82 Rev. 3
+    sources: [ferc-engineering-guidelines, usace-dam-safety, nist-sp-800-82r3, fema-dam-safety-publications]
+    related:
+      - technology:plc-controllers
+      - technology:scada-systems
+      - "PROTECTED_BY control:manual-operation-fallback"
+      - "PROTECTED_BY control:network-segmentation"
+      - "PROTECTED_BY control:physical-protection-of-control-systems"
+      - incident:oroville-spillway-2017
+      - safety:operations-and-maintenance
+      - concept:radial-gate
+    last_verified: 2026-12-19
+
+  - slug: turbine-governor-control
+    name: Turbine governor control
+    category: Control systems
+    summary: A governor controls how much water flows into a hydro turbine, and therefore how fast it spins and how much power it produces. It keeps a generating unit at the right speed and output and helps stabilise grid frequency.
+    details:
+      layer: ot
+      what_it_does: Measures unit speed and power and adjusts the wicket gates (and, for Kaplan units, the runner blades, or for Pelton units the needle valves) through a hydraulic actuator to match setpoints from operators or dispatch, and responds automatically to frequency changes on the grid.
+      why_it_matters: Hydropower is valued for its fast, flexible response. The governor is what delivers that flexibility, enabling load following, frequency response and black start capability that grid operators rely on.
+      role_at_dams: Every hydropower generating unit has a governor. Modern digital governors communicate with unit control systems, SCADA and sometimes with utility energy management systems that send generation targets.
+      related_systems:
+        - Generator excitation and protection systems
+        - Unit control PLCs and sequencers
+        - Hydraulic pressure units and wicket gate servomotors
+        - SCADA and grid dispatch interfaces
+      safety_considerations: Rapid changes in turbine flow cause pressure surges (water hammer) in penstocks and changes in tailwater, so governors include rate limits and protections. These protections, together with mechanical overspeed devices, should remain independent of supervisory systems.
+      defensive_practices:
+        - Inventory governor controllers, firmware and settings
+        - Restrict and log remote setpoint interfaces and engineering access
+        - Keep verified offline copies of governor tuning and settings
+        - Preserve independent mechanical and electrical overspeed protection
+        - Coordinate changes with the grid operator and plant engineering
+      standards_and_resources:
+        - NERC CIP Reliability Standards (where applicable to bulk electric system assets)
+        - NIST SP 800-82 Rev. 3
+        - USBR and USACE hydropower technical publications
+    sources: [nerc-cip, nist-sp-800-82r3, usbr-power, usace-hydropower]
+    related:
+      - technology:generator-excitation-protection
+      - technology:plc-controllers
+      - concept:francis-turbine
+      - concept:penstock
+      - segment:hydropower
+      - "REGULATED_BY regulation:nerc-cip"
+      - "PROTECTED_BY control:configuration-and-change-management"
+      - sector:energy
+    last_verified: 2026-12-19
+
+  - slug: generator-excitation-protection
+    name: Generator excitation and protection systems
+    category: Control systems
+    summary: The excitation system controls the magnetic field of a hydro generator to regulate its voltage, and protective relays watch for electrical faults and trip the unit or breaker to prevent damage. Together they keep generating units safe and connected to the grid correctly.
+    details:
+      layer: safety
+      what_it_does: Automatic voltage regulators adjust field current to hold terminal voltage and reactive power; power system stabilisers damp oscillations; protective relays detect conditions such as faults, loss of field, overcurrent or reverse power and initiate trips.
+      why_it_matters: Generator and grid protection prevent damage to expensive, long-lead equipment and protect the stability of the wider power system. Many are covered by grid reliability standards.
+      role_at_dams: Installed on every hydropower unit and at the switchyard. Modern digital relays and regulators are configured with engineering software and may be connected to station networks for monitoring.
+      related_systems:
+        - Turbine governor control
+        - Switchyard breakers and substation automation
+        - Station SCADA and event recorders
+        - Utility protection and communication schemes
+      safety_considerations: Protection settings are safety-critical for equipment and personnel. Unauthorised or erroneous changes could prevent a needed trip or cause unnecessary trips, so settings are tightly controlled and periodically tested.
+      defensive_practices:
+        - Maintain a register of relay and regulator settings with approved versions
+        - Restrict engineering access to protection devices and log setting changes
+        - Disable unused communication services on relays
+        - Test protection systems on schedule and after changes
+        - Coordinate with the transmission operator on changes affecting grid protection
+      standards_and_resources:
+        - NERC CIP Reliability Standards
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+    sources: [nerc-cip, nist-sp-800-82r3, isa-62443]
+    related:
+      - technology:turbine-governor-control
+      - technology:engineering-workstations
+      - technology:industrial-network-infrastructure
+      - "REGULATED_BY regulation:nerc-cip"
+      - "PROTECTED_BY control:configuration-and-change-management"
+      - "PROTECTED_BY control:privileged-access-management"
+      - sector:energy
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Monitoring and instrumentation
+  - slug: automated-dam-monitoring
+    name: Automated dam safety monitoring systems
+    category: Monitoring and instrumentation
+    summary: Automated monitoring systems read dam safety instruments, such as piezometers, seepage weirs and survey sensors, on a schedule, store the data and alert engineers when readings move outside expected ranges.
+    details:
+      layer: ot
+      what_it_does: Connects instruments to data loggers that record readings, transmit them to a central database and compare them against thresholds or predicted behaviour, issuing alerts for unusual changes.
+      why_it_matters: Dam safety depends on spotting changes in behaviour early, such as rising pore pressures or increasing seepage. Automation provides more frequent readings than manual rounds and is especially valuable during floods, earthquakes and first filling.
+      role_at_dams: Used at many significant and high hazard potential dams to supplement, not replace, visual inspection and manual readings. Data feed performance monitoring programmes, periodic safety reviews and potential failure mode analyses.
+      related_systems:
+        - Geotechnical and structural instruments
+        - RTUs and telemetry
+        - Data historians and monitoring databases
+        - Dam safety engineering review processes
+      safety_considerations: Automated readings can fail silently or drift. Programmes should verify automated data against periodic manual readings, define threshold responses clearly and avoid over-reliance on any single instrument or system.
+      defensive_practices:
+        - Include monitoring loggers and servers in the OT asset inventory
+        - Protect the integrity of monitoring data and the configuration of alert thresholds
+        - Alarm on loss of data as well as on threshold exceedances
+        - Keep manual reading capability and procedures current
+        - Restrict and log remote access used by monitoring vendors
+      standards_and_resources:
+        - FERC Engineering Guidelines, chapter on instrumentation and monitoring
+        - Federal Guidelines for Dam Safety
+        - USBR and USACE instrumentation guidance
+    sources: [ferc-engineering-guidelines, fema-dam-safety-publications, usbr-design-standards, usace-dam-safety]
+    related:
+      - technology:geotechnical-instrumentation
+      - technology:structural-health-monitoring
+      - technology:rtu-telemetry
+      - safety:performance-monitoring
+      - threat:sensor-data-integrity
+      - "PROTECTED_BY control:ot-monitoring-and-anomaly-detection"
+      - topic:instrumentation-and-monitoring
+    last_verified: 2026-12-19
+
+  - slug: geotechnical-instrumentation
+    name: Geotechnical instrumentation
+    category: Monitoring and instrumentation
+    summary: Geotechnical instruments measure how a dam and its foundation respond to water and loads, including water pressures inside the embankment, seepage flows, deformation and settlement.
+    details:
+      layer: ot
+      what_it_does: Piezometers measure pore water pressure; weirs and flumes measure seepage flow; inclinometers measure lateral movement; settlement monuments and extensometers measure vertical and axial movement. Readings are taken manually or automatically.
+      why_it_matters: Internal erosion and slope instability are among the leading causes of embankment dam incidents. Instruments help engineers confirm that a dam is behaving as designed and detect developing problems before they become visible.
+      role_at_dams: Installed during construction or added during later investigations, with instrument locations chosen to monitor specific potential failure modes identified by engineers.
+      related_systems:
+        - Automated data loggers and telemetry
+        - Monitoring databases and historians
+        - Visual inspection programmes
+      safety_considerations: An instrument is only useful if someone reviews the data promptly and knows what action a given reading should trigger. Broken or unreliable instruments should be repaired, replaced or documented rather than ignored.
+      defensive_practices:
+        - Record instrument types, locations by structure feature and data paths in the asset register (without public disclosure)
+        - Verify automated readings against manual checks
+        - Protect threshold and alert settings from unauthorised change
+        - Back up long-term instrument records
+      standards_and_resources:
+        - FERC Engineering Guidelines (instrumentation and monitoring)
+        - USBR design standards and technical publications
+        - Federal Guidelines for Dam Safety
+    sources: [ferc-engineering-guidelines, usbr-design-standards, fema-dam-safety-publications]
+    related:
+      - technology:automated-dam-monitoring
+      - concept:piezometer
+      - concept:inclinometer
+      - concept:settlement-monument
+      - safety:internal-erosion-and-seepage
+      - safety:performance-monitoring
+      - topic:geotechnics-and-foundations
+    last_verified: 2026-12-19
+
+  - slug: structural-health-monitoring
+    name: Structural health monitoring
+    category: Monitoring and instrumentation
+    summary: Structural health monitoring uses sensors to track the condition and movement of concrete dams, spillways and appurtenant structures, including deflection, cracking, temperature, uplift pressure and response to earthquakes.
+    details:
+      layer: ot
+      what_it_does: Uses plumb lines, joint meters, crack gauges, strain gauges, thermometers, uplift pressure cells, geodetic surveys and strong-motion accelerographs to measure how structures behave under changing reservoir levels, temperatures and seismic events.
+      why_it_matters: Concrete dams deform seasonally and with reservoir level. Comparing measured behaviour with expected behaviour reveals changes such as concrete deterioration, foundation movement or rising uplift that can affect stability.
+      role_at_dams: Common in concrete gravity, arch and buttress dams and in spillway structures. Strong-motion records help engineers evaluate a dam promptly after an earthquake.
+      related_systems:
+        - Automated dam monitoring and telemetry
+        - Seismic networks and post-earthquake inspection procedures
+        - Engineering analysis models and digital twins
+      safety_considerations: Monitoring supports, but does not replace, engineering judgement and inspection. Post-earthquake and post-flood inspection protocols should define what data to check and how quickly.
+      defensive_practices:
+        - Inventory monitoring devices and data paths
+        - Protect data integrity and alert configurations
+        - Keep historic baselines backed up offline
+        - Include monitoring outages in incident response planning
+      standards_and_resources:
+        - FERC Engineering Guidelines
+        - USBR and USACE concrete dam guidance
+        - Federal Guidelines for Dam Safety: Earthquake Analyses and Design of Dams
+    sources: [ferc-engineering-guidelines, usbr-design-standards, usace-publications, fema-dam-safety-publications]
+    related:
+      - technology:automated-dam-monitoring
+      - technology:digital-twins
+      - concept:uplift-pressure
+      - concept:alkali-aggregate-reaction
+      - safety:seismic-safety
+      - topic:concrete-dam-engineering
+    last_verified: 2026-12-19
+
+  - slug: hydrologic-forecasting
+    name: Hydrologic forecasting and reservoir decision support
+    category: Monitoring and instrumentation
+    summary: Hydrologic forecasting combines rainfall, snowpack and streamflow data with computer models to predict how much water will reach a reservoir and when. Decision support tools then help operators plan releases.
+    details:
+      layer: cross
+      what_it_does: Ingests observed and forecast precipitation, snow data, streamgage readings and reservoir data; runs rainfall-runoff and routing models; and produces inflow forecasts and release scenarios.
+      why_it_matters: Good forecasts let operators make room for floods, avoid unnecessary spills, protect downstream communities and balance water supply, power and environmental needs.
+      role_at_dams: Owners use forecasts from the National Weather Service River Forecast Centers, USGS streamgage data and their own models. Forecast-informed reservoir operations are an area of active development at some federal reservoirs.
+      related_systems:
+        - National Weather Service forecasts and River Forecast Centers
+        - USGS streamgages and water data services
+        - SCADA and historian data on reservoir conditions
+        - Flood early warning systems
+      safety_considerations: Forecasts carry uncertainty that grows with lead time. Operating decisions should account for that uncertainty and stay within approved water control manuals or operating plans.
+      defensive_practices:
+        - Validate external data feeds and flag implausible values
+        - Keep forecasting systems separate from direct control of gates
+        - Maintain manual procedures if forecasting services are unavailable
+        - Back up models and configuration
+      standards_and_resources:
+        - National Weather Service resources
+        - USGS Water Resources Mission Area
+        - FEMA P-94 Selecting and Accommodating Inflow Design Floods for Dams (context)
+    sources: [noaa-nws, usgs-water, fema-dam-safety-publications]
+    related:
+      - technology:flood-early-warning-systems
+      - technology:ai-for-dam-safety
+      - concept:hydrograph
+      - concept:reservoir-routing
+      - concept:rule-curve
+      - topic:hydrology-and-floods
+      - org:noaa
+      - org:usgs
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Warning and communications
+  - slug: flood-early-warning-systems
+    name: Flood early warning systems
+    category: Warning and communications
+    summary: Flood early warning systems detect rising water or abnormal dam conditions and alert operators, emergency managers and, through them, the public, buying time for protective action downstream.
+    details:
+      layer: cross
+      what_it_does: Uses rain and stream gauges, reservoir level sensors and sometimes dam-specific sensors to trigger alerts to operators and emergency management agencies according to pre-defined thresholds.
+      why_it_matters: Warning time is one of the most important factors in reducing loss of life from floods and dam failures. Many historical dam failure lessons emphasise timely warning and evacuation.
+      role_at_dams: Linked to emergency action plans, which define when and how the owner notifies emergency managers. Some communities operate local flood warning networks that include dam data.
+      related_systems:
+        - RTUs and telemetry
+        - Hydrologic forecasting
+        - Emergency notification systems
+        - Emergency action plans and inundation maps
+      safety_considerations: Warning systems must be reliable, tested and understood by those who act on them. False alarms erode trust, while missed alarms cost time, so thresholds and procedures should be reviewed with emergency managers.
+      defensive_practices:
+        - Test the full warning chain regularly, from sensor to notified agency
+        - Provide redundant communication paths and power
+        - Protect alert configuration and contact lists from tampering
+        - Monitor sensors for failure and implausible readings
+      standards_and_resources:
+        - FEMA P-64 Federal Guidelines for Dam Safety - Emergency Action Planning for Dams
+        - National Weather Service resources
+        - FEMA Integrated Public Alert and Warning System
+    sources: [fema-dam-safety-publications, noaa-nws, fema-ipaws]
+    related:
+      - technology:emergency-notification-systems
+      - technology:hydrologic-forecasting
+      - technology:rtu-telemetry
+      - safety:emergency-action-plans
+      - guidance:warning-and-notification
+      - incident:kelly-barnes-dam-1977
+      - sector:emergency-services
+    last_verified: 2026-12-19
+
+  - slug: emergency-notification-systems
+    name: Emergency notification systems
+    category: Warning and communications
+    summary: Emergency notification systems are the tools owners and emergency managers use to pass urgent warnings, from automated call lists used by dam operators to public alerting such as Wireless Emergency Alerts and the Emergency Alert System.
+    details:
+      layer: enterprise_it
+      what_it_does: Sends alerts by phone, text, email, radio and sirens to predefined contacts; public alerting authorities can issue alerts through FEMA's Integrated Public Alert and Warning System (IPAWS).
+      why_it_matters: An emergency action plan only works if notifications reach the right people quickly. Dam owners typically notify emergency management agencies, who then decide on public warnings and evacuation.
+      role_at_dams: Owners maintain notification flowcharts in their emergency action plans and test them in exercises. Communication systems need to work during storms, power outages and network disruptions.
+      related_systems:
+        - Emergency action plans and notification flowcharts
+        - Flood early warning systems
+        - Corporate IT and telephony
+        - Local and state emergency management alerting tools
+      safety_considerations: Contact information goes out of date quickly. Plans should be updated at least annually and tested, and owners should have backup means of communication if primary systems fail.
+      defensive_practices:
+        - Protect notification platform accounts with multifactor authentication
+        - Keep contact lists current and protected from unauthorised change
+        - Maintain alternative communication methods (satellite phones, radios)
+        - Test notification procedures during exercises
+      standards_and_resources:
+        - FEMA P-64 emergency action planning guidance
+        - FEMA Integrated Public Alert and Warning System
+        - National Incident Management System
+    sources: [fema-dam-safety-publications, fema-ipaws, fema-nims]
+    related:
+      - technology:flood-early-warning-systems
+      - technology:corporate-it-systems
+      - safety:emergency-action-plans
+      - guidance:warning-and-notification
+      - guidance:public-communication
+      - "PROTECTED_BY control:multi-factor-authentication"
+      - sector:emergency-services
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Enterprise and connectivity
+  - slug: remote-access-gateways
+    name: Remote access gateways
+    category: Enterprise and connectivity
+    summary: Remote access gateways let authorised staff and vendors reach operational systems from elsewhere, for monitoring, troubleshooting and after-hours support. Because they open a path into OT, they need strong protection.
+    details:
+      layer: cross
+      what_it_does: Provides an authenticated, controlled entry point such as a VPN concentrator with a jump host, or a dedicated secure remote access platform, through which sessions to OT systems are brokered and recorded.
+      why_it_matters: Remote access is valuable for small staffs and dispersed sites, but unmanaged or poorly secured remote access is one of the most frequently cited weaknesses in industrial cybersecurity guidance.
+      role_at_dams: Used by owner engineers, regional control centres, equipment vendors and monitoring contractors to support remote and unstaffed projects.
+      related_systems:
+        - Identity providers and multifactor authentication
+        - Jump hosts in a demilitarised zone
+        - Engineering workstations and SCADA servers
+        - Logging and session recording
+      safety_considerations: Remote sessions that can issue commands to gates or units should be minimised and supervised. Many owners limit remote access to view-only by default and require local coordination before any remote control action.
+      defensive_practices:
+        - Eliminate direct internet exposure of OT devices and use a single brokered path
+        - Require multifactor authentication and individual accounts
+        - Grant vendor access only when needed, for a limited time, with approval
+        - Record sessions and review logs
+        - Patch gateway devices promptly, prioritising known exploited vulnerabilities
+      standards_and_resources:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-82 Rev. 3
+        - CISA Known Exploited Vulnerabilities Catalog
+    sources: [cisa-cpg, nist-sp-800-82r3, cisa-kev]
+    related:
+      - threat:remote-access-compromise
+      - threat:internet-exposed-ot
+      - "PROTECTED_BY control:secure-remote-access"
+      - "PROTECTED_BY control:multi-factor-authentication"
+      - "PROTECTED_BY control:vulnerability-and-patch-management"
+      - technology:engineering-workstations
+    last_verified: 2026-12-19
+
+  - slug: industrial-network-infrastructure
+    name: Industrial network infrastructure
+    category: Enterprise and connectivity
+    summary: The switches, routers, firewalls, radios and fibre that connect control and monitoring equipment within a dam and between dams and control centres.
+    details:
+      layer: ot
+      what_it_does: Carries control, monitoring, protection and voice traffic; segments networks into zones; and enforces which systems may communicate with each other.
+      why_it_matters: A well-designed network limits how far a problem can spread and makes abnormal traffic easier to spot. A flat network, where everything can reach everything, does the opposite.
+      role_at_dams: Spans powerhouses, gate houses, switchyards, monitoring huts and links to regional control centres and corporate networks, often mixing owner-operated and carrier services.
+      related_systems:
+        - SCADA, PLCs and protective relays
+        - Firewalls and demilitarised zones at the IT/OT boundary
+        - Network monitoring sensors
+        - Telemetry and wide-area links
+      safety_considerations: Network changes can interrupt control and monitoring. Changes should be tested, scheduled with operations and reversible.
+      defensive_practices:
+        - Document zones and conduits and keep diagrams current and confidential
+        - Deny traffic by default between zones and allow only what is needed
+        - Monitor network traffic passively
+        - Back up network device configurations
+        - Harden and patch network equipment
+      standards_and_resources:
+        - ISA/IEC 62443-3-2 and 62443-3-3 (zones, conduits and system requirements, summary)
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+    sources: [isa-62443, nist-sp-800-82r3, cisa-cpg]
+    related:
+      - "PROTECTED_BY control:network-segmentation"
+      - "PROTECTED_BY control:ot-monitoring-and-anomaly-detection"
+      - "PROTECTED_BY control:configuration-and-change-management"
+      - technology:scada-systems
+      - technology:rtu-telemetry
+      - threat:denial-of-service
+    last_verified: 2026-12-19
+
+  - slug: corporate-it-systems
+    name: Corporate IT systems
+    category: Enterprise and connectivity
+    summary: Business systems such as email, finance, asset and maintenance management, document management and energy trading that support dam owners and operators but do not control physical equipment directly.
+    details:
+      layer: enterprise_it
+      what_it_does: Supports administration, maintenance work orders, engineering records, regulatory filings, water accounting and power marketing.
+      why_it_matters: Corporate IT is the usual first target of ransomware and phishing. Operations may depend on it more than expected, for example for work orders, scheduling or billing, so its loss can affect the business even when control systems are untouched.
+      role_at_dams: Hosts engineering drawings, emergency action plans, inspection reports and maintenance histories. Some of that information is sensitive and should be protected according to owner policies and applicable information-sharing rules.
+      related_systems:
+        - Data historians and reporting tools that receive OT data
+        - Emergency notification platforms
+        - Cloud services
+      safety_considerations: Dam operations should be able to continue safely if corporate IT is lost. Critical documents such as emergency action plans need offline copies.
+      defensive_practices:
+        - Enforce multifactor authentication for email, remote access and privileged accounts
+        - Patch internet-facing systems promptly
+        - Keep offline, tested backups
+        - Separate corporate IT from OT
+        - Train staff to recognise and report phishing
+      standards_and_resources:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST Cybersecurity Framework 2.0
+        - CISA StopRansomware Guide
+    sources: [cisa-cpg, nist-csf-2, cisa-stopransomware]
+    related:
+      - threat:ransomware
+      - threat:phishing-and-credential-theft
+      - "PROTECTED_BY control:backup-and-recovery"
+      - "PROTECTED_BY control:network-segmentation"
+      - "PROTECTED_BY control:security-awareness-training"
+      - technology:data-historians
+    last_verified: 2026-12-19
+
+  - slug: cloud-and-iiot-platforms
+    name: Cloud and industrial IoT platforms
+    category: Enterprise and connectivity
+    summary: Cloud services and industrial internet of things (IIoT) devices bring new ways to collect and analyse dam and powerhouse data, such as wireless sensors and vendor condition-monitoring services, but also create new connections that need to be governed.
+    details:
+      layer: cross
+      what_it_does: Connects sensors and gateways to cloud platforms for storage, dashboards, analytics and alerts, often with vendor-managed software.
+      why_it_matters: These platforms can lower monitoring costs and add capabilities like predictive maintenance, but they can also bypass traditional network boundaries if introduced without architecture review.
+      role_at_dams: Used for condition monitoring of turbines and generators, environmental monitoring, some instrumentation and asset management analytics.
+      related_systems:
+        - Data historians and IT/OT boundary systems
+        - Automated monitoring and IIoT sensors
+        - Vendor support services
+      safety_considerations: Cloud services should inform people rather than command equipment. Safety-related decisions should not depend on a single cloud service remaining available.
+      defensive_practices:
+        - Review architecture before connecting any OT data source to a cloud service
+        - Prefer outbound-only, one-way data flows from OT
+        - Include cloud and IIoT suppliers in supply chain risk management
+        - Use strong identity controls on cloud tenants
+        - Understand where data are stored and who can access them
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - NIST Cybersecurity Framework 2.0
+        - ISA/IEC 62443 series
+    sources: [nist-sp-800-82r3, nist-csf-2, isa-62443]
+    related:
+      - technology:data-historians
+      - technology:digital-twins
+      - "PROTECTED_BY control:vendor-and-supply-chain-risk"
+      - "PROTECTED_BY control:secure-procurement"
+      - threat:supply-chain-compromise
+      - threat:misconfiguration-and-weak-defaults
+    last_verified: 2026-12-19
+
+  - slug: physical-security-systems
+    name: Physical security systems
+    category: Enterprise and connectivity
+    summary: Physical security systems include access control, intrusion detection, video surveillance, lighting and barriers that protect dams, powerhouses, control rooms and remote equipment. Many are now networked devices themselves.
+    details:
+      layer: cross
+      what_it_does: Controls who can enter sites and rooms, detects and records intrusions, and supports security staff and law enforcement in responding.
+      why_it_matters: Physical access to control rooms, gate houses or remote cabinets can bypass many cyber protections. At the same time, networked cameras and access controllers are computers that need cyber protection.
+      role_at_dams: Protects critical areas such as control rooms, gate operating equipment, switchyards and communication facilities, while balancing public access to recreation areas that many dams provide.
+      related_systems:
+        - Security operations centres
+        - Corporate IT networks that host security system servers
+        - Industrial networks at remote sites
+        - Law enforcement and emergency services coordination
+      safety_considerations: Security measures must not obstruct emergency access, egress or operation of critical equipment, for example during floods.
+      defensive_practices:
+        - Place physical security devices on their own network segment
+        - Change default credentials and update device firmware
+        - Integrate physical and cyber security incident reporting
+        - Review access rights to critical areas regularly
+      standards_and_resources:
+        - CISA Dams Sector resources
+        - Dams Sector-Specific Plan
+        - CISA Cross-Sector Cybersecurity Performance Goals
+    sources: [cisa-dams-sector, cisa-dams-ssp, cisa-cpg]
+    related:
+      - threat:physical-cyber-convergence
+      - "PROTECTED_BY control:physical-protection-of-control-systems"
+      - "PROTECTED_BY control:default-credential-elimination"
+      - guidance:access-control-and-perimeter
+      - guidance:surveillance-and-detection
+      - sector:commercial-facilities
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Emerging technologies
+  - slug: ai-for-dam-safety
+    name: Artificial intelligence for dam safety and operations
+    category: Emerging technologies
+    summary: Machine learning and other AI methods are being explored to help engineers sift large monitoring datasets, detect anomalies in instrument readings, interpret inspection imagery and improve inflow forecasts.
+    details:
+      layer: cross
+      what_it_does: Learns patterns from historical data, for example how piezometer readings normally follow reservoir level, and flags readings that depart from those patterns; classifies defects in drone or camera images; and supports forecasting.
+      why_it_matters: Owners collect more data than staff can review in detail. AI tools could help direct expert attention to the readings and images that most need it.
+      role_at_dams: Mostly at the research, pilot or decision-support stage. Applications include anomaly detection in monitoring data, crack and deterioration detection in concrete images, and hydrologic forecasting.
+      related_systems:
+        - Automated dam monitoring and historians
+        - Drones and robotic inspection
+        - Digital twins and forecasting tools
+      safety_considerations: AI outputs are advisory. Models can be wrong when conditions differ from their training data, which is exactly when dams are most stressed. Qualified engineers must remain responsible for safety decisions.
+      defensive_practices:
+        - Keep AI tools in a decision-support role without direct control authority
+        - Protect training data and models from tampering
+        - Document model limitations and validate against independent data
+        - Govern AI suppliers through supply chain risk management
+      standards_and_resources:
+        - NIST Cybersecurity Framework 2.0
+        - DOE Water Power Technologies Office research resources
+    sources: [doe-wpto, nist-csf-2, applied-insight-editorial]
+    related:
+      - technology:automated-dam-monitoring
+      - technology:digital-twins
+      - technology:drones-and-robotic-inspection
+      - technology:hydrologic-forecasting
+      - threat:sensor-data-integrity
+      - safety:risk-informed-decision-making
+    last_verified: 2026-12-19
+
+  - slug: digital-twins
+    name: Digital twins
+    category: Emerging technologies
+    summary: A digital twin is a computer model of a dam, powerhouse or river system that is kept up to date with real measurements, so that engineers can compare actual and expected behaviour and test scenarios safely.
+    details:
+      layer: cross
+      what_it_does: Combines engineering models (structural, hydraulic, hydrologic or equipment performance) with live or recent monitoring data to estimate current condition and simulate what-if scenarios.
+      why_it_matters: Twins can support performance monitoring, operator training, maintenance planning and evaluation of rehabilitation options without touching the real structure.
+      role_at_dams: Emerging use in hydropower asset management, structural behaviour models for concrete dams and basin-scale reservoir operations planning.
+      related_systems:
+        - Structural health monitoring and automated dam monitoring
+        - Data historians and cloud platforms
+        - Training simulators
+      safety_considerations: A twin is only as good as its model and data. It should be validated and its uncertainties understood, and it should not be used to justify relaxing inspections or monitoring.
+      defensive_practices:
+        - Feed twins through one-way or tightly controlled data flows from OT
+        - Treat detailed twins as sensitive engineering information
+        - Control who can change models and record changes
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - DOE Water Power Technologies Office resources
+    sources: [doe-wpto, nist-sp-800-82r3, applied-insight-editorial]
+    related:
+      - technology:structural-health-monitoring
+      - technology:cloud-and-iiot-platforms
+      - technology:ai-for-dam-safety
+      - technology:data-historians
+      - safety:performance-monitoring
+    last_verified: 2026-12-19
+
+  - slug: drones-and-robotic-inspection
+    name: Drones and robotic inspection
+    category: Emerging technologies
+    summary: Uncrewed aerial vehicles, remotely operated underwater vehicles and climbing or crawling robots let inspectors see spillway surfaces, dam faces, intakes, penstocks and conduits that are hard, slow or dangerous to reach.
+    details:
+      layer: cross
+      what_it_does: Captures high-resolution imagery, video, sonar and laser scans that can be compared over time, and supports photogrammetric 3D models of structures.
+      why_it_matters: Better and safer access can improve inspection quality, reduce confined-space and rope-access work, and shorten outages needed for inspection.
+      role_at_dams: Used by federal agencies, utilities and consultants to supplement traditional inspections of spillways, concrete faces, embankment slopes, underwater structures and the inside of penstocks and tunnels.
+      related_systems:
+        - Inspection data management and asset management systems
+        - AI image analysis tools
+        - Digital twins
+      safety_considerations: Drones and robots supplement but do not replace qualified inspectors. Flight operations must follow aviation rules and site safety procedures. Owners also need awareness of unauthorised drones near their facilities.
+      defensive_practices:
+        - Treat inspection imagery as sensitive information and control its distribution
+        - Vet drone hardware and software suppliers and manage firmware updates
+        - Secure the storage and transfer of inspection data
+      standards_and_resources:
+        - FERC dam safety inspection resources
+        - USBR and USACE inspection guidance
+        - CISA Dams Sector resources
+    sources: [ferc-dam-safety, usbr-dam-safety, cisa-dams-sector]
+    related:
+      - technology:ai-for-dam-safety
+      - technology:digital-twins
+      - guidance:drone-awareness
+      - safety:routine-and-periodic-inspections
+      - threat:supply-chain-compromise
+    last_verified: 2026-12-19
+
+  - slug: satellite-insar-monitoring
+    name: Satellite InSAR monitoring
+    category: Emerging technologies
+    summary: Interferometric synthetic aperture radar (InSAR) compares repeated satellite radar images to measure very small ground and structure movements over large areas, offering a way to screen many dams and levees for deformation.
+    details:
+      layer: cross
+      what_it_does: Measures changes in the distance between a satellite and the ground surface between passes, producing deformation maps and time series that can reveal settlement or movement trends.
+      why_it_matters: Ground-based surveys of every dam are costly. InSAR can provide wide-area screening and long historical records, helping owners and regulators prioritise follow-up.
+      role_at_dams: Used in research and increasingly in practice to monitor embankment settlement, landslides near reservoirs, tailings dams and levees.
+      related_systems:
+        - Geodetic surveys and settlement monuments
+        - Automated dam monitoring
+        - Geographic information systems
+      safety_considerations: Results need expert interpretation and ground truth. Vegetation, water, revisit intervals and satellite geometry limit what InSAR can see, and it is not a real-time warning tool.
+      defensive_practices:
+        - Validate satellite-derived movement against ground instruments
+        - Manage commercial data providers as suppliers
+        - Protect derived analyses of individual dams as sensitive information
+      standards_and_resources:
+        - USGS resources on InSAR and ground deformation
+        - Federal Guidelines for Dam Safety (monitoring context)
+    sources: [usgs-water, fema-dam-safety-publications, applied-insight-editorial]
+    related:
+      - technology:geotechnical-instrumentation
+      - technology:automated-dam-monitoring
+      - concept:settlement-monument
+      - facility:mine-tailings-dam
+      - facility:levee-system
+    last_verified: 2026-12-19
+
+  - slug: fish-friendly-turbines
+    name: Fish-friendly turbines
+    category: Emerging technologies
+    summary: Fish-friendly turbines are hydro turbine designs that reduce injury and mortality to fish passing through them, for example by using fewer, slower-moving blades, minimising gaps and reducing sudden pressure changes.
+    details:
+      layer: ot
+      what_it_does: Changes runner geometry, speed and clearances so that fish passing downstream through the turbine experience less blade strike, shear and rapid decompression.
+      why_it_matters: Downstream fish passage is a major environmental issue for hydropower licensing. Better turbines can complement screens, bypasses and spill operations.
+      role_at_dams: Designs that have been developed and tested include the Alden turbine (developed through research involving EPRI and DOE) and minimum-gap runners for Kaplan units; turbines are also being developed for small and low-head sites.
+      related_systems:
+        - Turbine governor control
+        - Fish passage facilities and screens
+        - Environmental monitoring programmes required by licences
+      safety_considerations: New turbine designs must meet the same structural, hydraulic and electrical safety requirements as conventional units, and any change in operating range must be assessed for effects on penstocks and the grid.
+      defensive_practices:
+        - Include new unit controls in OT inventory and secure commissioning
+        - Apply secure procurement requirements to new equipment and its software
+      standards_and_resources:
+        - DOE Water Power Technologies Office
+        - NOAA Fisheries and USFWS fish passage resources
+        - EPRI hydropower research (organisation website)
+    sources: [doe-wpto, noaa-fisheries, usfws-fish-passage]
+    related:
+      - segment:environmental-stewardship
+      - segment:hydropower
+      - concept:kaplan-turbine
+      - concept:fish-ladder
+      - org:epri
+      - org:doe-wpto
+      - "REGULATED_BY regulation:endangered-species-act"
+    last_verified: 2026-12-19
+
+  - slug: low-head-and-conduit-hydropower
+    name: Low-head and conduit hydropower
+    category: Emerging technologies
+    summary: Low-head and conduit hydropower generate electricity from small drops in elevation, at existing non-powered dams or inside pipelines and canals that already carry water, often with modular, standardised equipment.
+    details:
+      layer: ot
+      what_it_does: Uses compact turbines suited to low heads or to the pressure in water supply and irrigation conduits to produce electricity without building new dams.
+      why_it_matters: Most U.S. dams do not produce power. Adding generation to existing infrastructure can add renewable energy with smaller environmental footprints than new dams, and federal law has streamlined treatment of some small and conduit projects.
+      role_at_dams: Opportunities exist at non-powered dams owned by federal agencies, irrigation districts and municipalities, and in water supply systems. DOE research has assessed potential at non-powered dams.
+      related_systems:
+        - Water supply and irrigation control systems
+        - Small-scale unit controls and grid interconnection equipment
+        - Remote monitoring platforms
+      safety_considerations: Adding generation to an existing dam must not compromise its safety, spillway capacity or outlet operations. Projects at existing dams are reviewed under applicable dam safety and licensing processes.
+      defensive_practices:
+        - Avoid exposing small-unit controls directly to the internet
+        - Secure vendor remote monitoring with multifactor authentication
+        - Coordinate OT security between the water system and the hydropower operator
+      standards_and_resources:
+        - Hydropower Regulatory Efficiency Act of 2013 (summary)
+        - DOE Hydropower Vision
+        - FERC hydropower resources
+    sources: [doe-hydropower-vision, ferc-hydropower, doe-wpto]
+    related:
+      - segment:hydropower
+      - segment:water-supply-and-irrigation
+      - "REGULATED_BY regulation:hydropower-regulatory-efficiency-act-2013"
+      - threat:internet-exposed-ot
+      - sector:water-and-wastewater
+    last_verified: 2026-12-19
+
+  - slug: closed-loop-pumped-storage
+    name: Closed-loop pumped storage
+    category: Emerging technologies
+    summary: Closed-loop pumped storage projects move water between two purpose-built reservoirs that are not continuously connected to a naturally flowing river, storing energy by pumping uphill and generating when it flows back down.
+    details:
+      layer: ot
+      what_it_does: Uses reversible pump-turbines or separate pumps and turbines to shift energy over hours, providing storage, flexibility and grid services.
+      why_it_matters: Pumped storage is a long-established, large-scale form of energy storage, and closed-loop designs aim to reduce effects on rivers and aquatic species compared with conventional open-loop projects.
+      role_at_dams: Proposed projects typically involve new upper and lower reservoir dams, sometimes using former mine pits or other existing features. America's Water Infrastructure Act of 2018 directed FERC to establish an expedited licensing process for qualifying closed-loop pumped storage projects.
+      related_systems:
+        - Pump-turbine units with governor and excitation control
+        - Grid operator dispatch and energy markets
+        - Dam safety programmes for the new reservoirs
+      safety_considerations: Upper reservoirs are filled and drawn down frequently, which demands careful design against overtopping and fatigue, reliable level controls and overfill protections. The Taum Sauk upper reservoir failure in 2005 is a key lesson.
+      defensive_practices:
+        - Keep level protection and overfill trips independent of supervisory systems
+        - Apply NERC CIP and OT security practices to unit and plant control
+        - Secure market and dispatch interfaces
+      standards_and_resources:
+        - DOE Water Power Technologies Office (pumped storage)
+        - FERC hydropower resources
+        - NERC CIP Reliability Standards
+    sources: [doe-wpto, ferc-hydropower, nerc-cip]
+    related:
+      - facility:pumped-storage-project
+      - segment:pumped-storage
+      - incident:taum-sauk-2005
+      - technology:hybrid-hydro-storage
+      - "REGULATED_BY regulation:americas-water-infrastructure-act-2018"
+      - "REGULATED_BY regulation:nerc-cip"
+      - sector:energy
+    last_verified: 2026-12-19
+
+  - slug: hybrid-hydro-storage
+    name: Hybrid hydropower and storage systems
+    category: Emerging technologies
+    summary: Hybrid systems pair hydropower plants with batteries, floating solar or other resources so that the combined plant can respond faster, run its turbines more efficiently and offer more grid services.
+    details:
+      layer: cross
+      what_it_does: Coordinates hydro units with co-located batteries or solar through a shared plant controller, letting batteries absorb rapid fluctuations while turbines provide sustained energy.
+      why_it_matters: Hybridisation can reduce wear on turbines from frequent adjustments, use existing grid connections more fully and increase the value of existing hydro assets.
+      role_at_dams: An area of DOE-supported research and early commercial projects at existing hydropower plants.
+      related_systems:
+        - Turbine governor and unit controls
+        - Battery management and inverter systems
+        - Plant-level controllers and grid interfaces
+      safety_considerations: Battery systems bring their own fire and electrical hazards, and hybrid controllers must not override dam operating limits or environmental flow requirements.
+      defensive_practices:
+        - Secure plant controllers that coordinate multiple resources
+        - Include inverter and battery vendors in supply chain risk management
+        - Segment battery and inverter networks from dam control systems
+      standards_and_resources:
+        - DOE Water Power Technologies Office
+        - NERC CIP Reliability Standards (where applicable)
+        - NIST SP 800-82 Rev. 3
+    sources: [doe-wpto, nerc-cip, nist-sp-800-82r3]
+    related:
+      - technology:closed-loop-pumped-storage
+      - technology:turbine-governor-control
+      - segment:hydropower
+      - threat:supply-chain-compromise
+      - sector:energy
+    last_verified: 2026-12-19
